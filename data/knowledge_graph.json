@@ -367,10 +367,10 @@
       "domain": "general",
       "properties": {
         "source": "boss_training",
-        "context": "Wed May 13 02:08:54 2026: Detected 'error message' on screen."
+        "context": "Wed May 13 02:17:43 2026: Detected 'error message' on screen."
       },
       "created_at": "2026-03-09T03:56:56.995426",
-      "updated_at": "2026-05-13T02:08:54.944882",
+      "updated_at": "2026-05-13T02:17:43.746896",
       "confidence": 1.0,
       "access_count": 0
     }
@@ -490,7 +490,7 @@
     }
   ],
   "metadata": {
-    "saved_at": "2026-05-13T02:08:54.946295",
+    "saved_at": "2026-05-13T02:17:43.752628",
     "entity_count": 31,
     "relationship_count": 14
   }

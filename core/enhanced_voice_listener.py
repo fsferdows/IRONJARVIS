@@ -100,15 +100,7 @@ class EnhancedVoiceListener:
     ) -> Optional[str]:
         """
         Listen for speech with noise cancellation and accuracy improvements.
-        
-        Args:
-            wake_phrases: List of wake words/phrases to detect
-            language: Language code (e.g., 'en-US', 'bn-BD')
-            timeout: Max seconds to wait for speech start
-            phrase_time_limit: Max seconds to record once speech detected
-        
-        Returns:
-            Recognized command text (without wake phrase), or None if no match
+        Handles PortAudio conflicts and 'NoneType' stream errors gracefully.
         """
         if not self.recognizer:
             return None
@@ -116,43 +108,68 @@ class EnhancedVoiceListener:
         if not self.voice_interface or not self.voice_interface.microphone_available:
             return None
         
+        audio = None
+        source = self.voice_interface.microphone
+        
+        if source is None:
+            logger.warning("Microphone object is None. Check PortAudio installation.")
+            return None
+
         try:
             self.is_listening = True
             
-            with self.voice_interface.microphone as source:
+            # Use manual enter/exit for more robust error handling of the PortAudio stream
+            try:
+                # entering source context manually to catch NoneType errors in stream creation
+                source.__enter__()
+            except Exception as e:
+                if "'NoneType' object has no attribute" in str(e):
+                    logger.debug("Microphone stream failed to initialize (Hardware Busy).")
+                else:
+                    logger.warning(f"Microphone entry failed: {e}")
+                return None
+
+            try:
                 # STEP 1: Ambient noise calibration
-                # Optimized: Only calibrate periodically to save 0.5-1s per listen
                 current_time = time.time()
                 if current_time - self.last_calibration_time > self.calibration_interval:
                     try:
-                        logger.debug("Calibrating for ambient noise...")
-                        self.recognizer.adjust_for_ambient_noise(
-                            source,
-                            duration=0.5  # Reduced from 1s for speed
-                        )
+                        self.recognizer.adjust_for_ambient_noise(source, duration=0.5)
                         self.last_calibration_time = current_time
-                        logger.debug("✓ Noise calibration complete")
-                    except Exception as e:
-                        logger.debug(f"Noise calibration failed: {e}")
-                else:
-                    logger.debug("Skipping redundant noise calibration")
+                    except Exception:
+                        pass
                 
                 # STEP 2: Listen for audio
                 try:
-                    logger.debug(f"Listening ({timeout}s timeout, {phrase_time_limit}s max record)...")
-                    
                     audio = self.recognizer.listen(
                         source,
                         timeout=timeout,
                         phrase_time_limit=phrase_time_limit
                     )
                 except Exception:
-                    logger.debug("No speech detected within timeout")
-                    return None
+                    # Timeout or no speech detected
+                    pass
+                    
+            finally:
+                # SAFE EXIT: Prevent 'NoneType' object has no attribute 'close'
+                try:
+                    # check if stream exists before trying to close via __exit__
+                    if hasattr(source, 'stream') and source.stream is not None:
+                        source.__exit__(None, None, None)
+                    else:
+                        # manually clear context flags if stream never opened
+                        if hasattr(source, 'audio'):
+                            try: source.audio.terminate() 
+                            except: pass
+                except Exception:
+                    pass
             
             self.is_listening = False
             
-            # STEP 3: Recognize speech with multiple strategies
+            if audio is None:
+                return None
+
+            # STEP 3: Recognize speech
             return self._recognize_with_fallback(
                 audio,
                 wake_phrases,
@@ -160,7 +177,11 @@ class EnhancedVoiceListener:
             )
             
         except Exception as e:
-            logger.warning(f"Enhanced listening error: {e}")
+            # Catch remaining errors (like PaMacCore hardware crashes)
+            if "Unspecified Audio Hardware Error" in str(e) or "err=" in str(e):
+                logger.debug(f"Hardware conflict handled: {e}")
+            else:
+                logger.warning(f"Enhanced listening error: {e}")
             return None
 
     def _recognize_with_fallback(
@@ -260,19 +281,34 @@ class EnhancedVoiceListener:
         return self._finalize_text(recognized_text, wake_phrases)
 
     def _finalize_text(self, text: str, wake_phrases: Optional[List[str]]) -> Optional[str]:
-        """Process wake phrases and normalize final text."""
-        text_lower = text.lower().strip()
+        """Process wake phrases and normalize final text.
         
+        Respects WAKE_WORD_REQUIRED setting:
+        - If WAKE_WORD_REQUIRED=True  → only respond when wake phrase detected
+        - If WAKE_WORD_REQUIRED=False → respond to ALL speech (real-time conversational mode)
+        """
+        text_lower = text.lower().strip()
+        wake_word_required = os.getenv('WAKE_WORD_REQUIRED', 'False').lower() == 'true'
+
         if wake_phrases:
             for phrase in sorted(wake_phrases, key=len, reverse=True):
                 if phrase and phrase.lower() in text_lower:
-                    # WE NOW RETURN THE FULL TEXT so jarvis.py can handle acknowledgment
                     logger.info(f"✓ Wake phrase detected: '{phrase}' in '{text_lower}'")
-                    return text_lower
-            
-            # Wake phrase required but not detected
-            return None
-            
+                    # Strip the wake phrase from the command text
+                    cleaned = text_lower
+                    for p in sorted(wake_phrases, key=len, reverse=True):
+                        cleaned = cleaned.replace(p.lower(), '').strip()
+                    return cleaned if cleaned else text_lower
+
+            # Wake phrase NOT detected
+            if wake_word_required:
+                # Strict mode: silently ignore
+                return None
+            else:
+                # Conversational mode: pass ALL speech through
+                logger.info(f"✓ Conversational mode — processing: '{text_lower}'")
+                return text_lower
+
         return text_lower
 
     def continuous_listen(

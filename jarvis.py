@@ -203,9 +203,9 @@ class JarvisAssistant:
                 break
             time.sleep(1)
 
-        # Start Clap Detector
-        if self.clap_detector.start():
-            console.print("[green]✓ Clap detector active[/green]")
+        # Start Clap Detector (Disabled by default to prevent PortAudio conflicts on macOS)
+        # if self.clap_detector.start():
+        #     console.print("[green]✓ Clap detector active[/green]")
 
         # Start Dashboard WebSocket Bridge Async
         self._start_ws_bridge()
