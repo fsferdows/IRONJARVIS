@@ -3247,3 +3247,11 @@ MOLTBOT CAPABILITY SYNC (COMPLETED):
 [TRAINING 2026-05-13T02:16:09.957341] Wed May 13 02:16:09 2026: Detected 'error message' on screen.
 
 [TRAINING 2026-05-13T02:17:43.675959] Wed May 13 02:17:43 2026: Detected 'error message' on screen.
+
+[TRAINING 2026-05-13T02:20:18.162994] Wed May 13 02:20:18 2026: Detected 'error message' on screen.
+
+[TRAINING 2026-05-13T02:21:49.598543] Wed May 13 02:21:49 2026: Detected 'error message' on screen.
+
+[TRAINING 2026-05-13T02:23:32.433732] Wed May 13 02:23:32 2026: Detected 'error message' on screen.
+
+[TRAINING 2026-05-13T02:24:25.480079] Wed May 13 02:24:25 2026: Detected 'error message' on screen.

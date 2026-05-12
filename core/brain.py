@@ -638,6 +638,14 @@ class JarvisBrain:
         try:
             cmd_lower = command.lower().strip()
             
+            # Emit initial thought for workflow visualization
+            self._emit_thought(f"Analyzing command: '{command}'")
+            if socket_manager:
+                socket_manager.emit('workflow_step', {
+                    'step': 'Intent Classification',
+                    'status': 'thinking',
+                    'details': f"Determining optimal execution path for: {command[:30]}..."
+                })
             # ─── 0. WAKE UP LOGIC ──────────────────────────────────────────
             if any(w in cmd_lower for w in ['wake up', 'hello jarvis', 'hey jarvis', 'jarvis are you there', 'active jarvis']):
                 return {
@@ -728,6 +736,12 @@ class JarvisBrain:
                 fast_response = self._instant_command_parse(command)
                 if fast_response:
                     logger.info(f"⚡ FORCE_FAST Bypass Triggered: {command}")
+                    if socket_manager:
+                        socket_manager.emit('workflow_step', {
+                            'step': 'Instant Execution',
+                            'status': 'completed',
+                            'details': 'Deterministic fast-path match.'
+                        })
                     return fast_response
 
             heavy_tasks = [PROJECT_TASK, SYSTEM_TASK, AGENT_TASK]
@@ -800,10 +814,24 @@ class JarvisBrain:
                 
                 # Route complex tasks to agent mode (lowered threshold for autonomy)
                 if not is_simple and len(cmd_lower.split()) > 3:
+                    if socket_manager:
+                        socket_manager.emit('workflow_step', {
+                            'step': 'Agentic Execution',
+                            'status': 'executing',
+                            'details': 'Delegating complex goal to Autonomous Agent.'
+                        })
                     raw_result = self.agent_mode.execute_goal(command)
                     result = validate_agent_response(raw_result)
                     step_report = format_step_report(result.get("steps", []))
                     report_str = f"\n{step_report}" if step_report else ""
+                    
+                    if socket_manager:
+                        socket_manager.emit('workflow_step', {
+                            'step': 'Mission Complete',
+                            'status': 'completed',
+                            'details': result.get('message', 'Success')
+                        })
+                        
                     return {
                         "message": f"🤖 {result.get('message', 'Done.')}{report_str}",
                         "actions": [], "confidence": 1.0
@@ -1218,8 +1246,31 @@ class JarvisBrain:
         }
 
     def _handle_pending_action(self, command: str, pending: Dict[str, Any]) -> Optional[Dict[str, Any]]:
-        """Handle conversational confirmation flows"""
-        cmd_lower = command.lower()
+        """Handle conversational confirmation flows with intelligent breakout detection."""
+        cmd_lower = command.lower().strip()
+        
+        # ─── INTENT BREAKOUT CHECK ───────────────────────────────────────
+        # If the user provides a clear command while in a pending flow, 
+        # we should break out and prioritize the new command.
+        breakout_keywords = [
+            'stop', 'cancel', 'nevermind', 'exit', 'quit', 'shutdown',
+            'what is', 'search', 'google', 'look at', 'see my screen', 
+            'tell me about', 'who is', 'run', 'execute', 'open'
+        ]
+        
+        # 1. Check for explicit cancel
+        if cmd_lower in ['stop', 'cancel', 'nevermind', 'abort', 'forget it']:
+            self.user_context.clear_pending_action()
+            return {"message": "Action cancelled, Boss. What's next?", "actions": [], "emotion": "neutral"}
+            
+        # 2. Check for high-confidence instant commands (Breakout)
+        # We try to parse it; if it returns a high-confidence result, we break out.
+        breakout_result = self._instant_command_parse(command)
+        if breakout_result and breakout_result.get("confidence", 0) >= 0.85:
+            logger.info(f"🔄 Intent Breakout detected: '{command}' — Clearing pending flow.")
+            self.user_context.clear_pending_action()
+            return None # Fall through to normal processing in process_command
+            
         action_type = pending.get("type") or pending.get("action")
         
         # Interactive WhatsApp Sending Flow
@@ -2474,10 +2525,12 @@ class JarvisBrain:
             }
 
         # Partial: "send message to X" (no message body)
-        msg_to_match = re.search(r'^(?:send|message|tell)\s+(?:a\s+)?(?:whatsapp\s+)?(?:message\s+)?(?:to\s*)?(.+?)(?:\s+on\s+whatsapp)?$', cmd_lower)
-        if msg_to_match and not any(w in cmd_lower for w in ['saying', 'that', 'message:']):
+        # Refined regex: Ensure it doesn't match common phrases like "tell me..."
+        msg_to_match = re.search(r'^(?:send|message)\s+(?:a\s+)?(?:whatsapp\s+)?(?:message\s+)?(?:to\s*)?(.+?)(?:\s+on\s+whatsapp)?$', cmd_lower)
+        if msg_to_match:
             contact = msg_to_match.group(1).strip()
-            if contact:
+            # Safety check: don't match if it's just "me" or "about..."
+            if contact and contact not in ['me', 'about', 'him', 'her', 'them']:
                 contact = re.sub(r'\s+(?:on\s+(?:whatsapp|telegram|imessage))$', '', contact)
                 contact = re.sub(r'^(?:my\s+|the\s+)', '', contact).strip()
                 

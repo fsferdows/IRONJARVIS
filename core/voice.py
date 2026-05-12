@@ -143,8 +143,9 @@ class VoiceInterface:
                             continue
 
                     if not success:
-                        logger.warning(f"Microphone initialization failed after trying all rates. Last error: {last_error}. Using text fallback.")
+                        logger.warning(f"Microphone initialization failed. This often happens if another app (like Siri or FaceTime) is using the mic. I will keep trying in the background. Last error: {last_error}")
                         self.microphone = None
+                        # We keep it as False for now, but we'll allow retry later
                         self.microphone_available = False
 
                 logger.info("✓ SpeechRecognition system ready")
@@ -243,24 +244,36 @@ class VoiceInterface:
                 primary_wake = wake_phrases[0] if wake_phrases else getattr(settings, 'WAKE_WORD', 'jarvis')
                 return self._text_input_fallback(primary_wake)
 
-        # Try microphone first
-        logger.debug(f"Listening in {language} for wake phrases: {wake_phrases if wake_phrases else '[none]'}")
+        # SELF-HEALING: If mic was previously unavailable, try to re-init it now
+        if not self.microphone_available:
+            try:
+                import speech_recognition as sr
+                # quick check if we can open a dummy microphone
+                test_mic = sr.Microphone()
+                with test_mic as source:
+                    pass
+                self.microphone = test_mic
+                self.microphone_available = True
+                logger.info("✓ Microphone self-healed and is now available!")
+            except Exception:
+                # Still busy, continue to fallback
+                pass
 
         try:
             return self._listen_with_microphone(wake_phrases, language=language)
         except Exception as e:
             logger.warning(f"Microphone error: {e}")
-            self.microphone_available = False
+            # Do NOT permanently disable. Just mark as unavailable for THIS attempt.
+            # self.microphone_available = False # Removed to allow self-healing retry
             
+            # Temporary fallback for this one command
             if settings.TEXT_ONLY_MODE:
-                logger.debug("Falling back to text input")
                 primary_wake = wake_phrases[0] if wake_phrases else getattr(settings, 'WAKE_WORD', 'jarvis')
                 return self._text_input_fallback(primary_wake)
             else:
-                logger.warning("Microphone failed - auto-enabling TEXT_ONLY_MODE to avoid terminal loop")
-                settings.TEXT_ONLY_MODE = True
-                primary_wake = wake_phrases[0] if wake_phrases else getattr(settings, 'WAKE_WORD', 'jarvis')
-                return self._text_input_fallback(primary_wake)
+                # Don't force TEXT_ONLY_MODE = True permanently here
+                logger.info("Microphone temporarily busy. Please wait a moment or try again.")
+                return None
 
     def _listen_with_microphone(self, wake_phrases: List[str], language: str = "en-US") -> Optional[str]:
         """Attempt to listen using microphone and speech recognition."""
@@ -283,9 +296,9 @@ class VoiceInterface:
                     with source as src:
                         # Safety check: if src.stream is None after __enter__, sr.Microphone will fail on __exit__
                         if not hasattr(src, 'stream') or src.stream is None:
-                            logger.warning("Microphone stream completely failed to initialize (Hardware Error). Switching to TEXT_ONLY_MODE.")
-                            self.microphone_available = False
-                            settings.TEXT_ONLY_MODE = True
+                            logger.warning("Microphone stream failed to initialize. Hardware may be busy.")
+                            # self.microphone_available = False # Removed to allow retry
+                            # settings.TEXT_ONLY_MODE = True # Removed to allow retry
                             class DummyStream:
                                 def stop_stream(self): pass
                                 def close(self): pass

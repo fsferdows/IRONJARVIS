@@ -7,5 +7,12 @@
   "focus_level": 0.7,
   "last_updated": "2026-02-10T03:45:28.127301",
   "mood_history": [],
-  "pending_action": null
+  "pending_action": {
+    "type": "whatsapp_draft_confirm",
+    "params": {
+      "contact": "me all of the",
+      "message": "can you see my screen"
+    },
+    "timestamp": "2026-05-13T02:24:04.683024"
+  }
 }

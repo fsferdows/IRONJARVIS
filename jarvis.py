@@ -505,12 +505,11 @@ class JarvisAssistant:
                     if self.socket_manager:
                         self.socket_manager.emit('status', {'state': 'listening'})
 
-                    # Fix automation loop: sync global fallback to TEXT mode if microphone broke
+                    # Temporary notice if mic is busy, but don't force TEXT_ONLY_MODE = True permanently
                     if getattr(self.voice, 'microphone_available', True) is False:
-                        msg = "Boss, your microphone is unavailable. I'm switching to typing mode for you."
-                        console.print(f"\n[bold yellow]⚠️  {msg}[/bold yellow]")
-                        self.voice.speak(msg, async_mode=True)
-                        settings.TEXT_ONLY_MODE = True
+                        console.print("\n[dim]🎤 Microphone busy... waiting for hardware to clear.[/dim]")
+                        # We don't speak this every time to avoid annoyance
+                        # and we DON'T set settings.TEXT_ONLY_MODE = True permanently
 
                 if command is None:
                     # No command received - just continue to next prompt

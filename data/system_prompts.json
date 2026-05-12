@@ -9010,5 +9010,29 @@
     "content": "Wed May 13 02:17:43 2026: Detected 'error message' on screen.",
     "created_at": "2026-05-13T02:17:43.675959",
     "active": true
+  },
+  {
+    "type": "training",
+    "content": "Wed May 13 02:20:18 2026: Detected 'error message' on screen.",
+    "created_at": "2026-05-13T02:20:18.162994",
+    "active": true
+  },
+  {
+    "type": "training",
+    "content": "Wed May 13 02:21:49 2026: Detected 'error message' on screen.",
+    "created_at": "2026-05-13T02:21:49.598543",
+    "active": true
+  },
+  {
+    "type": "training",
+    "content": "Wed May 13 02:23:32 2026: Detected 'error message' on screen.",
+    "created_at": "2026-05-13T02:23:32.433732",
+    "active": true
+  },
+  {
+    "type": "training",
+    "content": "Wed May 13 02:24:25 2026: Detected 'error message' on screen.",
+    "created_at": "2026-05-13T02:24:25.480079",
+    "active": true
   }
 ]
