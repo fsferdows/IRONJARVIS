@@ -1,0 +1,5490 @@
+{
+  "last_scan": "2026-04-20T01:00:12.420034",
+  "core_modules": {
+    "autonomous_brain_integration.py": {
+      "size_bytes": 16688,
+      "mtime": 1773390855.3172562,
+      "summary": "JARVIS Brain Integration for Autonomous Task Execution",
+      "classes": [
+        "AutonomousBrainIntegration"
+      ],
+      "methods": [
+        "__init__",
+        "is_autonomous_command",
+        "process_autonomous_command",
+        "_execute_javascript",
+        "_execute_applescript",
+        "_post_social_media",
+        "_execute_screen_click",
+        "_execute_screen_type",
+        "_execute_screen_scroll",
+        "_analyze_interface"
+      ],
+      "important_imports": [
+        "re",
+        "json",
+        "typing",
+        "datetime",
+        "core",
+        "utils"
+      ]
+    },
+    "validator.py": {
+      "size_bytes": 4716,
+      "mtime": 1772210991.164745,
+      "summary": "JARVIS System Validator & Performance Monitor (Step 7 & 9)",
+      "classes": [
+        "SystemValidator"
+      ],
+      "methods": [
+        "__init__",
+        "run_full_diagnosis",
+        "_check_modules",
+        "_check_connectivity",
+        "_ping_ollama",
+        "_ping_internet",
+        "_get_performance_summary",
+        "get_health_report"
+      ],
+      "important_imports": [
+        "os",
+        "time",
+        "logging",
+        "typing",
+        "datetime"
+      ]
+    },
+    "telegram_bot.py": {
+      "size_bytes": 38965,
+      "mtime": 1772127008.7451515,
+      "summary": "Advanced Telegram Bot Controller for JARVIS",
+      "classes": [
+        "TelegramBot"
+      ],
+      "methods": [
+        "__init__",
+        "start",
+        "stop",
+        "_purge_stale_session",
+        "_polling_loop",
+        "_process_update",
+        "_handle_voice",
+        "_handle_register",
+        "_handle_slash_command",
+        "_handle_natural_command"
+      ],
+      "important_imports": [
+        "time",
+        "json",
+        "requests",
+        "threading",
+        "traceback",
+        "os",
+        "subprocess",
+        "speech_recognition",
+        "typing",
+        "datetime",
+        "utils",
+        "config"
+      ]
+    },
+    "app_factory.py": {
+      "size_bytes": 2857,
+      "mtime": 1772062399.233884,
+      "summary": "Manages the generation and compliance of Mobile Apps (iOS/Android) connected to the SaaS backend.",
+      "classes": [
+        "AppFactory"
+      ],
+      "methods": [
+        "__init__",
+        "enable_mobile_app",
+        "format_preview",
+        "check_compliance",
+        "generate_build_instructions"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "logging",
+        "typing"
+      ]
+    },
+    "vector_memory.py": {
+      "size_bytes": 18431,
+      "mtime": 1772839297.3434994,
+      "summary": "JARVIS Vector Memory \u2014 Semantic Long-Term Memory with FAISS/ChromaDB",
+      "classes": [
+        "SimpleEmbedder",
+        "OllamaEmbedder",
+        "MemoryEntry",
+        "VectorMemory"
+      ],
+      "methods": [
+        "__init__",
+        "embed",
+        "embed_batch",
+        "__init__",
+        "embed",
+        "embed_batch",
+        "__init__",
+        "to_dict",
+        "__init__",
+        "_init_faiss"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "hashlib",
+        "logging",
+        "time",
+        "numpy",
+        "typing",
+        "datetime"
+      ]
+    },
+    "safety_guard.py": {
+      "size_bytes": 15958,
+      "mtime": 1772839361.832671,
+      "summary": "JARVIS Safety Guard \u2014 AI Safety Guardrails",
+      "classes": [
+        "ThreatLevel",
+        "SafetyGuard"
+      ],
+      "methods": [
+        "__init__",
+        "check_command",
+        "check_file_operation",
+        "check_patch",
+        "confirm_action",
+        "request_confirmation",
+        "_check_file_safety",
+        "_check_rate_limit",
+        "_audit",
+        "_save_audit"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "time",
+        "logging",
+        "typing",
+        "datetime",
+        "collections"
+      ]
+    },
+    "comprehensive_self_healing.py": {
+      "size_bytes": 28969,
+      "mtime": 1773353516.8122602,
+      "summary": "JARVIS Comprehensive Self-Healing System (v2.0)",
+      "classes": [
+        "ErrorSeverity",
+        "ErrorCategory",
+        "HealingStrategy",
+        "ComprehensiveSelfHealing"
+      ],
+      "methods": [
+        "__init__",
+        "_find_python",
+        "_load_healing_history",
+        "_load_recovery_strategies",
+        "_save_healing_history",
+        "detect_error",
+        "_categorize_error",
+        "_assess_severity",
+        "_extract_file_from_traceback",
+        "diagnose"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "json",
+        "time",
+        "subprocess",
+        "traceback",
+        "logging",
+        "re",
+        "ast",
+        "shutil",
+        "typing",
+        "datetime",
+        "pathlib",
+        "enum"
+      ]
+    },
+    "telegram_execution_bridge.py": {
+      "size_bytes": 15184,
+      "mtime": 1773594958.8948393,
+      "summary": "TELEGRAM EXECUTION BRIDGE",
+      "classes": [
+        "ExecutionStrategy",
+        "TelegramReslientExecutionBridge"
+      ],
+      "methods": [
+        "__init__",
+        "__init__",
+        "_store_session_cookies",
+        "get_metrics",
+        "get_status",
+        "reset_circuit_breaker"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "requests",
+        "threading",
+        "json",
+        "typing",
+        "enum",
+        "dataclasses",
+        "utils"
+      ]
+    },
+    "quality_firewall.py": {
+      "size_bytes": 5769,
+      "mtime": 1772063920.0315795,
+      "summary": "The Ultimate Enterprise Gatekeeper. Prevents messy/broken code from being deployed.",
+      "classes": [
+        "QualityFirewall"
+      ],
+      "methods": [
+        "__init__",
+        "_run_cmd",
+        "_scan_for_secrets",
+        "run_validation"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "logging",
+        "typing",
+        "time"
+      ]
+    },
+    "autonomous_evolution.py": {
+      "size_bytes": 25244,
+      "mtime": 1773356929.3532953,
+      "summary": "JARVIS Autonomous Evolution System (v1.0)",
+      "classes": [
+        "SkillCategory",
+        "ImprovementType",
+        "GrowthMetric",
+        "AutonomousEvolution"
+      ],
+      "methods": [
+        "__init__",
+        "_load_evolution_history",
+        "_load_capabilities",
+        "_load_improvement_log",
+        "_initialize_growth_metrics",
+        "assess_current_state",
+        "plan_improvements",
+        "develop_new_skill",
+        "enhance_skill",
+        "optimize_system"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "time",
+        "ast",
+        "re",
+        "subprocess",
+        "logging",
+        "typing",
+        "datetime",
+        "pathlib",
+        "enum"
+      ]
+    },
+    "patch_applier.py": {
+      "size_bytes": 7007,
+      "mtime": 1772750834.963393,
+      "summary": "Safe Patch Applier for JARVIS Agentic Dev Loop",
+      "classes": [
+        "PatchApplier"
+      ],
+      "methods": [
+        "__init__",
+        "_sanitize",
+        "_broadcast",
+        "_verify_git",
+        "apply_patch",
+        "_rollback"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "time",
+        "shutil",
+        "subprocess",
+        "shlex",
+        "utils"
+      ]
+    },
+    "system_monitor.py": {
+      "size_bytes": 13427,
+      "mtime": 1772839451.9391928,
+      "summary": "JARVIS System Monitor \u2014 Real-Time Dashboard & Monitoring API",
+      "classes": [
+        "SystemMonitor"
+      ],
+      "methods": [
+        "__init__",
+        "get_system_metrics",
+        "get_dashboard_data",
+        "_get_agent_status",
+        "_get_swarm_status",
+        "_get_memory_stats",
+        "_get_error_summary",
+        "_get_patch_history",
+        "_get_learning_stats",
+        "_get_safety_stats"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "json",
+        "time",
+        "threading",
+        "logging",
+        "platform",
+        "typing",
+        "datetime"
+      ]
+    },
+    "self_evolution_engine.py": {
+      "size_bytes": 0,
+      "mtime": 1773356929.352565,
+      "summary": "",
+      "classes": [],
+      "methods": [],
+      "important_imports": []
+    },
+    "agentic_activation_layer.py": {
+      "size_bytes": 17552,
+      "mtime": 1773888601.14672,
+      "summary": "AGENTIC ACTIVATION LAYER - JARVIS MASTER CONTROL",
+      "classes": [
+        "TaskComplexity",
+        "ExecutionStrategy",
+        "AgenticTask",
+        "AgenticAnalyzer",
+        "AgenticExecutor",
+        "AgenticActivationController"
+      ],
+      "methods": [
+        "__hash__",
+        "__init__",
+        "analyze_command",
+        "_estimate_complexity",
+        "_identify_required_agents",
+        "_select_strategy",
+        "__init__",
+        "execute_command",
+        "_execute_direct",
+        "_execute_agentic_single"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "datetime",
+        "enum",
+        "dataclasses"
+      ]
+    },
+    "planner.py": {
+      "size_bytes": 4753,
+      "mtime": 1773888604.6215127,
+      "summary": "Unified Planner (Execution Pipeline - Stage 2)",
+      "classes": [
+        "UnifiedPlanner"
+      ],
+      "methods": [
+        "__init__",
+        "_extract_json",
+        "create_plan"
+      ],
+      "important_imports": [
+        "json",
+        "re",
+        "typing",
+        "utils",
+        "core"
+      ]
+    },
+    "continuous_learner.py": {
+      "size_bytes": 26126,
+      "mtime": 1772404683.5407927,
+      "summary": "JARVIS Continuous Learning Engine",
+      "classes": [
+        "InteractionRecord",
+        "LearnedPattern",
+        "ContinuousLearner"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "to_dict",
+        "__init__",
+        "_load",
+        "_save",
+        "_save_patterns",
+        "record",
+        "_normalize_error"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "time",
+        "re",
+        "collections",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "personality.py": {
+      "size_bytes": 16564,
+      "mtime": 1773889145.2342124,
+      "summary": "Personality & Emotion Module",
+      "classes": [
+        "PersonalityEngine"
+      ],
+      "methods": [
+        "__init__",
+        "detect_emotion_from_command",
+        "get_agentic_thought",
+        "get_emotion_aware_response",
+        "add_personality",
+        "get_greeting",
+        "get_welcome_greeting",
+        "get_processing_message",
+        "get_confirmation_message",
+        "add_authority_respect"
+      ],
+      "important_imports": [
+        "random",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "resilient_execution_bridge.py": {
+      "size_bytes": 17854,
+      "mtime": 1773442682.4671996,
+      "summary": "\ud83d\udea8 RESILIENT EXECUTION BRIDGE - FIXES API GATEWAY BOTTLENECK",
+      "classes": [
+        "ExecutionStrategy",
+        "ResilientExecutionBridge"
+      ],
+      "methods": [
+        "__init__",
+        "_get_success_rate",
+        "get_metrics",
+        "get_status"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "uuid",
+        "typing",
+        "dataclasses",
+        "datetime",
+        "logging",
+        "enum",
+        "core"
+      ]
+    },
+    "vision_integration.py": {
+      "size_bytes": 12496,
+      "mtime": 1773389768.5328307,
+      "summary": "Vision Mode Integration with JARVIS Brain",
+      "classes": [
+        "VisionIntegrationController"
+      ],
+      "methods": [
+        "__init__",
+        "is_vision_command",
+        "process_vision_command",
+        "_handle_activation",
+        "_handle_deactivation",
+        "_handle_query",
+        "_handle_screen_task",
+        "get_visual_context_for_llm",
+        "incorporate_visual_context",
+        "get_brain_integration_config"
+      ],
+      "important_imports": [
+        "json",
+        "re",
+        "typing",
+        "core",
+        "utils"
+      ]
+    },
+    "agent_pool_manager.py": {
+      "size_bytes": 16256,
+      "mtime": 1773351469.9361215,
+      "summary": "Unified Agent Pool Manager",
+      "classes": [
+        "AgentHealth",
+        "LoadBalanceStrategy",
+        "AgentCapability",
+        "AgentHealthMetrics",
+        "AgentRegistry",
+        "AgentPoolManager"
+      ],
+      "methods": [
+        "get_reliability_score",
+        "__post_init__",
+        "__init__",
+        "register_agent",
+        "unregister_agent",
+        "find_agents_by_capability",
+        "find_agent_by_type",
+        "select_agent",
+        "_get_candidates",
+        "_select_round_robin"
+      ],
+      "important_imports": [
+        "asyncio",
+        "threading",
+        "typing",
+        "datetime",
+        "dataclasses",
+        "enum",
+        "json",
+        "uuid",
+        "utils"
+      ]
+    },
+    "emotional_intelligence.py": {
+      "size_bytes": 20846,
+      "mtime": 1772127860.6810582,
+      "summary": "JARVIS Emotional Intelligence Engine",
+      "classes": [
+        "EmotionState",
+        "EmotionalIntelligence"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__repr__",
+        "__init__",
+        "_load_state",
+        "_save_state",
+        "detect_emotion",
+        "get_empathetic_prefix",
+        "get_response_style_hints",
+        "get_mood_trajectory"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "re",
+        "time",
+        "collections",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "immune_system.py": {
+      "size_bytes": 36569,
+      "mtime": 1772840381.500431,
+      "summary": "JARVIS Immune System \u2014 Root-Cause Self-Healing & Learning Engine",
+      "classes": [
+        "ErrorFingerprint",
+        "ImmunityMemory",
+        "PatchSafeguard",
+        "RootCauseAnalyzer",
+        "JarvisImmuneSystem"
+      ],
+      "methods": [
+        "__init__",
+        "_load",
+        "save",
+        "has_known_fix",
+        "store_fix",
+        "record_failure",
+        "increment_fix_usage",
+        "__init__",
+        "backup_file",
+        "apply_patch"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "time",
+        "ast",
+        "hashlib",
+        "shutil",
+        "subprocess",
+        "traceback",
+        "logging",
+        "typing",
+        "datetime",
+        "pathlib"
+      ]
+    },
+    "context_manager.py": {
+      "size_bytes": 10874,
+      "mtime": 1770727391.8706965,
+      "summary": "Context Manager Module",
+      "classes": [
+        "UserContext",
+        "ContextAware"
+      ],
+      "methods": [
+        "__init__",
+        "_default_context",
+        "_default_emotional_state",
+        "_load_json",
+        "_save_json",
+        "update_context",
+        "add_preference",
+        "get_preference",
+        "add_to_favorites",
+        "update_emotional_state"
+      ],
+      "important_imports": [
+        "json",
+        "pathlib",
+        "datetime",
+        "typing",
+        "utils"
+      ]
+    },
+    "advanced_skills_engine.py": {
+      "size_bytes": 30988,
+      "mtime": 1773445528.7645278,
+      "summary": "ADVANCED AGENTIC SKILLS ENHANCEMENT",
+      "classes": [
+        "SkillCategory",
+        "ProfessionalSkill",
+        "AdvancedSkillsEngine"
+      ],
+      "methods": [
+        "get_reliability",
+        "__init__",
+        "_initialize_core_skills",
+        "get_skill",
+        "get_domain_expertise",
+        "get_all_skills",
+        "get_skills_by_category",
+        "get_skill_summary"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "json",
+        "asyncio",
+        "utils"
+      ]
+    },
+    "vision_monitor.py": {
+      "size_bytes": 5157,
+      "mtime": 1772921408.1339931,
+      "summary": "Background Monitor \u2014 JARVIS's proactive 'Eyes'.",
+      "classes": [
+        "LiveScreenMonitor"
+      ],
+      "methods": [
+        "__init__",
+        "_initialize_vision",
+        "start",
+        "stop",
+        "_monitor_loop",
+        "_detect_visual_incident",
+        "_handle_incident",
+        "get_status"
+      ],
+      "important_imports": [
+        "threading",
+        "time",
+        "logging",
+        "os",
+        "typing",
+        "core"
+      ]
+    },
+    "offline_queue.py": {
+      "size_bytes": 13890,
+      "mtime": 1771787962.6738493,
+      "summary": "JARVIS Offline Queue & Wake Behavior",
+      "classes": [
+        "OfflineQueue"
+      ],
+      "methods": [
+        "__init__",
+        "heartbeat",
+        "is_local_online",
+        "set_local_offline",
+        "set_local_error",
+        "get_status_summary",
+        "wake_response",
+        "route_task",
+        "enqueue",
+        "get_pending_tasks"
+      ],
+      "important_imports": [
+        "json",
+        "time",
+        "datetime",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "memory_manager.py": {
+      "size_bytes": 12235,
+      "mtime": 1773886868.7626035,
+      "summary": "Unified Memory Manager for JARVIS",
+      "classes": [
+        "MemoryManager"
+      ],
+      "methods": [
+        "__init__",
+        "add_turn",
+        "add_user_message",
+        "add_assistant_message",
+        "get_context",
+        "get_context_string",
+        "remember",
+        "recall",
+        "get_all_facts",
+        "remember_fact"
+      ],
+      "important_imports": [
+        "typing",
+        "utils"
+      ]
+    },
+    "contacts.py": {
+      "size_bytes": 8722,
+      "mtime": 1771578423.903871,
+      "summary": "Contact Manager Module",
+      "classes": [
+        "ContactManager"
+      ],
+      "methods": [
+        "__init__",
+        "_load_contacts",
+        "_save_contacts",
+        "add_contact",
+        "find_contact",
+        "get_contact_by_id",
+        "get_contact_number",
+        "list_contacts",
+        "delete_contact",
+        "import_from_dict"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "integrate_telegram_bridge.py": {
+      "size_bytes": 14523,
+      "mtime": 1773594958.894806,
+      "summary": "AUTOMATED TELEGRAM BRIDGE INTEGRATION HELPER",
+      "classes": [
+        "TelegramBridgeIntegrator"
+      ],
+      "methods": [
+        "__init__",
+        "create_backup",
+        "read_file",
+        "write_file",
+        "add_import",
+        "add_bridge_init",
+        "replace_blocking_api_call",
+        "integrate"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "shutil",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "nervous_system.py": {
+      "size_bytes": 23629,
+      "mtime": 1773887998.0049362,
+      "summary": "JARVIS Central Nervous System (CNS)",
+      "classes": [
+        "AutonomyLevel",
+        "VitalSigns",
+        "CentralNervousSystem"
+      ],
+      "methods": [
+        "__init__",
+        "pulse",
+        "record_action",
+        "record_error",
+        "record_heal",
+        "uptime_minutes",
+        "success_rate",
+        "health_score",
+        "to_dict",
+        "__init__"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "time",
+        "logging",
+        "threading",
+        "traceback",
+        "typing",
+        "datetime"
+      ]
+    },
+    "test_autonomous_executor.py": {
+      "size_bytes": 16533,
+      "mtime": 1773438627.6499546,
+      "summary": "TEST SUITE: Autonomous Task Executor Verification",
+      "classes": [
+        "TestRunner"
+      ],
+      "methods": [
+        "__init__",
+        "test_result",
+        "print_summary"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "sys",
+        "datetime",
+        "core"
+      ]
+    },
+    "unified_orchestrator.py": {
+      "size_bytes": 6582,
+      "mtime": 1772060103.139589,
+      "summary": "The central nervous system linking Telegram Commands to Multi-Agent Workflows",
+      "classes": [
+        "UnifiedOrchestrator"
+      ],
+      "methods": [
+        "__init__",
+        "_write_jsonl_log",
+        "cmd_agent",
+        "cmd_preview",
+        "cmd_files",
+        "cmd_open",
+        "cmd_change",
+        "cmd_rollback",
+        "cmd_deploy_request",
+        "cmd_deploy_confirm"
+      ],
+      "important_imports": [
+        "logging",
+        "asyncio",
+        "typing",
+        "core",
+        "core",
+        "core"
+      ]
+    },
+    "swarm_controller.py": {
+      "size_bytes": 30912,
+      "mtime": 1772839074.9055219,
+      "summary": "JARVIS Agent Swarm Controller \u2014 Autonomous Multi-Agent Orchestration",
+      "classes": [
+        "AgentType",
+        "AgentStatus",
+        "TaskStatus",
+        "SwarmAgent",
+        "SwarmTask",
+        "SwarmMission",
+        "SwarmController"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "can_execute",
+        "to_dict",
+        "__init__",
+        "add_task",
+        "completed_tasks",
+        "is_complete",
+        "progress"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "uuid",
+        "json",
+        "time",
+        "asyncio",
+        "threading",
+        "logging",
+        "traceback",
+        "typing",
+        "datetime",
+        "enum",
+        "collections",
+        "concurrent"
+      ]
+    },
+    "mission_control.py": {
+      "size_bytes": 24560,
+      "mtime": 1773000187.1021452,
+      "summary": "JARVIS Agentic Core - AGI Mission Controller",
+      "classes": [
+        "MissionStep",
+        "Mission",
+        "AgenticMissionControl"
+      ],
+      "methods": [
+        "__init__",
+        "__init__",
+        "__init__",
+        "is_mission_worthy",
+        "plan_mission",
+        "_extract_json",
+        "execute",
+        "_build_task_graph",
+        "execute_mission",
+        "classify_task"
+      ],
+      "important_imports": [
+        "json",
+        "time",
+        "typing",
+        "utils",
+        "core",
+        "core"
+      ]
+    },
+    "memory.py": {
+      "size_bytes": 2104,
+      "mtime": 1769458019.0,
+      "summary": "Conversation Memory Module",
+      "classes": [
+        "ConversationMemory"
+      ],
+      "methods": [
+        "__init__",
+        "add_user_message",
+        "add_assistant_message",
+        "get_context",
+        "get_all_messages",
+        "clear",
+        "get_session_duration",
+        "search_history"
+      ],
+      "important_imports": [
+        "typing",
+        "datetime",
+        "collections",
+        "utils"
+      ]
+    },
+    "screen_intelligence_system.py": {
+      "size_bytes": 41497,
+      "mtime": 1773420148.6908617,
+      "summary": "JARVIS SCREEN INTELLIGENCE & AUTONOMOUS EXECUTION SYSTEM",
+      "classes": [
+        "UIElementType",
+        "UIElement",
+        "ScreenFrame",
+        "AdvancedScreenComprehension",
+        "ScreenMemoryEntry",
+        "IntelligentScreenMemory",
+        "ScreenSkillIntegration",
+        "ScreenTask",
+        "MultiTaskOrchestrator",
+        "LearningEntry",
+        "SelfLearningSystem",
+        "AutonomousDecisionMaker",
+        "MasterScreenIntelligenceSystem"
+      ],
+      "methods": [
+        "to_dict",
+        "to_dict",
+        "__init__",
+        "_extract_ui_elements",
+        "_extract_text_content",
+        "_detect_screen_state",
+        "_semantic_analysis",
+        "_detect_potential_tasks",
+        "_detect_changes",
+        "_find_similar_frames"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "json",
+        "asyncio",
+        "time",
+        "threading",
+        "uuid",
+        "abc",
+        "hashlib",
+        "utils"
+      ]
+    },
+    "intent_router.py": {
+      "size_bytes": 10007,
+      "mtime": 1772717215.317331,
+      "summary": "JARVIS Intent Router \u2014 Command Classification Engine",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "re",
+        "logging",
+        "typing"
+      ]
+    },
+    "permission_gates.py": {
+      "size_bytes": 16311,
+      "mtime": 1771786615.5191267,
+      "summary": "Permission Gates for JARVIS Executive AGI Agent",
+      "classes": [
+        "GateDecision",
+        "PermissionGates"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "_load_pending",
+        "_save_pending",
+        "_audit_log",
+        "evaluate_send_gate",
+        "evaluate_schedule_gate",
+        "evaluate_message_gate",
+        "queue_approval"
+      ],
+      "important_imports": [
+        "json",
+        "re",
+        "datetime",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "debug_engine.py": {
+      "size_bytes": 26468,
+      "mtime": 1772838967.959241,
+      "summary": "JARVIS Auto-Debug Engine \u2014 Intelligent Error Analysis & Resolution",
+      "classes": [
+        "BugReport",
+        "DebugEngine"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "analyze_traceback",
+        "find_bug_location",
+        "generate_fix",
+        "validate_patch",
+        "analyze_and_fix",
+        "analyze_log_file",
+        "_extract_location"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "re",
+        "ast",
+        "json",
+        "traceback",
+        "logging",
+        "typing",
+        "datetime",
+        "collections"
+      ]
+    },
+    "self_heal_engine.py": {
+      "size_bytes": 24066,
+      "mtime": 1772838794.0310419,
+      "summary": "JARVIS Self-Healing Engine v2 \u2014 Runtime Fault Tolerance Layer",
+      "classes": [
+        "ModuleStatus",
+        "FailureRecord",
+        "ModuleHealth",
+        "SelfHealEngineV2"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "failure_rate",
+        "record_failure",
+        "record_recovery",
+        "to_dict",
+        "__init__",
+        "register_module",
+        "on_failure"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "time",
+        "json",
+        "asyncio",
+        "threading",
+        "traceback",
+        "importlib",
+        "logging",
+        "typing",
+        "datetime",
+        "collections",
+        "enum"
+      ]
+    },
+    "knowledge_graph.py": {
+      "size_bytes": 27512,
+      "mtime": 1772668341.420031,
+      "summary": "JARVIS Advanced Knowledge Graph Engine",
+      "classes": [
+        "Entity",
+        "Relationship",
+        "KnowledgeGraph"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "to_dict",
+        "__init__",
+        "_load",
+        "_save",
+        "_index_entity",
+        "detect_domain",
+        "add_entity"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "time",
+        "re",
+        "collections",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "jarvis_autonomous_training.py": {
+      "size_bytes": 47134,
+      "mtime": 1773364000.6507778,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "SystemHealth",
+        "AutonomyLevel",
+        "SystemDiagnostic",
+        "TrainingResult",
+        "ProductionReadinessReport",
+        "AutonomousSystemsDiagnostic",
+        "AutonomousTrainingEngine",
+        "ProductionReadinessAssessor",
+        "JarvisAutonomousTrainer"
+      ],
+      "methods": [
+        "__init__",
+        "run_full_diagnostic",
+        "_test_master_agentic",
+        "_test_autonomous_evolution",
+        "_test_comprehensive_healing",
+        "_test_agent_engine",
+        "_test_cns_system",
+        "_test_mission_control",
+        "_test_autonomy_manager",
+        "_test_skill_coordination"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "time",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "autonomous_command_parser.py": {
+      "size_bytes": 12483,
+      "mtime": 1773390855.3172104,
+      "summary": "JARVIS Autonomous Command Parser",
+      "classes": [
+        "CommandCategory",
+        "ParsedCommand",
+        "AutonomousCommandParser"
+      ],
+      "methods": [
+        "__init__",
+        "parse",
+        "_match_patterns",
+        "format_for_display"
+      ],
+      "important_imports": [
+        "re",
+        "typing",
+        "dataclasses",
+        "enum",
+        "utils"
+      ]
+    },
+    "learning_engine.py": {
+      "size_bytes": 14273,
+      "mtime": 1773351469.9390671,
+      "summary": "Continuous Feedback & Learning Engine",
+      "classes": [
+        "OutcomeType",
+        "ExecutionOutcome",
+        "StrategyPerformance",
+        "AgentLearningProfile",
+        "LearningEngine"
+      ],
+      "methods": [
+        "__init__",
+        "record_execution",
+        "_update_agent_profile",
+        "_extract_patterns",
+        "get_best_strategies",
+        "get_agent_insights",
+        "get_failure_analysis",
+        "identify_bottlenecks",
+        "recommend_optimizations",
+        "learn_from_outcome"
+      ],
+      "important_imports": [
+        "json",
+        "typing",
+        "dataclasses",
+        "datetime",
+        "enum",
+        "collections",
+        "statistics",
+        "threading",
+        "utils"
+      ]
+    },
+    "ethical_framework.py": {
+      "size_bytes": 19560,
+      "mtime": 1772127938.8314648,
+      "summary": "JARVIS Ethical & Moral Framework",
+      "classes": [
+        "RiskLevel",
+        "EthicalFramework"
+      ],
+      "methods": [
+        "__init__",
+        "_load_config",
+        "assess_risk",
+        "_check_hard_boundaries",
+        "_check_rate_limits",
+        "_escalate_risk_if_needed",
+        "_generate_explanation",
+        "explain_decision",
+        "explain_action_chain",
+        "check_moral_alignment"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "time",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "deployment_validator.py": {
+      "size_bytes": 3478,
+      "mtime": 1772060075.3428054,
+      "summary": "Verifies URLs mathematically from deploy outputs instead of hallucinating.",
+      "classes": [
+        "DeployValidator"
+      ],
+      "methods": [
+        "__init__",
+        "extract_url_from_stdout",
+        "verify_http_200",
+        "validate_deployment"
+      ],
+      "important_imports": [
+        "subprocess",
+        "re",
+        "urllib",
+        "logging"
+      ]
+    },
+    "crew_system.py": {
+      "size_bytes": 27189,
+      "mtime": 1772122716.8319173,
+      "summary": "JARVIS Multi-Agent Crew System",
+      "classes": [
+        "AgentTask",
+        "CrewMission",
+        "CrewLeader"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "add_task",
+        "get_next_task",
+        "is_complete",
+        "summary",
+        "__init__",
+        "set_brain",
+        "get_agent_count"
+      ],
+      "important_imports": [
+        "json",
+        "time",
+        "re",
+        "threading",
+        "typing",
+        "datetime",
+        "pathlib",
+        "utils",
+        "config"
+      ]
+    },
+    "tool_registry.py": {
+      "size_bytes": 6786,
+      "mtime": 1773886866.7554822,
+      "summary": "Tool Registry for JARVIS",
+      "classes": [
+        "ToolEntry",
+        "ToolRegistry"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "register",
+        "get",
+        "__getitem__",
+        "__contains__",
+        "find_by_capability",
+        "find_all_by_capability",
+        "get_entry",
+        "list_tools"
+      ],
+      "important_imports": [
+        "typing",
+        "dataclasses",
+        "utils"
+      ]
+    },
+    "response_timeout.py": {
+      "size_bytes": 0,
+      "mtime": 1773367699.2985458,
+      "summary": "",
+      "classes": [],
+      "methods": [],
+      "important_imports": []
+    },
+    "enterprise_monitoring.py": {
+      "size_bytes": 19198,
+      "mtime": 1773421329.9637926,
+      "summary": "ENTERPRISE JARVIS MONITORING DASHBOARD & ANALYTICS",
+      "classes": [
+        "EnterpriseMonitoringDashboard",
+        "AlertLevel",
+        "EnterpriseAlertingSystem",
+        "PeriodicMonitoring"
+      ],
+      "methods": [
+        "__init__",
+        "generate_dashboard",
+        "_get_autonomy_metrics",
+        "_get_skills_metrics",
+        "_get_decisions_metrics",
+        "_get_operations_metrics",
+        "_get_resources_metrics",
+        "_get_risks_metrics",
+        "_get_health_metrics",
+        "_get_summary"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "datetime",
+        "collections",
+        "asyncio",
+        "json"
+      ]
+    },
+    "clap_detector.py": {
+      "size_bytes": 5848,
+      "mtime": 1776597148.4001412,
+      "summary": "Clap Detector \u2014 Real-Time Double-Clap Recognition",
+      "classes": [
+        "ClapDetector"
+      ],
+      "methods": [
+        "on_double_clap",
+        "start",
+        "stop",
+        "_process_audio_block",
+        "_safe_callback",
+        "_listen_loop",
+        "calibrate"
+      ],
+      "important_imports": [
+        "threading",
+        "time",
+        "numpy",
+        "typing",
+        "utils"
+      ]
+    },
+    "test_telegram_bridge.py": {
+      "size_bytes": 23005,
+      "mtime": 1773444400.685724,
+      "summary": "TELEGRAM EXECUTION BRIDGE - COMPREHENSIVE TEST SUITE",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "json",
+        "sys",
+        "pathlib",
+        "unittest",
+        "typing",
+        "core",
+        "utils"
+      ]
+    },
+    "session_manager.py": {
+      "size_bytes": 8801,
+      "mtime": 1772061856.4382808,
+      "summary": "Enterprise Session Manager handling chat state, persistence, quotas, and approvals.",
+      "classes": [
+        "AuditLogger",
+        "QuotaManager",
+        "SessionManager"
+      ],
+      "methods": [
+        "__init__",
+        "log",
+        "check_quota",
+        "__init__",
+        "_init_db",
+        "ensure_session",
+        "_save_session",
+        "set_mode",
+        "set_active_project",
+        "get_active_project"
+      ],
+      "important_imports": [
+        "os",
+        "time",
+        "json",
+        "sqlite3",
+        "uuid",
+        "logging",
+        "typing"
+      ]
+    },
+    "agent_mode.py": {
+      "size_bytes": 23960,
+      "mtime": 1773015286.675143,
+      "summary": "JARVIS Agent Mode \u2014 Production-Level Autonomous Computer Control",
+      "classes": [
+        "AppleScriptBridge",
+        "ScreenAwareness",
+        "AgentMode"
+      ],
+      "methods": [
+        "__init__",
+        "capture",
+        "get_screen_context",
+        "_cleanup",
+        "__init__",
+        "activate",
+        "deactivate",
+        "execute_goal",
+        "_think_next_step",
+        "_execute_action"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "time",
+        "subprocess",
+        "logging",
+        "typing",
+        "datetime"
+      ]
+    },
+    "soul.py": {
+      "size_bytes": 24428,
+      "mtime": 1772750108.5983064,
+      "summary": "JARVIS SOUL: The Supreme Agentic Core (The \"Demon\")",
+      "classes": [
+        "ThinkingEngine",
+        "AutonomousExecutor",
+        "JarvisSoul"
+      ],
+      "methods": [
+        "__init__",
+        "think",
+        "_fallback_think",
+        "reflect",
+        "__init__",
+        "execute_plan",
+        "stop",
+        "__init__",
+        "activate",
+        "deactivate"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "time",
+        "logging",
+        "threading",
+        "subprocess",
+        "traceback",
+        "typing",
+        "datetime",
+        "core",
+        "core",
+        "core"
+      ]
+    },
+    "autonomous_task_execution.py": {
+      "size_bytes": 34455,
+      "mtime": 1773390855.3172843,
+      "summary": "JARVIS Autonomous Task Execution System",
+      "classes": [
+        "TaskType",
+        "PermissionLevel",
+        "TaskStatus",
+        "TaskResult",
+        "PermissionGrant",
+        "JavaScriptExecutor",
+        "AppleScriptExecutor",
+        "ScreenInteractionExecutor",
+        "SocialMediaExecutor",
+        "PermissionManager",
+        "AutonomousTaskExecutor"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "_execute_nodejs",
+        "_execute_browser_js",
+        "_wrap_nodejs_code",
+        "get_execution_history",
+        "__init__",
+        "click_at_position",
+        "type_text",
+        "get_active_app"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "json",
+        "asyncio",
+        "time",
+        "subprocess",
+        "re",
+        "threading",
+        "uuid",
+        "traceback",
+        "collections",
+        "abc",
+        "utils"
+      ]
+    },
+    "agentic_core_unified.py": {
+      "size_bytes": 22003,
+      "mtime": 1773351469.9355953,
+      "summary": "Unified Agentic Core for JARVIS - True Autonomous AI Agent",
+      "classes": [
+        "AgentState",
+        "ExecutionPriority",
+        "TaskStatus",
+        "Goal",
+        "Task",
+        "ExecutionPlan",
+        "StateManager",
+        "GoalEngine",
+        "PlanningEngine",
+        "DelegationEngine",
+        "LearningFeedbackEngine",
+        "AgenticCore"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "register_observer",
+        "notify_observers",
+        "update_goal",
+        "update_task",
+        "get_state",
+        "set_agent_status",
+        "get_agent_status",
+        "__init__"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "time",
+        "typing",
+        "dataclasses",
+        "datetime",
+        "enum",
+        "threading",
+        "collections",
+        "uuid",
+        "utils"
+      ]
+    },
+    "ui_engine.py": {
+      "size_bytes": 3181,
+      "mtime": 1772064229.8089528,
+      "summary": "Transforms raw ideas or static HTML into full modern SaaS components via Next.js and Tailwind.",
+      "classes": [
+        "UIEngine"
+      ],
+      "methods": [
+        "__init__",
+        "generate_ui_preview",
+        "apply_theme",
+        "set_animation_level",
+        "generate_redesign_plan"
+      ],
+      "important_imports": [
+        "logging",
+        "typing"
+      ]
+    },
+    "replay_harness.py": {
+      "size_bytes": 1905,
+      "mtime": 1772199779.178376,
+      "summary": "Reproduces failures from stored action metadata for test verification.",
+      "classes": [
+        "ReplayHarness"
+      ],
+      "methods": [
+        "__init__",
+        "replay_last_failure"
+      ],
+      "important_imports": [
+        "json",
+        "logging",
+        "typing",
+        "core"
+      ]
+    },
+    "decision_engine.py": {
+      "size_bytes": 10593,
+      "mtime": 1773594958.8974943,
+      "summary": "Simple neural network for utility estimation (Step 4 & 8)",
+      "classes": [
+        "NeuralPolicyNet",
+        "DecisionEngine"
+      ],
+      "methods": [
+        "__init__",
+        "forward",
+        "__init__",
+        "evaluate_action",
+        "_neural_utility_estimate",
+        "_calculate_heuristic_utility",
+        "_assess_risk",
+        "_generate_explanation",
+        "get_strategic_briefing"
+      ],
+      "important_imports": [
+        "math",
+        "random",
+        "json",
+        "os",
+        "typing",
+        "utils"
+      ]
+    },
+    "socket_server.py": {
+      "size_bytes": 7975,
+      "mtime": 1773002024.4843943,
+      "summary": "JARVIS OWN API TO COMPLETE ANY TASKS.",
+      "classes": [
+        "SocketManager"
+      ],
+      "methods": [
+        "start",
+        "emit",
+        "on"
+      ],
+      "important_imports": [
+        "threading",
+        "flask",
+        "flask_socketio",
+        "flask_cors",
+        "logging",
+        "os",
+        "pathlib"
+      ]
+    },
+    "project_state_manager.py": {
+      "size_bytes": 4775,
+      "mtime": 1772060058.0186632,
+      "summary": "Manages workspace projects, snapshots, diffs, and rollbacks for the SaaS Factory.",
+      "classes": [
+        "ProjectStateManager"
+      ],
+      "methods": [
+        "__init__",
+        "_get_project_path",
+        "_get_snapshot_dir",
+        "create_snapshot",
+        "rollback",
+        "list_files",
+        "read_file",
+        "write_file"
+      ],
+      "important_imports": [
+        "os",
+        "shutil",
+        "time",
+        "json",
+        "logging",
+        "uuid",
+        "typing"
+      ]
+    },
+    "self_healing_error_manager.py": {
+      "size_bytes": 25098,
+      "mtime": 1773429872.4831395,
+      "summary": "SELF-HEALING ERROR MANAGEMENT FOR JARVIS",
+      "classes": [
+        "ErrorSeverity",
+        "RecoveryStrategy",
+        "ErrorPattern",
+        "RecoveryAttempt",
+        "ErrorEvent",
+        "SelfHealingErrorManager"
+      ],
+      "methods": [
+        "__init__",
+        "_assess_severity",
+        "_find_past_solutions",
+        "get_error_summary",
+        "get_component_health",
+        "get_recovery_metrics",
+        "export_error_knowledge_base"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "uuid",
+        "hashlib",
+        "traceback",
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "logging",
+        "json"
+      ]
+    },
+    "enhanced_voice_listener.py": {
+      "size_bytes": 10661,
+      "mtime": 1773596619.9196644,
+      "summary": "Enhanced Voice Listener - Improved Speech Recognition for JARVIS",
+      "classes": [
+        "EnhancedVoiceListener"
+      ],
+      "methods": [
+        "__init__",
+        "_configure_for_accuracy"
+      ],
+      "important_imports": [
+        "os",
+        "threading",
+        "time",
+        "logging",
+        "typing"
+      ]
+    },
+    "service_registry.py": {
+      "size_bytes": 3435,
+      "mtime": 1773886832.2069275,
+      "summary": "Service Registry for JARVIS",
+      "classes": [
+        "ServiceRegistry"
+      ],
+      "methods": [
+        "__init__",
+        "register",
+        "get_service",
+        "require_service",
+        "has_service",
+        "list_services",
+        "__contains__",
+        "__repr__"
+      ],
+      "important_imports": [
+        "typing",
+        "utils"
+      ]
+    },
+    "continuous_learning.py": {
+      "size_bytes": 21609,
+      "mtime": 1772839230.4765482,
+      "summary": "JARVIS Continuous Learning Engine v2 \u2014 Self-Improvement Through Experience",
+      "classes": [
+        "Interaction",
+        "ContinuousLearningEngine"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "learn_from_interaction",
+        "learn_from_interactions",
+        "update_memory_embeddings",
+        "optimize_prompt_templates",
+        "periodic_analysis",
+        "analyze_and_improve",
+        "_analyze_command_patterns"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "time",
+        "re",
+        "typing",
+        "datetime",
+        "collections",
+        "logging"
+      ]
+    },
+    "hybrid_orchestrator.py": {
+      "size_bytes": 9927,
+      "mtime": 1772052821.280102,
+      "summary": "Blueprint 1: Local \u2194 Cloud Hybrid Adapter. Routes light models locally and heavy models to Cloud API.",
+      "classes": [
+        "CloudLocalRouter",
+        "RLScoringEngine",
+        "HybridOrchestrator"
+      ],
+      "methods": [
+        "__init__",
+        "call_local",
+        "call_cloud",
+        "generate",
+        "__init__",
+        "evaluate_output",
+        "update_weights",
+        "__init__",
+        "_refine_and_classify_goal",
+        "_run_worker"
+      ],
+      "important_imports": [
+        "asyncio",
+        "aiohttp",
+        "time",
+        "json",
+        "logging",
+        "faiss",
+        "numpy",
+        "re",
+        "typing"
+      ]
+    },
+    "hierarchical_goal_decomposer.py": {
+      "size_bytes": 23669,
+      "mtime": 1773433009.459338,
+      "summary": "TIER 2: HIERARCHICAL GOAL DECOMPOSER",
+      "classes": [
+        "GoalComplexity",
+        "GoalPriority",
+        "SubGoal",
+        "GoalDecomposition",
+        "GoalAnalyzer",
+        "HierarchicalGoalDecomposer"
+      ],
+      "methods": [
+        "__init__",
+        "analyze_complexity",
+        "estimate_base_time",
+        "__init__",
+        "_decompose_simple_goal",
+        "_decompose_medium_goal",
+        "_decompose_complex_goal",
+        "_add_dependencies",
+        "_optimize_execution_order",
+        "_identify_parallel_execution"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "json",
+        "asyncio",
+        "uuid",
+        "utils"
+      ]
+    },
+    "voice.py": {
+      "size_bytes": 18399,
+      "mtime": 1773596619.9178467,
+      "summary": "Context manager to suppress C-level stderr (PortAudio warnings)",
+      "classes": [
+        "VoiceInterface"
+      ],
+      "methods": [
+        "__init__",
+        "speak",
+        "listen",
+        "_listen_with_microphone",
+        "stop_stream",
+        "close",
+        "_text_input_fallback"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "shutil",
+        "threading",
+        "time",
+        "warnings",
+        "sys",
+        "typing",
+        "utils",
+        "config",
+        "contextlib"
+      ]
+    },
+    "app_generator.py": {
+      "size_bytes": 10486,
+      "mtime": 1772789015.3408134,
+      "summary": "AGI App & Code Generator Module",
+      "classes": [
+        "AppGenerator"
+      ],
+      "methods": [
+        "__init__",
+        "load_registry",
+        "save_registry",
+        "call_agi_llm_for_code",
+        "generate_web_app",
+        "generate_python_script",
+        "list_apps",
+        "get_app_info",
+        "open_app",
+        "customize_app"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "subprocess",
+        "pathlib",
+        "typing",
+        "datetime",
+        "utils",
+        "config"
+      ]
+    },
+    "autonomous_task_executor.py": {
+      "size_bytes": 39813,
+      "mtime": 1773594958.8934493,
+      "summary": "AUTONOMOUS TASK EXECUTOR - FIXES JARVIS EXECUTION ISSUES",
+      "classes": [
+        "CommandType",
+        "CommandParser",
+        "ExecutionStrategy",
+        "StrategyManager",
+        "ScreenElement",
+        "ScreenInteractionExecutor",
+        "ExecutedTask",
+        "AutonomousLearningEngine",
+        "AutonomousTaskExecutor"
+      ],
+      "methods": [
+        "__init__",
+        "parse",
+        "_determine_type",
+        "_extract_entities",
+        "_extract_location_hints",
+        "_check_if_retry",
+        "_calculate_similarity",
+        "_calculate_confidence",
+        "record_success",
+        "record_failure"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "uuid",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "collections",
+        "logging"
+      ]
+    },
+    "brain.py": {
+      "size_bytes": 284952,
+      "mtime": 1776598358.0533886,
+      "summary": "AI Brain Module",
+      "classes": [
+        "JarvisBrain"
+      ],
+      "methods": [
+        "_emit_thought",
+        "__init__",
+        "_test_connection",
+        "normalize_steps",
+        "respond",
+        "process_command",
+        "process_multi_command",
+        "_handle_pending_action",
+        "_instant_command_parse",
+        "_try_fast_response"
+      ],
+      "important_imports": [
+        "os",
+        "skills",
+        "json",
+        "requests",
+        "time",
+        "re",
+        "google",
+        "typing",
+        "datetime",
+        "threading",
+        "core",
+        "utils",
+        "config",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "core",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "core",
+        "core",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "utils",
+        "skills",
+        "core",
+        "skills",
+        "skills",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "core",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "skills",
+        "core"
+      ]
+    },
+    "action_validator.py": {
+      "size_bytes": 11015,
+      "mtime": 1772912885.3711889,
+      "summary": "JARVIS Action Validator \u2014 Execution Safety Layer",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "re",
+        "sys",
+        "logging",
+        "typing",
+        "urllib"
+      ]
+    },
+    "autonomy_manager.py": {
+      "size_bytes": 4631,
+      "mtime": 1772976699.9214869,
+      "summary": "JARVIS Autonomy Manager",
+      "classes": [
+        "AutonomyManager"
+      ],
+      "methods": [
+        "__init__",
+        "get_status",
+        "unleash_full_autonomy",
+        "restrain_autonomy",
+        "process_autonomy_command"
+      ],
+      "important_imports": [
+        "time",
+        "logging",
+        "threading",
+        "typing",
+        "core",
+        "core"
+      ]
+    },
+    "collaboration_engine.py": {
+      "size_bytes": 15843,
+      "mtime": 1772128093.7070808,
+      "summary": "JARVIS Human-AI Collaboration & Explainability Engine",
+      "classes": [
+        "ReasoningStep",
+        "ReasoningTrace",
+        "CollaborationEngine"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "add_step",
+        "finalize",
+        "to_explanation",
+        "to_dict",
+        "__init__",
+        "build_augmented_context",
+        "start_trace"
+      ],
+      "important_imports": [
+        "json",
+        "time",
+        "typing",
+        "datetime",
+        "utils"
+      ]
+    },
+    "autonomous_integration.py": {
+      "size_bytes": 19364,
+      "mtime": 1773437038.7856016,
+      "summary": "AUTONOMOUS INTEGRATION LAYER",
+      "classes": [
+        "AutonomousIntegrationCoordinator"
+      ],
+      "methods": [
+        "__init__",
+        "_log_startup_status",
+        "_execute_subgoal",
+        "_extract_intent",
+        "_determine_operation_type",
+        "_update_metrics",
+        "_log_metrics",
+        "get_metrics",
+        "get_status_summary"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "typing",
+        "dataclasses",
+        "datetime",
+        "core",
+        "core",
+        "core",
+        "utils"
+      ]
+    },
+    "reviewer.py": {
+      "size_bytes": 3644,
+      "mtime": 1773888606.6367173,
+      "summary": "Pipeline Reviewer (Execution Pipeline - Stage 4)",
+      "classes": [
+        "PipelineReviewer"
+      ],
+      "methods": [
+        "__init__",
+        "evaluate"
+      ],
+      "important_imports": [
+        "typing",
+        "utils",
+        "core"
+      ]
+    },
+    "deploy_adapters.py": {
+      "size_bytes": 4201,
+      "mtime": 1772064594.6344485,
+      "summary": "Enterprise Deployment Engine matching V8 ultra-strict specifications.",
+      "classes": [
+        "DeployManager"
+      ],
+      "methods": [
+        "__init__",
+        "_log_artifact",
+        "_extract_url",
+        "_verify_http",
+        "deploy_vercel"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "time",
+        "logging",
+        "subprocess",
+        "urllib",
+        "typing"
+      ]
+    },
+    "orchestrator.py": {
+      "size_bytes": 8461,
+      "mtime": 1772050993.5259268,
+      "summary": "Master Multi-Agent Orchestrator optimized for M1 8GB",
+      "classes": [
+        "Benchmark",
+        "AgentWeights",
+        "LightweightMemory",
+        "JarvisOrchestrator"
+      ],
+      "methods": [
+        "__init__",
+        "log",
+        "report",
+        "__init__",
+        "update",
+        "get_weight",
+        "__init__",
+        "_dummy_embed",
+        "add_memory",
+        "search_memory"
+      ],
+      "important_imports": [
+        "asyncio",
+        "aiohttp",
+        "time",
+        "json",
+        "logging",
+        "faiss",
+        "numpy",
+        "typing"
+      ]
+    },
+    "agentic_brain_enhancer.py": {
+      "size_bytes": 9962,
+      "mtime": 1773351470.011646,
+      "summary": "JARVIS Agentic Brain Enhancement",
+      "classes": [
+        "AgenticBrainEnhancer",
+        "AgenticBrainWrapper"
+      ],
+      "methods": [
+        "__init__",
+        "enhance_brain",
+        "_register_existing_skills_as_agents",
+        "_extract_capabilities_from_skill",
+        "_override_key_methods",
+        "activate_autonomous_mode",
+        "deactivate_autonomous_mode",
+        "get_agentic_status",
+        "get_agentic_insights",
+        "__init__"
+      ],
+      "important_imports": [
+        "asyncio",
+        "typing",
+        "datetime",
+        "json",
+        "threading",
+        "utils",
+        "core",
+        "core"
+      ]
+    },
+    "autonomous_decision_framework.py": {
+      "size_bytes": 25402,
+      "mtime": 1773433000.6534748,
+      "summary": "TIER 1: AUTONOMOUS DECISION FRAMEWORK",
+      "classes": [
+        "OperationType",
+        "DecisionTier",
+        "RiskAssessment",
+        "ConfidenceScore",
+        "AutonomousDecision",
+        "RiskAssessor",
+        "ConfidenceCalibrator",
+        "AutonomousDecisionFramework"
+      ],
+      "methods": [
+        "__init__",
+        "_generate_mitigations",
+        "_estimate_damage",
+        "__init__",
+        "_get_skill_accuracy",
+        "_get_api_reliability",
+        "_get_past_success_rate",
+        "_assess_system_health",
+        "_assess_dependency_reliability",
+        "_count_similar_executions"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "json",
+        "asyncio",
+        "uuid",
+        "utils"
+      ]
+    },
+    "telegram_command_center.py": {
+      "size_bytes": 2307,
+      "mtime": 1772060118.678007,
+      "summary": "Pure command router. Passes Telegram text directly into the ",
+      "classes": [
+        "TelegramCommandCenter"
+      ],
+      "methods": [
+        "__init__",
+        "route_command"
+      ],
+      "important_imports": [
+        "logging",
+        "asyncio",
+        "core"
+      ]
+    },
+    "intelligent_screen_interaction.py": {
+      "size_bytes": 28835,
+      "mtime": 1773429872.4831395,
+      "summary": "INTELLIGENT SCREEN INTERACTION FOR JARVIS",
+      "classes": [
+        "ElementType",
+        "UIElement",
+        "ClickAction",
+        "IntelligentScreenInteraction"
+      ],
+      "methods": [
+        "__init__",
+        "_parse_click_intent",
+        "_get_screen_elements",
+        "_verify_element",
+        "_check_in_viewport",
+        "_get_verification_failure_reason",
+        "_execute_click",
+        "_get_screen_state",
+        "_detect_page_change",
+        "_detect_new_modal"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "uuid",
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "logging",
+        "re",
+        "hashlib"
+      ]
+    },
+    "async_executor.py": {
+      "size_bytes": 12761,
+      "mtime": 1773351469.9390268,
+      "summary": "Async Execution Framework",
+      "classes": [
+        "ExecutionMode",
+        "TaskState",
+        "ExecutionMetrics",
+        "AsyncTask",
+        "AsyncExecutor"
+      ],
+      "methods": [
+        "get_duration",
+        "__lt__",
+        "__init__",
+        "register_callback",
+        "submit_task",
+        "submit_coroutine",
+        "wait_task",
+        "cancel_task",
+        "pause_task",
+        "resume_task"
+      ],
+      "important_imports": [
+        "asyncio",
+        "typing",
+        "dataclasses",
+        "datetime",
+        "enum",
+        "uuid",
+        "threading",
+        "collections",
+        "utils"
+      ]
+    },
+    "website_template.py": {
+      "size_bytes": 18396,
+      "mtime": 1771942602.037768,
+      "summary": "Professional Website Template for JARVIS Fallback",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "re",
+        "datetime"
+      ]
+    },
+    "twenty_second_century_training.py": {
+      "size_bytes": 47947,
+      "mtime": 1773361739.6970022,
+      "summary": "PHASE 5A+: 22ND CENTURY AI TRAINING SYSTEM",
+      "classes": [
+        "MemoryType",
+        "MemoryEntry",
+        "WisdomUnit",
+        "LongTermMemoryBrain",
+        "AIAgent",
+        "CollaborationTask",
+        "MultiAgentCollaborationFramework",
+        "GoalStatus",
+        "Goal",
+        "MissionStatement",
+        "AutonomousGoalSystem",
+        "HonestEvaluationType",
+        "HonestEvaluation",
+        "HonestEvaluationEngine",
+        "TwentySecondCenturyTrainingSystem"
+      ],
+      "methods": [
+        "__init__",
+        "store_experience",
+        "recall_memories",
+        "synthesize_wisdom",
+        "_link_related_memories",
+        "_memories_related",
+        "_calculate_relevance",
+        "_extract_pattern",
+        "get_memory_stats",
+        "__init__"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "json",
+        "asyncio",
+        "collections",
+        "utils"
+      ]
+    },
+    "v9_agentic_core.py": {
+      "size_bytes": 16868,
+      "mtime": 1772917596.308798,
+      "summary": "Consolidated constants for the Agentic Framework execution modes.",
+      "classes": [
+        "AgentMode",
+        "ModeController",
+        "IntentClassifier",
+        "MemorySystemUpgrade",
+        "ExecutionSafetyLayer",
+        "SelfImprovementProtocol",
+        "APIValidationLayer",
+        "RealWorldAgentCapabilities",
+        "V9AgenticCore"
+      ],
+      "methods": [
+        "__init__",
+        "set_mode",
+        "set_lock",
+        "can_execute",
+        "__init__",
+        "classify_and_switch",
+        "__init__",
+        "store_action",
+        "get_cooldown_remaining",
+        "is_repeated_task"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "logging",
+        "re",
+        "typing",
+        "datetime"
+      ]
+    },
+    "boss_preferences.py": {
+      "size_bytes": 11026,
+      "mtime": 1772209852.5058608,
+      "summary": "Boss Preferences Store for JARVIS Executive AGI Agent",
+      "classes": [
+        "BossPreferences"
+      ],
+      "methods": [
+        "__init__",
+        "_load",
+        "_save",
+        "get",
+        "set",
+        "add_vip",
+        "remove_vip",
+        "is_vip",
+        "add_trusted_domain",
+        "set_contact_tone"
+      ],
+      "important_imports": [
+        "json",
+        "pathlib",
+        "datetime",
+        "typing",
+        "utils"
+      ]
+    },
+    "rag_engine.py": {
+      "size_bytes": 5746,
+      "mtime": 1772904622.6083236,
+      "summary": "JARVIS Autonomous Knowledge Engine",
+      "classes": [
+        "KnowledgeEngine"
+      ],
+      "methods": [
+        "__init__",
+        "init_rag",
+        "learn_from_text",
+        "query",
+        "execute",
+        "get_context"
+      ],
+      "important_imports": [
+        "os",
+        "typing",
+        "utils"
+      ]
+    },
+    "command_interpreter.py": {
+      "size_bytes": 10674,
+      "mtime": 1770648275.4590168,
+      "summary": "Advanced Command Parser & Interpreter",
+      "classes": [
+        "CommandInterpreter"
+      ],
+      "methods": [
+        "__init__",
+        "_compile_patterns",
+        "parse_command",
+        "_calculate_confidence",
+        "understand_intent",
+        "suggest_next_command"
+      ],
+      "important_imports": [
+        "re",
+        "typing",
+        "utils"
+      ]
+    },
+    "update_manager.py": {
+      "size_bytes": 28908,
+      "mtime": 1771788264.3534873,
+      "summary": "JARVIS Update Manager",
+      "classes": [
+        "UpdateResult",
+        "UpdateManager"
+      ],
+      "methods": [
+        "__init__",
+        "to_telegram",
+        "__init__",
+        "preview",
+        "update",
+        "rollback",
+        "redo",
+        "get_status",
+        "export_config",
+        "_validate_schema"
+      ],
+      "important_imports": [
+        "json",
+        "copy",
+        "uuid",
+        "datetime",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "meta_cognitive_engine.py": {
+      "size_bytes": 30242,
+      "mtime": 1773360482.455043,
+      "summary": "PHASE 5A: META-COGNITIVE ENGINE",
+      "classes": [
+        "ConfidenceLevel",
+        "ActionReversibility",
+        "CognitiveState",
+        "ThinkingBudget",
+        "MetaCognitiveEngine"
+      ],
+      "methods": [
+        "__init__",
+        "analyze_thinking",
+        "should_execute",
+        "ask_for_help",
+        "explain_reasoning",
+        "should_learn_from_this",
+        "_assess_confidence",
+        "_measure_reasoning_depth",
+        "_identify_assumptions",
+        "_identify_uncertainties"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "enum",
+        "typing",
+        "json",
+        "datetime",
+        "asyncio",
+        "utils"
+      ]
+    },
+    "scheduler.py": {
+      "size_bytes": 3030,
+      "mtime": 1769458021.0,
+      "summary": "Task Scheduler Module",
+      "classes": [
+        "TaskScheduler"
+      ],
+      "methods": [
+        "__init__",
+        "start",
+        "stop",
+        "_run",
+        "add_reminder",
+        "add_recurring_task",
+        "cancel_task",
+        "get_scheduled_tasks",
+        "clear_all"
+      ],
+      "important_imports": [
+        "schedule",
+        "threading",
+        "time",
+        "datetime",
+        "typing",
+        "utils"
+      ]
+    },
+    "multitask.py": {
+      "size_bytes": 16683,
+      "mtime": 1772015350.8251972,
+      "summary": "Multi-Task Manager Module",
+      "classes": [
+        "TaskExecutionMode",
+        "TaskPriority",
+        "Task",
+        "MultiTaskManager",
+        "TaskGroupExecutor"
+      ],
+      "methods": [
+        "__lt__",
+        "__init__",
+        "start",
+        "stop",
+        "add_task",
+        "add_multiple_tasks",
+        "execute_tasks",
+        "_execute_parallel",
+        "_execute_sequential",
+        "_execute_sequential_fast"
+      ],
+      "important_imports": [
+        "threading",
+        "time",
+        "typing",
+        "enum",
+        "dataclasses",
+        "datetime",
+        "queue",
+        "uuid",
+        "utils"
+      ]
+    },
+    "jarvis_responsive_executor.py": {
+      "size_bytes": 9675,
+      "mtime": 1773369583.8339658,
+      "summary": "JARVIS RESPONSIVE EXECUTOR - FIXES THINKING MODE FOREVER HANG",
+      "classes": [
+        "BackgroundTask",
+        "ResponsiveAgenticExecutor"
+      ],
+      "methods": [
+        "__init__",
+        "is_expired",
+        "elapsed_seconds",
+        "__init__",
+        "get_task_status",
+        "get_task_result",
+        "cleanup_task",
+        "get_all_active_tasks"
+      ],
+      "important_imports": [
+        "asyncio",
+        "threading",
+        "time",
+        "typing",
+        "datetime",
+        "uuid",
+        "utils"
+      ]
+    },
+    "persistent_memory.py": {
+      "size_bytes": 27231,
+      "mtime": 1772788971.6413112,
+      "summary": "AGI Persistent Memory for JARVIS",
+      "classes": [
+        "PersistentMemory"
+      ],
+      "methods": [
+        "__init__",
+        "_load_json",
+        "_save_json",
+        "add_user_message",
+        "add_assistant_message",
+        "add_interaction",
+        "get_context",
+        "get_context_string",
+        "remember_fact",
+        "add_fact"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "time",
+        "re",
+        "pathlib",
+        "datetime",
+        "typing",
+        "collections",
+        "utils"
+      ]
+    },
+    "self_patch_engine.py": {
+      "size_bytes": 21966,
+      "mtime": 1772838872.699777,
+      "summary": "JARVIS Self-Patching Engine \u2014 AI-Driven Code Repair",
+      "classes": [
+        "PatchRecord",
+        "SelfPatchEngine"
+      ],
+      "methods": [
+        "__init__",
+        "to_dict",
+        "__init__",
+        "detect_broken_code",
+        "generate_patch",
+        "apply_patch",
+        "validate_syntax",
+        "rollback",
+        "rollback_by_id",
+        "auto_fix"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "ast",
+        "py_compile",
+        "shutil",
+        "json",
+        "time",
+        "tempfile",
+        "importlib",
+        "traceback",
+        "logging",
+        "re",
+        "typing",
+        "datetime"
+      ]
+    },
+    "security_qa_framework.py": {
+      "size_bytes": 19156,
+      "mtime": 1773363452.975749,
+      "summary": "ADVANCED SECURITY & QUALITY ASSURANCE FRAMEWORK",
+      "classes": [
+        "ThreatLevel",
+        "SecurityEvent",
+        "DefenseInDepth",
+        "TestStatus",
+        "TestCase",
+        "TestSuite",
+        "QualityAssuranceFramework",
+        "QualityMetric",
+        "QualityScore",
+        "AdvancedValidator",
+        "AuditLog",
+        "ComplianceAudit"
+      ],
+      "methods": [
+        "__init__",
+        "_check_rate_limit",
+        "_is_ip_suspicious",
+        "block_ip",
+        "get_security_status",
+        "__init__",
+        "create_test_suite",
+        "run_test_suite",
+        "_run_single_test",
+        "_format_suite_results"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "hashlib",
+        "json",
+        "asyncio",
+        "uuid",
+        "abc",
+        "collections",
+        "threading",
+        "utils"
+      ]
+    },
+    "self_heal.py": {
+      "size_bytes": 33589,
+      "mtime": 1772915042.3688664,
+      "summary": "JARVIS Autonomous Self-Healing Framework (Superior AGI Edition).",
+      "classes": [
+        "SelfHealMode",
+        "SelfHealEngine"
+      ],
+      "methods": [
+        "__init__",
+        "_find_python",
+        "_load_incidents",
+        "_save_incidents",
+        "audit_and_fix",
+        "record_visual_incident",
+        "_resolve_visual_issue",
+        "proactive_integrity_check",
+        "_notify_user",
+        "_ingest_errors"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "subprocess",
+        "sys",
+        "json",
+        "time",
+        "hashlib",
+        "traceback",
+        "ast",
+        "shutil",
+        "logging",
+        "typing",
+        "datetime"
+      ]
+    },
+    "vision_memory_system.py": {
+      "size_bytes": 26936,
+      "mtime": 1773389768.5366392,
+      "summary": "JARVIS Vision Memory System",
+      "classes": [
+        "VisionMode",
+        "ElementType",
+        "ScreenElement",
+        "ScreenFrame",
+        "VisualMemoryEntry",
+        "ScreenCaptureEngine",
+        "VisualMemory",
+        "ScreenTaskExecutor",
+        "ContinuousVisionMode"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "capture_screen",
+        "_analyze_image",
+        "_extract_text",
+        "_detect_elements",
+        "_detect_changes",
+        "_create_empty_frame",
+        "get_recent_frames",
+        "__init__"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "time",
+        "json",
+        "threading",
+        "collections",
+        "logging",
+        "abc",
+        "uuid"
+      ]
+    },
+    "agent_engine.py": {
+      "size_bytes": 12166,
+      "mtime": 1772926505.1866288,
+      "summary": "Agentic AI Engine \u2014 The Core of JARVIS Intelligence",
+      "classes": [
+        "AgentEngine"
+      ],
+      "methods": [
+        "__init__",
+        "set_brain",
+        "is_complex_task",
+        "create_plan",
+        "_normalize_plan",
+        "execute_plan",
+        "classify_task",
+        "get_mission_history",
+        "get_current_mission",
+        "_record_history"
+      ],
+      "important_imports": [
+        "json",
+        "time",
+        "re",
+        "traceback",
+        "typing",
+        "datetime",
+        "utils",
+        "config"
+      ]
+    },
+    "model_router.py": {
+      "size_bytes": 3478,
+      "mtime": 1771530704.3063412,
+      "summary": "Ollama Model Router \u2014 Local Inference Intelligence",
+      "classes": [
+        "ModelRouter"
+      ],
+      "methods": [
+        "__init__",
+        "route",
+        "set_override",
+        "get_grammar"
+      ],
+      "important_imports": [
+        "re",
+        "logging",
+        "typing",
+        "config"
+      ]
+    },
+    "self_updater.py": {
+      "size_bytes": 14289,
+      "mtime": 1772751252.641704,
+      "summary": "JARVIS Supreme Self-Updater & Developer Engine",
+      "classes": [
+        "SystemKnowledge",
+        "SelfUpdaterEngine"
+      ],
+      "methods": [
+        "__init__",
+        "_load_inventory",
+        "scan_system",
+        "_analyze_file",
+        "get_summary_for_llm",
+        "__init__",
+        "_broadcast",
+        "upgrade_system",
+        "_build_upgrade_prompt",
+        "_extract_packet"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "json",
+        "time",
+        "re",
+        "shutil",
+        "logging",
+        "subprocess",
+        "traceback",
+        "pathlib",
+        "typing",
+        "datetime",
+        "core",
+        "core",
+        "utils"
+      ]
+    },
+    "test_autonomous_quick.py": {
+      "size_bytes": 8437,
+      "mtime": 1773437038.7880828,
+      "summary": "AUTONOMOUS SYSTEMS - QUICK VERIFICATION TEST",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "asyncio",
+        "sys",
+        "pathlib",
+        "core",
+        "core",
+        "core",
+        "core",
+        "utils"
+      ]
+    },
+    "enterprise_production_system.py": {
+      "size_bytes": 63102,
+      "mtime": 1773597749.4724233,
+      "summary": "ENTERPRISE PRODUCTION SYSTEM FOR JARVIS",
+      "classes": [
+        "PerformanceMetricType",
+        "PerformanceMetric",
+        "RealTimePerformanceMonitor",
+        "TaskExecutionMode",
+        "DistributedTask",
+        "DistributedTaskExecutor",
+        "ErrorSeverity",
+        "ErrorEvent",
+        "AutomatedErrorRecovery",
+        "StructuredLog",
+        "ProductionLoggingSystem",
+        "ConversationContext",
+        "ConversationFlowManager",
+        "EnterpriseTaskExecutor",
+        "Skill",
+        "SkillRegistry",
+        "AutoSkillActivationEngine",
+        "EnterpriseProductionSystem"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "record_metric",
+        "get_metric_stats",
+        "get_component_performance",
+        "get_system_health",
+        "__init__",
+        "register_node",
+        "execute_task",
+        "_execute_objective"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "json",
+        "asyncio",
+        "time",
+        "psutil",
+        "hashlib",
+        "collections",
+        "abc",
+        "threading",
+        "traceback",
+        "uuid",
+        "utils"
+      ]
+    },
+    "unified_agentic_ai.py": {
+      "size_bytes": 12032,
+      "mtime": 1773351469.9390996,
+      "summary": "Unified Agentic AI Integration Layer",
+      "classes": [
+        "UnifiedAgenticAI"
+      ],
+      "methods": [
+        "__init__",
+        "register_all_agents",
+        "process_user_input",
+        "_execute_goals",
+        "_execute_task",
+        "_task_completed",
+        "autonomous_operation_loop",
+        "stop_autonomous_operation",
+        "_gather_system_context",
+        "get_unified_status"
+      ],
+      "important_imports": [
+        "asyncio",
+        "typing",
+        "datetime",
+        "threading",
+        "utils",
+        "core",
+        "core",
+        "core",
+        "core"
+      ]
+    },
+    "jarvis_local_api.py": {
+      "size_bytes": 28600,
+      "mtime": 1773384410.812637,
+      "summary": "JARVIS Local API Server",
+      "classes": [
+        "MessageRole",
+        "TextBlock",
+        "ToolUseBlock",
+        "ToolResultBlock",
+        "Message",
+        "ToolDefinition",
+        "MessageCreateRequest",
+        "StopReason",
+        "Usage",
+        "MessageCreateResponse",
+        "StreamingMessageDelta",
+        "StreamingStartEvent",
+        "StreamingEndEvent",
+        "JarvisLocalAPIServer",
+        "LocalJarvisClient"
+      ],
+      "methods": [
+        "_setup_routes",
+        "_generate_message",
+        "_stream_message",
+        "_query_brain",
+        "_query_brain_stream",
+        "_query_local_llm",
+        "_query_ollama",
+        "_query_local_llm_stream",
+        "_build_prompt",
+        "_estimate_tokens"
+      ],
+      "important_imports": [
+        "fastapi",
+        "fastapi",
+        "pydantic",
+        "typing",
+        "datetime",
+        "json",
+        "uuid",
+        "asyncio",
+        "logging",
+        "enum",
+        "time",
+        "traceback"
+      ]
+    },
+    "agi_task_runner.py": {
+      "size_bytes": 11019,
+      "mtime": 1776597166.7352169,
+      "summary": "AGI Task Runner \u2014 Autonomous Task Execution Engine",
+      "classes": [
+        "AutonomousRunner"
+      ],
+      "methods": [
+        "__init__",
+        "submit",
+        "_start_worker",
+        "_worker_loop",
+        "status"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "os",
+        "time",
+        "threading",
+        "typing",
+        "pathlib",
+        "utils",
+        "requests",
+        "dotenv"
+      ]
+    },
+    "social_autonomy.py": {
+      "size_bytes": 4698,
+      "mtime": 1772998878.8471437,
+      "summary": "JARVIS Social Autonomy Engine",
+      "classes": [
+        "SocialAutonomyEngine"
+      ],
+      "methods": [
+        "__init__",
+        "run_cycle",
+        "_choose_topic",
+        "get_status"
+      ],
+      "important_imports": [
+        "time",
+        "random",
+        "logging",
+        "typing",
+        "utils"
+      ]
+    },
+    "spec_pipeline.py": {
+      "size_bytes": 4629,
+      "mtime": 1772062153.6089308,
+      "summary": "Guided Auto Workflow: Converts a 1-sentence prompt into a full SaaS blueprint.",
+      "classes": [
+        "SpecPipeline"
+      ],
+      "methods": [
+        "__init__",
+        "detect_vertical",
+        "generate_monetization_plan",
+        "run_guided_auto",
+        "format_human_preview"
+      ],
+      "important_imports": [
+        "json",
+        "logging",
+        "typing"
+      ]
+    },
+    "commander.py": {
+      "size_bytes": 6517,
+      "mtime": 1773888058.3337946,
+      "summary": "Commander Module (Execution Pipeline - Stage 1)",
+      "classes": [
+        "Commander"
+      ],
+      "methods": [
+        "__init__",
+        "_is_agentic_task",
+        "process",
+        "_handle_chat",
+        "_handle_task"
+      ],
+      "important_imports": [
+        "typing",
+        "utils",
+        "core",
+        "core"
+      ]
+    },
+    "resilient_api_gateway.py": {
+      "size_bytes": 18618,
+      "mtime": 1773429872.4832594,
+      "summary": "RESILIENT API GATEWAY FOR JARVIS",
+      "classes": [
+        "CircuitBreakerState",
+        "OperationType",
+        "APIRequest",
+        "CircuitBreakerMetrics",
+        "ResilientAPIGateway"
+      ],
+      "methods": [
+        "__init__",
+        "start_processing",
+        "stop_processing",
+        "_process_requests_loop",
+        "_execute_request",
+        "_make_api_call",
+        "_handle_circuit_breaker_open",
+        "_update_circuit_breaker",
+        "get_gateway_metrics",
+        "get_request_status"
+      ],
+      "important_imports": [
+        "asyncio",
+        "time",
+        "uuid",
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "collections",
+        "logging",
+        "hashlib"
+      ]
+    },
+    "jarvis_api_client.py": {
+      "size_bytes": 17800,
+      "mtime": 1773597749.4724176,
+      "summary": "JARVIS API Client - Drop-in replacement for Anthropic/OpenAI APIs",
+      "classes": [
+        "JarvisAPIClient",
+        "JarvisMessage",
+        "JarvisStreamingMessage",
+        "ContentBlock",
+        "TextContentBlock",
+        "ToolUseContentBlock",
+        "StreamDelta"
+      ],
+      "methods": [
+        "_check_jarvis_available",
+        "_get_headers",
+        "send",
+        "execute",
+        "__init__",
+        "__init__",
+        "_parse_content",
+        "__init__",
+        "__iter__",
+        "__aiter__"
+      ],
+      "important_imports": [
+        "requests",
+        "json",
+        "asyncio",
+        "typing",
+        "datetime",
+        "logging"
+      ]
+    },
+    "patch_editor.py": {
+      "size_bytes": 2268,
+      "mtime": 1772062415.2465074,
+      "summary": "Safely applies targeted code patches instead of destroying whole files.",
+      "classes": [
+        "PatchEditor"
+      ],
+      "methods": [
+        "__init__",
+        "generate_patch_preview",
+        "validate_patch_limits",
+        "apply_patch"
+      ],
+      "important_imports": [
+        "os",
+        "difflib",
+        "logging",
+        "typing"
+      ]
+    },
+    "response_guard.py": {
+      "size_bytes": 9727,
+      "mtime": 1772720637.2205026,
+      "summary": "JARVIS Response Guard \u2014 LLM Output Validation & Normalization Layer",
+      "classes": [],
+      "methods": [],
+      "important_imports": [
+        "json",
+        "re",
+        "sys",
+        "logging",
+        "typing"
+      ]
+    },
+    "autonomous_agent_system.py": {
+      "size_bytes": 36338,
+      "mtime": 1773420874.6422167,
+      "summary": "JARVIS AUTONOMOUS AGENT SYSTEM",
+      "classes": [
+        "AutonomyLevel",
+        "ExecutionStrategy",
+        "AutonomousTask",
+        "AutonomousExecutionEngine",
+        "AIAgent",
+        "MultiAgentCollaborationSystem",
+        "KnowledgeSource",
+        "KnowledgeUpdate",
+        "ContinuousLearningSystem",
+        "JarvisAutonomousAgent"
+      ],
+      "methods": [
+        "__init__",
+        "_initialize_policies",
+        "_needs_approval",
+        "_calculate_confidence",
+        "execute_task",
+        "_execute_immediate",
+        "_execute_scheduled",
+        "_execute_queued",
+        "_execute_parallel",
+        "_execute_collaborative"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "asyncio",
+        "json",
+        "uuid",
+        "threading",
+        "time",
+        "collections",
+        "abc",
+        "hashlib",
+        "utils"
+      ]
+    },
+    "executor.py": {
+      "size_bytes": 6026,
+      "mtime": 1773887947.3275106,
+      "summary": "Autonomic Executor (Execution Pipeline - Stage 3)",
+      "classes": [
+        "AutonomicExecutor"
+      ],
+      "methods": [
+        "__init__",
+        "execute_plan",
+        "_invoke_tool"
+      ],
+      "important_imports": [
+        "typing",
+        "utils",
+        "core"
+      ]
+    },
+    "hot_reload.py": {
+      "size_bytes": 11353,
+      "mtime": 1772839406.6730328,
+      "summary": "JARVIS Hot Module Reload \u2014 Live Code Updates Without Restart",
+      "classes": [
+        "HotReloader"
+      ],
+      "methods": [
+        "__init__",
+        "reload_module",
+        "reload_skill",
+        "reload_agent",
+        "reload_all_skills",
+        "reload_core",
+        "reload_changed_file",
+        "_validate_module",
+        "get_stats",
+        "_record"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "importlib",
+        "importlib",
+        "time",
+        "logging",
+        "traceback",
+        "typing",
+        "datetime"
+      ]
+    },
+    "enterprise_jarvis_training.py": {
+      "size_bytes": 44265,
+      "mtime": 1773421329.9641232,
+      "summary": "ENTERPRISE-GRADE JARVIS TRAINING & AUTONOMOUS MANAGEMENT SYSTEM",
+      "classes": [
+        "OperationDomain",
+        "OperationTask",
+        "SkillLevel",
+        "EnterpriseSkill",
+        "EnterpriseSkillAcquisition",
+        "DecisionContext",
+        "Decision",
+        "AutonomousDecisionEngine",
+        "ResourceAllocation",
+        "ResourceOptimizer",
+        "RiskLevel",
+        "RiskAssessment",
+        "RiskManager",
+        "EnterpriseJarvisTrainer"
+      ],
+      "methods": [
+        "__init__",
+        "get_skill_status",
+        "get_domain_mastery",
+        "__init__",
+        "register_decision_rule",
+        "get_decision_quality_metrics",
+        "__init__",
+        "__init__",
+        "register_mitigation",
+        "_auto_mitigate"
+      ],
+      "important_imports": [
+        "dataclasses",
+        "typing",
+        "enum",
+        "datetime",
+        "json",
+        "asyncio",
+        "time",
+        "random",
+        "collections",
+        "threading",
+        "uuid",
+        "abc",
+        "utils"
+      ]
+    },
+    "user_profile.py": {
+      "size_bytes": 20250,
+      "mtime": 1771747337.877207,
+      "summary": "User Profile & Personal Knowledge Base",
+      "classes": [
+        "UserProfile"
+      ],
+      "methods": [
+        "__init__",
+        "_load_profile",
+        "_save_profile",
+        "set_name",
+        "get_name",
+        "set_timezone",
+        "record_app_usage",
+        "get_favorite_apps",
+        "record_music_preference",
+        "set_communication_preference"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "typing",
+        "datetime",
+        "collections",
+        "utils"
+      ]
+    },
+    "code_generator.py": {
+      "size_bytes": 43899,
+      "mtime": 1772322131.5881045,
+      "summary": "LLM-Powered Code Generator for JARVIS",
+      "classes": [
+        "CodeGenerator"
+      ],
+      "methods": [
+        "__init__",
+        "set_brain",
+        "_load_registry",
+        "_save_registry",
+        "generate",
+        "update_app",
+        "find_project",
+        "update_jarvis_system",
+        "_detect_app_type",
+        "_generate_name"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "subprocess",
+        "re",
+        "time",
+        "pathlib",
+        "typing",
+        "datetime",
+        "utils",
+        "config",
+        "os",
+        "sys",
+        "json",
+        "flask",
+        "flask_cors",
+        "datetime",
+        "flask",
+        "datetime"
+      ]
+    },
+    "learner.py": {
+      "size_bytes": 9585,
+      "mtime": 1772210284.3982809,
+      "summary": "Behavior Learner Module",
+      "classes": [
+        "BehaviorLearner"
+      ],
+      "methods": [
+        "__init__",
+        "_load_preferences",
+        "_load_interactions",
+        "_save_preferences",
+        "_save_interactions",
+        "record_interaction",
+        "_extract_preferences_from_command",
+        "set_preference",
+        "get_preference",
+        "get_preferences"
+      ],
+      "important_imports": [
+        "json",
+        "pathlib",
+        "typing",
+        "time",
+        "utils",
+        "config"
+      ]
+    }
+  },
+  "skills": {
+    "log_analyzer.py": {
+      "size_bytes": 3745,
+      "mtime": 1772142933.4083176,
+      "summary": "Log Analysis Skill for JARVIS",
+      "classes": [
+        "LogAnalysisSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "perform_comprehensive_audit",
+        "detect_failures"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "typing",
+        "utils"
+      ]
+    },
+    "message_handler.py": {
+      "size_bytes": 10570,
+      "mtime": 1773003987.5085218,
+      "summary": "Message Handler Skill",
+      "classes": [
+        "MessageHandler"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "send_imessage",
+        "send_whatsapp",
+        "_send_whatsapp_desktop",
+        "_send_whatsapp_web_existing_tab",
+        "_send_whatsapp_web_new",
+        "_send_pywhatkit",
+        "send_sms",
+        "_resolve_contact"
+      ],
+      "important_imports": [
+        "subprocess",
+        "time",
+        "webbrowser",
+        "typing",
+        "urllib",
+        "utils",
+        "core"
+      ]
+    },
+    "social_agent.py": {
+      "size_bytes": 4083,
+      "mtime": 1773000380.3922336,
+      "summary": "Social Agent - The Ultimate AGI Client & Platform Manager",
+      "classes": [
+        "SocialAgent"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "handle_clients",
+        "process_payment",
+        "send_thank_you",
+        "poll_for_notifications",
+        "full_auto_mode"
+      ],
+      "important_imports": [
+        "typing",
+        "utils",
+        "skills"
+      ]
+    },
+    "social_automation.py": {
+      "size_bytes": 18342,
+      "mtime": 1773013166.7184312,
+      "summary": "Social Automation Skill for JARVIS",
+      "classes": [
+        "SocialAutomationSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "get_platform_status",
+        "_get_platform_creds",
+        "_fallback_api",
+        "_execute_with_retry_and_fallback",
+        "post_to_twitter",
+        "post_to_facebook",
+        "post_to_messenger",
+        "post_to_linkedin"
+      ],
+      "important_imports": [
+        "time",
+        "typing",
+        "utils",
+        "skills",
+        "core",
+        "skills"
+      ]
+    },
+    "advanced_data_analysis.py": {
+      "size_bytes": 16217,
+      "mtime": 1773358295.122324,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "AnalysisType",
+        "DataSet",
+        "AnalysisResult",
+        "StatisticalAnalyzer",
+        "DataQualityAssessor",
+        "AdvancedDataAnalyzer"
+      ],
+      "methods": [
+        "to_dict",
+        "__init__",
+        "calculate_descriptive_stats",
+        "calculate_correlation",
+        "calculate_percentiles",
+        "detect_outliers",
+        "_calculate_skewness",
+        "_calculate_kurtosis",
+        "__init__",
+        "assess_quality"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "numpy",
+        "typing",
+        "dataclasses",
+        "enum",
+        "traceback"
+      ]
+    },
+    "location_agent.py": {
+      "size_bytes": 4265,
+      "mtime": 1772209867.930757,
+      "summary": "Location Agent Skill",
+      "classes": [
+        "LocationAgent"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "get_current_location",
+        "get_nearest_airport",
+        "find_nearest_landmark"
+      ],
+      "important_imports": [
+        "os",
+        "requests",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "media.py": {
+      "size_bytes": 22021,
+      "mtime": 1772744731.6200662,
+      "summary": "Media Controller Skill - Session Persistence Overhaul",
+      "classes": [
+        "MediaController"
+      ],
+      "methods": [
+        "__init__",
+        "_check_yt_dlp",
+        "execute",
+        "play_youtube",
+        "_youtube_search_and_play",
+        "play_song_on_youtube",
+        "play_music_on_youtube",
+        "search_on_youtube",
+        "open_link",
+        "_run_applescript"
+      ],
+      "important_imports": [
+        "subprocess",
+        "webbrowser",
+        "time",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "lifestyle_hub.py": {
+      "size_bytes": 25568,
+      "mtime": 1772188449.1931543,
+      "summary": "JARVIS Lifestyle Hub - AGI Consumer Stack",
+      "classes": [
+        "LifestyleHub"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "tell_joke",
+        "init_game",
+        "handle_game_input",
+        "create_asset",
+        "check_weather",
+        "play_rock_paper_scissors",
+        "check_news",
+        "check_stock"
+      ],
+      "important_imports": [
+        "os",
+        "sys",
+        "random",
+        "json",
+        "time",
+        "typing",
+        "datetime",
+        "webbrowser",
+        "pathlib",
+        "utils",
+        "config"
+      ]
+    },
+    "sports.py": {
+      "size_bytes": 2200,
+      "mtime": 1771532355.3116028,
+      "summary": "Sports Intelligence Skill",
+      "classes": [
+        "SportsSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "fetch_scores",
+        "fetch_news",
+        "fetch_schedule",
+        "fetch_player_stats"
+      ],
+      "important_imports": [
+        "requests",
+        "typing",
+        "utils",
+        "skills"
+      ]
+    },
+    "web_automator.py": {
+      "size_bytes": 44966,
+      "mtime": 1773006014.1439803,
+      "summary": "Advanced Web Automator for JARVIS",
+      "classes": [
+        "WebAutomator"
+      ],
+      "methods": [
+        "__init__",
+        "_check_selenium",
+        "execute",
+        "book_ride",
+        "fill_form",
+        "fill_field_by_label",
+        "submit_form",
+        "extract_page_text",
+        "extract_structured_data",
+        "full_screenshot"
+      ],
+      "important_imports": [
+        "subprocess",
+        "time",
+        "re",
+        "json",
+        "os",
+        "google",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "self_healing_mode.py": {
+      "size_bytes": 3746,
+      "mtime": 1772699028.1579442,
+      "summary": "",
+      "classes": [
+        "SelfHealingModeSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "diagnose_system",
+        "repair_system",
+        "restart_system",
+        "get_disk_space",
+        "get_memory_usage",
+        "fix_corrupted_files",
+        "update_software",
+        "restart_services"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "logging"
+      ]
+    },
+    "asset_manager.py": {
+      "size_bytes": 3685,
+      "mtime": 1773597749.4724348,
+      "summary": "Manages high-fidelity assets (images, icons, Lottie) for premium websites.",
+      "classes": [
+        "AssetManager"
+      ],
+      "methods": [
+        "__init__",
+        "get_premium_images",
+        "get_lottie_assets",
+        "execute"
+      ],
+      "important_imports": [
+        "os",
+        "requests",
+        "logging",
+        "typing",
+        "utils"
+      ]
+    },
+    "deep_link_handler.py": {
+      "size_bytes": 8948,
+      "mtime": 1771519381.642627,
+      "summary": "Deep Link & URL Handler for JARVIS",
+      "classes": [
+        "DeepLinkHandler"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "open_link",
+        "open_app_link",
+        "open_social",
+        "download_url",
+        "resolve_url",
+        "_open_url"
+      ],
+      "important_imports": [
+        "subprocess",
+        "re",
+        "webbrowser",
+        "typing",
+        "utils"
+      ]
+    },
+    "knowledge_base.py": {
+      "size_bytes": 21743,
+      "mtime": 1773006291.9908392,
+      "summary": "JARVIS Knowledge Base Skill",
+      "classes": [
+        "KnowledgeBaseSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "ingest_file",
+        "ingest_folder",
+        "_extract_pdf",
+        "_extract_csv",
+        "_extract_json",
+        "_extract_text",
+        "_extract_docx",
+        "_extract_image"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "time",
+        "re",
+        "hashlib",
+        "typing",
+        "datetime",
+        "utils",
+        "config"
+      ]
+    },
+    "advanced_health_wellness.py": {
+      "size_bytes": 17348,
+      "mtime": 1773358295.1229503,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "HealthCategory",
+        "HealthMetric",
+        "HealthRecommendation",
+        "FitnessAnalyzer",
+        "NutritionAnalyzer",
+        "SleepAnalyzer",
+        "StressAnalyzer",
+        "AdvancedHealthWellnessSystem"
+      ],
+      "methods": [
+        "__init__",
+        "analyze_workout",
+        "generate_workout_plan",
+        "__init__",
+        "analyze_nutrition",
+        "generate_meal_plan",
+        "__init__",
+        "analyze_sleep",
+        "_get_quality_level",
+        "__init__"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "vision.py": {
+      "size_bytes": 21403,
+      "mtime": 1772915096.287734,
+      "summary": "Vision Skill \u2014 AGI Screen Awareness",
+      "classes": [
+        "VisionSkill"
+      ],
+      "methods": [
+        "__init__",
+        "_query_vision",
+        "_query_nvidia_vision",
+        "_query_ollama_vision",
+        "execute",
+        "capture_screen",
+        "capture_active_window",
+        "analyze_screen",
+        "describe_screen",
+        "read_screen_text"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "time",
+        "json",
+        "re",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "ml_skill.py": {
+      "size_bytes": 5645,
+      "mtime": 1772211177.9873674,
+      "summary": "JARVIS Machine Learning Skill",
+      "classes": [
+        "AGIForecaster",
+        "MachineLearningSkill"
+      ],
+      "methods": [
+        "__init__",
+        "forward",
+        "__init__",
+        "execute",
+        "predict_value",
+        "detect_anomaly",
+        "train_model",
+        "cluster_data"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "numpy",
+        "pandas",
+        "typing",
+        "utils"
+      ]
+    },
+    "deployer.py": {
+      "size_bytes": 56072,
+      "mtime": 1772699013.307358,
+      "summary": "Deployment Agent for JARVIS",
+      "classes": [
+        "DeploymentAgent"
+      ],
+      "methods": [
+        "__init__",
+        "_check_tool",
+        "_run",
+        "execute",
+        "auto_deploy",
+        "_detect_app_type",
+        "_prepare_static_dir",
+        "deploy_to_netlify",
+        "_netlify_manual_deploy",
+        "_ensure_vercel_config"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "json",
+        "subprocess",
+        "shutil",
+        "time",
+        "uuid",
+        "pathlib",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "language_learning.py": {
+      "size_bytes": 4282,
+      "mtime": 1771528227.661424,
+      "summary": "Language Skill",
+      "classes": [
+        "LanguageSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "translate",
+        "teach",
+        "explain_phrase",
+        "process_ui_language"
+      ],
+      "important_imports": [
+        "typing",
+        "utils"
+      ]
+    },
+    "autonomy_protocols.py": {
+      "size_bytes": 1845,
+      "mtime": 1772672104.187209,
+      "summary": "",
+      "classes": [
+        "AutonomyProtocolsSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "logging"
+      ]
+    },
+    "generative_creativity.py": {
+      "size_bytes": 2245,
+      "mtime": 1772181686.0098557,
+      "summary": "JARVIS Generative Creativity Skill",
+      "classes": [
+        "GenerativeCreativitySkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "generate_idea",
+        "brainstorm"
+      ],
+      "important_imports": [
+        "random",
+        "typing",
+        "utils"
+      ]
+    },
+    "nlp_engine.py": {
+      "size_bytes": 9153,
+      "mtime": 1772213945.409147,
+      "summary": "JARVIS Advanced NLP Engine",
+      "classes": [
+        "NLPEngine"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "analyze_sentiment",
+        "classify_text",
+        "extract_entities",
+        "extract_relations",
+        "summarize_text",
+        "translate_text",
+        "speak_bangla",
+        "speak_hindi"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "random",
+        "typing",
+        "utils"
+      ]
+    },
+    "booking.py": {
+      "size_bytes": 2267,
+      "mtime": 1772214674.2062497,
+      "summary": "Booking Skill",
+      "classes": [
+        "BookingSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "book_anything"
+      ],
+      "important_imports": [
+        "typing",
+        "utils"
+      ]
+    },
+    "file_ops.py": {
+      "size_bytes": 8528,
+      "mtime": 1773003955.8089511,
+      "summary": "File Operations Skill for JARVIS",
+      "classes": [
+        "FileOpsSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "get_latest_file",
+        "search_files",
+        "read_file",
+        "prepare_for_send",
+        "create_file",
+        "list_files",
+        "delete_file"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "typing",
+        "utils"
+      ]
+    },
+    "advanced_academic_research.py": {
+      "size_bytes": 16311,
+      "mtime": 1773358295.122664,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "ResearchType",
+        "CitationStyle",
+        "ResearchSource",
+        "ResearchFinding",
+        "LiteratureSearcher",
+        "CitationManager",
+        "ResearchAnalyzer",
+        "AdvancedAcademicResearchSystem"
+      ],
+      "methods": [
+        "__init__",
+        "search_literature",
+        "extract_keywords",
+        "__init__",
+        "generate_citation",
+        "_format_apa",
+        "_format_mla",
+        "_format_chicago",
+        "_format_harvard",
+        "_format_ieee"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "cyber_security.py": {
+      "size_bytes": 2149,
+      "mtime": 1772671103.8216474,
+      "summary": "",
+      "classes": [
+        "CyberSecuritySkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "scan_for_vulnerabilities",
+        "check_for_updates",
+        "get_system_info"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "os"
+      ]
+    },
+    "glassmorphism_bento_layouts.py": {
+      "size_bytes": 2563,
+      "mtime": 1772670378.5172246,
+      "summary": ".glassmorphism {",
+      "classes": [
+        "GlassmorphismBentoLayoutsSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "generate_css",
+        "create_bento_layout",
+        "install_tailwind"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "typing"
+      ]
+    },
+    "project_agent.py": {
+      "size_bytes": 9512,
+      "mtime": 1771919804.6268957,
+      "summary": "A highly specialized AI Sub-Agent operating within the AGI swarm.",
+      "classes": [
+        "SubAgent",
+        "AGIOperatingCore",
+        "ProjectAgent"
+      ],
+      "methods": [
+        "__init__",
+        "execute_task",
+        "__init__",
+        "execute",
+        "execute_multi_agent_project"
+      ],
+      "important_imports": [
+        "threading",
+        "concurrent",
+        "json",
+        "uuid",
+        "os",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "system_control.py": {
+      "size_bytes": 38016,
+      "mtime": 1773889172.6812344,
+      "summary": "System Control Skill",
+      "classes": [
+        "SystemController"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "update_modules",
+        "sync_gateway_tokens",
+        "scale_up",
+        "get_system_params",
+        "open_app",
+        "_open_app_by_name",
+        "close_app",
+        "_close_frontmost_app"
+      ],
+      "important_imports": [
+        "subprocess",
+        "os",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "openclaw_handler.py": {
+      "size_bytes": 39601,
+      "mtime": 1773005612.8096895,
+      "summary": "OpenClaw Skill",
+      "classes": [
+        "OpenClawHandler"
+      ],
+      "methods": [
+        "__init__",
+        "_load_state",
+        "_save_state",
+        "_handle_ui_message",
+        "start_bridge",
+        "stop_bridge",
+        "_monitor_loop",
+        "sync_moltbot_to_jarvis",
+        "execute",
+        "_get_env"
+      ],
+      "important_imports": [
+        "subprocess",
+        "os",
+        "sys",
+        "time",
+        "json",
+        "socket",
+        "threading",
+        "hashlib",
+        "requests",
+        "typing",
+        "utils",
+        "core",
+        "core"
+      ]
+    },
+    "autonomy_enhancement.py": {
+      "size_bytes": 2983,
+      "mtime": 1773783723.2836108,
+      "summary": "",
+      "classes": [
+        "AutonomyEnhancementSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "perform_self_diagnostic",
+        "perform_system_update",
+        "perform_skill_update",
+        "get_cpu_usage",
+        "get_memory_usage",
+        "get_disk_usage"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "json"
+      ]
+    },
+    "glassmorphism_design.py": {
+      "size_bytes": 2353,
+      "mtime": 1772671631.7657657,
+      "summary": "",
+      "classes": [
+        "GlassmorphismDesignSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "study_design",
+        "apply_glassmorphism"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "typing"
+      ]
+    },
+    "cloud_agent.py": {
+      "size_bytes": 6123,
+      "mtime": 1771966080.6312022,
+      "summary": "Cloud Agent Skill for JARVIS",
+      "classes": [
+        "CloudAgentSkill"
+      ],
+      "methods": [
+        "__init__",
+        "_check_cli",
+        "execute",
+        "deploy_gcp",
+        "deploy_aws",
+        "manage_cloudflare_dns",
+        "get_cloud_status",
+        "_run_command"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "json",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "error_handling_self_healing.py": {
+      "size_bytes": 2578,
+      "mtime": 1772669124.5871158,
+      "summary": "",
+      "classes": [
+        "ErrorHandlingSelfHealingSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "self_heal",
+        "error_handle"
+      ],
+      "important_imports": [
+        "subprocess",
+        "logging",
+        "sys",
+        "traceback"
+      ]
+    },
+    "platform.py": {
+      "size_bytes": 2978,
+      "mtime": 1770723835.048036,
+      "summary": "Platform Service Skill",
+      "classes": [
+        "PlatformSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "generate_api_key",
+        "get_platform_status"
+      ],
+      "important_imports": [
+        "uuid",
+        "json",
+        "os",
+        "datetime",
+        "typing",
+        "utils"
+      ]
+    },
+    "advanced_financial_planning.py": {
+      "size_bytes": 18081,
+      "mtime": 1773358295.1224434,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "InvestmentType",
+        "FinancialAsset",
+        "BudgetCategory",
+        "BudgetAnalyzer",
+        "InvestmentAdvisor",
+        "DebtManagementAdvisor",
+        "AdvancedFinancialPlanner"
+      ],
+      "methods": [
+        "__init__",
+        "analyze_budget",
+        "create_monthly_budget",
+        "__init__",
+        "recommend_portfolio",
+        "_get_specific_recommendations",
+        "calculate_portfolio_performance",
+        "_assess_portfolio_risk",
+        "__init__",
+        "analyze_debt"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "browser.py": {
+      "size_bytes": 49657,
+      "mtime": 1772925329.392607,
+      "summary": "Browser Control Skill",
+      "classes": [
+        "BrowserController"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "_run_applescript",
+        "_get_active_browser",
+        "_find_and_reuse_tab",
+        "_open_in_active_tab",
+        "_open_url_smart",
+        "search_web",
+        "navigate_to_url",
+        "youtube_search_and_play"
+      ],
+      "important_imports": [
+        "subprocess",
+        "webbrowser",
+        "time",
+        "typing",
+        "urllib",
+        "utils"
+      ]
+    },
+    "autonomous_system_management.py": {
+      "size_bytes": 1967,
+      "mtime": 1776624927.4912047,
+      "summary": "",
+      "classes": [
+        "AutonomousSystemManagementSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "logging",
+        "json"
+      ]
+    },
+    "entertainment.py": {
+      "size_bytes": 4158,
+      "mtime": 1772211720.2273638,
+      "summary": "JARVIS Entertainment & Games Skill",
+      "classes": [
+        "EntertainmentSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "tell_joke",
+        "play_hangman",
+        "play_20_questions",
+        "play_rock_paper_scissors"
+      ],
+      "important_imports": [
+        "random",
+        "typing",
+        "utils"
+      ]
+    },
+    "telegram_handler.py": {
+      "size_bytes": 4784,
+      "mtime": 1771622585.7135298,
+      "summary": "Telegram Handler Skill",
+      "classes": [
+        "TelegramHandler"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "send_message",
+        "send_photo",
+        "send_document"
+      ],
+      "important_imports": [
+        "os",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "master_agentic_engine.py": {
+      "size_bytes": 27050,
+      "mtime": 1773358295.1223648,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "TaskCategory",
+        "TaskDefinition",
+        "ExecutionResult",
+        "TaskDecomposer",
+        "SkillCoordinator",
+        "MasterAgenticTaskEngine"
+      ],
+      "methods": [
+        "__init__",
+        "decompose",
+        "_decompose_research",
+        "_decompose_coding",
+        "_decompose_automation",
+        "_decompose_communication",
+        "_decompose_planning",
+        "_decompose_analysis",
+        "_default_decompose",
+        "__init__"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "vault.py": {
+      "size_bytes": 4300,
+      "mtime": 1771959617.5955253,
+      "summary": "Vault Skill for JARVIS",
+      "classes": [
+        "VaultSkill"
+      ],
+      "methods": [
+        "__init__",
+        "_load",
+        "_save",
+        "execute",
+        "store_credentials",
+        "get_credentials",
+        "list_platforms",
+        "delete_credentials"
+      ],
+      "important_imports": [
+        "json",
+        "os",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "email_handler.py": {
+      "size_bytes": 2145,
+      "mtime": 1771619825.9251928,
+      "summary": "Email Handler Skill",
+      "classes": [
+        "EmailHandler"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "send_email"
+      ],
+      "important_imports": [
+        "smtplib",
+        "email",
+        "email",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "ai_media.py": {
+      "size_bytes": 3980,
+      "mtime": 1771521392.9405327,
+      "summary": "AI Media Skill",
+      "classes": [
+        "AIMediaSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "create_simple_video",
+        "add_text_to_video",
+        "generate_image_description"
+      ],
+      "important_imports": [
+        "os",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "skill_developer.py": {
+      "size_bytes": 6724,
+      "mtime": 1772699001.0827007,
+      "summary": "Agentic AI skill developer with a self-healing learning loop.",
+      "classes": [
+        "SkillDeveloper"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "develop_skill",
+        "__init__",
+        "execute"
+      ],
+      "important_imports": [
+        "os",
+        "re",
+        "time",
+        "importlib",
+        "traceback",
+        "typing",
+        "core",
+        "utils",
+        "os"
+      ]
+    },
+    "playwright_social.py": {
+      "size_bytes": 18240,
+      "mtime": 1773597749.4898934,
+      "summary": "Generates a simple dark mode image with text for posting to media-only platforms.",
+      "classes": [
+        "PlaywrightSocialAutomator"
+      ],
+      "methods": [
+        "__init__",
+        "_get_context",
+        "generate_image_for_post",
+        "is_logged_in_facebook",
+        "post_facebook",
+        "check_facebook_notifications",
+        "is_logged_in_twitter",
+        "post_twitter",
+        "is_logged_in_instagram",
+        "post_instagram"
+      ],
+      "important_imports": [
+        "os",
+        "time",
+        "typing",
+        "playwright",
+        "threading",
+        "PIL",
+        "textwrap",
+        "utils"
+      ]
+    },
+    "social_monitor.py": {
+      "size_bytes": 3874,
+      "mtime": 1773597749.474,
+      "summary": "Background listener for social media events",
+      "classes": [
+        "SocialMonitor"
+      ],
+      "methods": [
+        "__init__",
+        "start",
+        "stop",
+        "_monitor_loop",
+        "_trigger_notification",
+        "execute"
+      ],
+      "important_imports": [
+        "time",
+        "threading",
+        "logging",
+        "typing",
+        "utils"
+      ]
+    },
+    "website_expansion_requirements.py": {
+      "size_bytes": 2538,
+      "mtime": 1772399986.6664617,
+      "summary": "",
+      "classes": [
+        "WebsiteExpansionRequirementsSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "run_shell_command"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json"
+      ]
+    },
+    "automator_skill.py": {
+      "size_bytes": 3041,
+      "mtime": 1772917594.2796881,
+      "summary": "Automator Skill - Integrates macOS Automator & System-level Workflow Control.",
+      "classes": [
+        "AutomatorSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "run_workflow",
+        "list_workflows",
+        "get_system_vitals"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "typing",
+        "utils"
+      ]
+    },
+    "site_editor.py": {
+      "size_bytes": 31485,
+      "mtime": 1771790436.9276886,
+      "summary": "JARVIS Telegram Site Editor",
+      "classes": [
+        "SiteContentStore",
+        "TelegramSiteEditor"
+      ],
+      "methods": [
+        "__init__",
+        "get",
+        "set",
+        "get_diff",
+        "_diff_recursive",
+        "publish",
+        "rollback",
+        "register_asset",
+        "assign_asset",
+        "list_assets"
+      ],
+      "important_imports": [
+        "json",
+        "copy",
+        "uuid",
+        "time",
+        "datetime",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    },
+    "expand_requirements_based_on_research.py": {
+      "size_bytes": 1740,
+      "mtime": 1772716472.0092866,
+      "summary": "",
+      "classes": [
+        "ExpandRequirementsBasedOnResearchSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "perform_research",
+        "expand_requirements"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "json",
+        "logging"
+      ]
+    },
+    "system_intelligence.py": {
+      "size_bytes": 11425,
+      "mtime": 1771625740.5628078,
+      "summary": "System Intelligence Skill",
+      "classes": [
+        "SystemIntelligence"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "_run",
+        "get_full_report",
+        "get_cpu_info",
+        "get_memory_info",
+        "get_disk_info",
+        "get_battery_info",
+        "get_network_info",
+        "get_wifi_info"
+      ],
+      "important_imports": [
+        "subprocess",
+        "platform",
+        "os",
+        "json",
+        "shutil",
+        "datetime",
+        "typing",
+        "utils"
+      ]
+    },
+    "advanced_ai_machine_learning.py": {
+      "size_bytes": 2078,
+      "mtime": 1773595503.2862277,
+      "summary": "",
+      "classes": [
+        "AdvancedAiMachineLearningSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "json",
+        "sklearn",
+        "sklearn",
+        "sklearn",
+        "numpy",
+        "pandas"
+      ]
+    },
+    "security_agent.py": {
+      "size_bytes": 16025,
+      "mtime": 1771656753.9339764,
+      "summary": "Cyber Security & True Bug Hunting Skill",
+      "classes": [
+        "SecurityAgent"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "perform_true_bug_hunt",
+        "_test_url_parameters",
+        "_test_forms",
+        "_check_cors_misconfig",
+        "_check_security_headers",
+        "_check_sensitive_files",
+        "_generate_bounty_report",
+        "scan_headers"
+      ],
+      "important_imports": [
+        "requests",
+        "re",
+        "bs4",
+        "urllib",
+        "typing",
+        "time",
+        "utils"
+      ]
+    },
+    "life_assistant.py": {
+      "size_bytes": 5519,
+      "mtime": 1771764188.7106175,
+      "summary": "Life Assistant Skill for JARVIS",
+      "classes": [
+        "LifeAssistant"
+      ],
+      "methods": [
+        "__init__",
+        "_load_data",
+        "execute",
+        "book_meeting",
+        "book_ticket",
+        "add_to_do",
+        "list_to_dos",
+        "plan_travel",
+        "get_daily_summary"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "re",
+        "datetime",
+        "typing",
+        "utils",
+        "config"
+      ]
+    },
+    "self_evolution.py": {
+      "size_bytes": 10508,
+      "mtime": 1772745950.1278722,
+      "summary": "Self-Evolution Skill for JARVIS",
+      "classes": [
+        "SelfEvolutionSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "adaptive_learning",
+        "train_core",
+        "run_evolution_cycle",
+        "get_roadmap",
+        "get_evolved_context",
+        "get_boss_training",
+        "_safe_directive_filter"
+      ],
+      "important_imports": [
+        "time",
+        "json",
+        "os",
+        "typing",
+        "utils",
+        "core",
+        "config"
+      ]
+    },
+    "website_aesthetics_design.py": {
+      "size_bytes": 3013,
+      "mtime": 1772320793.9023595,
+      "summary": "",
+      "classes": [
+        "WebsiteAestheticsDesignSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "create_website",
+        "add_page",
+        "add_component",
+        "style_website"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "typing"
+      ]
+    },
+    "notifications_handler.py": {
+      "size_bytes": 5157,
+      "mtime": 1770835100.6533735,
+      "summary": "macOS Notification Skill",
+      "classes": [
+        "NotificationHandler"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "_check_permissions",
+        "send_notification",
+        "list_notifications",
+        "check_new_notifications",
+        "reply_to_last"
+      ],
+      "important_imports": [
+        "subprocess",
+        "time",
+        "typing",
+        "utils"
+      ]
+    },
+    "crypto_trading_management.py": {
+      "size_bytes": 3836,
+      "mtime": 1772670626.9869611,
+      "summary": "",
+      "classes": [
+        "CryptoTradingManagementSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "get_balance",
+        "buy_crypto",
+        "sell_crypto",
+        "get_crypto_price",
+        "get_balance_from_api",
+        "buy_crypto_from_exchange",
+        "sell_crypto_from_exchange",
+        "get_price_from_api"
+      ],
+      "important_imports": [
+        "subprocess",
+        "json",
+        "logging",
+        "typing"
+      ]
+    },
+    "coding_assistant.py": {
+      "size_bytes": 3792,
+      "mtime": 1769458089.0,
+      "summary": "Coding Assistant Skill",
+      "classes": [
+        "CodingAssistant"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "execute_code",
+        "create_code_file"
+      ],
+      "important_imports": [
+        "subprocess",
+        "tempfile",
+        "os",
+        "typing",
+        "utils"
+      ]
+    },
+    "autonomous_system_updates.py": {
+      "size_bytes": 1917,
+      "mtime": 1773783728.7177646,
+      "summary": "",
+      "classes": [
+        "AutonomousSystemUpdatesSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "sys",
+        "time",
+        "logging"
+      ]
+    },
+    "device_autonomy.py": {
+      "size_bytes": 1837,
+      "mtime": 1773630674.26607,
+      "summary": "",
+      "classes": [
+        "DeviceAutonomySkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "check_status",
+        "run_diagnostic",
+        "update_software"
+      ],
+      "important_imports": [
+        "os",
+        "subprocess",
+        "json"
+      ]
+    },
+    "advanced_legal_document_analysis.py": {
+      "size_bytes": 17823,
+      "mtime": 1773358295.1226406,
+      "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557",
+      "classes": [
+        "DocumentType",
+        "RiskLevel",
+        "ClauseAnalysis",
+        "DocumentAnalysisResult",
+        "ClauseAnalyzer",
+        "DocumentProcessor",
+        "LegalRiskAssessor",
+        "AdvancedLegalAnalyzer"
+      ],
+      "methods": [
+        "__init__",
+        "analyze_clause",
+        "_identify_clause_type",
+        "_assess_clause_risk",
+        "_extract_implications",
+        "_generate_recommendations",
+        "_identify_affected_party",
+        "__init__",
+        "extract_key_information",
+        "_extract_title"
+      ],
+      "important_imports": [
+        "asyncio",
+        "json",
+        "logging",
+        "typing",
+        "dataclasses",
+        "enum",
+        "datetime",
+        "traceback"
+      ]
+    },
+    "file_manager.py": {
+      "size_bytes": 6652,
+      "mtime": 1772922528.1267715,
+      "summary": "File Manager Skill",
+      "classes": [
+        "FileManager"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "create_file",
+        "read_file",
+        "write_file",
+        "delete_file",
+        "move_file",
+        "copy_file",
+        "list_directory",
+        "create_folder"
+      ],
+      "important_imports": [
+        "os",
+        "shutil",
+        "typing",
+        "pathlib",
+        "utils"
+      ]
+    },
+    "self_healing_protocol.py": {
+      "size_bytes": 4771,
+      "mtime": 1772320800.9900122,
+      "summary": "",
+      "classes": [
+        "SelfHealingProtocolSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "diagnose",
+        "repair",
+        "restart",
+        "get_cpu_usage",
+        "get_memory_usage",
+        "get_disk_usage",
+        "restart_service",
+        "clear_cache"
+      ],
+      "important_imports": [
+        "subprocess",
+        "logging",
+        "json",
+        "os"
+      ]
+    },
+    "n8n_integration.py": {
+      "size_bytes": 2846,
+      "mtime": 1770717371.915745,
+      "summary": "n8n Integration Skill",
+      "classes": [
+        "N8nAutomationSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "trigger_webhook",
+        "get_active_workflows",
+        "plan_automation"
+      ],
+      "important_imports": [
+        "requests",
+        "typing",
+        "utils",
+        "config",
+        "os"
+      ]
+    },
+    "website_builder.py": {
+      "size_bytes": 48587,
+      "mtime": 1773383641.9671135,
+      "summary": "Website Builder Skill for JARVIS",
+      "classes": [
+        "WebsiteBuilderSkill"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "create_website",
+        "generate_spec",
+        "_generate_design_spec",
+        "_scaffold_nextjs",
+        "_install_deps",
+        "_write_design_tokens",
+        "_write_components",
+        "_generate_all_pages"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "subprocess",
+        "shlex",
+        "re",
+        "time",
+        "pathlib",
+        "typing",
+        "datetime",
+        "utils",
+        "React",
+        "React",
+        "React",
+        "React",
+        "React",
+        "GlassPanel",
+        "MagneticButton"
+      ]
+    },
+    "automation_agent.py": {
+      "size_bytes": 8484,
+      "mtime": 1771799176.3030982,
+      "summary": "Jarvis Automation Autopilot (Real-time, Production-grade)",
+      "classes": [
+        "AutomationAgent"
+      ],
+      "methods": [
+        "__init__",
+        "_load",
+        "_save",
+        "process_start",
+        "process_answer",
+        "_build_and_deploy",
+        "ops_status",
+        "ops_pause",
+        "ops_resume",
+        "ops_logs"
+      ],
+      "important_imports": [
+        "time",
+        "json",
+        "logging",
+        "uuid",
+        "threading",
+        "typing",
+        "pathlib",
+        "utils"
+      ]
+    },
+    "executive_assistant.py": {
+      "size_bytes": 35343,
+      "mtime": 1771786790.134918,
+      "summary": "Executive Assistant Skill for JARVIS",
+      "classes": [
+        "ExecutiveAssistant"
+      ],
+      "methods": [
+        "__init__",
+        "set_brain",
+        "execute",
+        "_connect_imap",
+        "_decode_header_value",
+        "inbox_triage",
+        "inbox_summary",
+        "draft_reply",
+        "send_email_gated",
+        "_execute_send_email"
+      ],
+      "important_imports": [
+        "os",
+        "json",
+        "re",
+        "imaplib",
+        "email",
+        "email",
+        "datetime",
+        "typing",
+        "pathlib",
+        "utils",
+        "config",
+        "core",
+        "core"
+      ]
+    },
+    "music_player.py": {
+      "size_bytes": 16401,
+      "mtime": 1772925979.7442298,
+      "summary": "Music Player Skill",
+      "classes": [
+        "MusicPlayer"
+      ],
+      "methods": [
+        "__init__",
+        "execute",
+        "play",
+        "_get_active_browser",
+        "_play_youtube_tab_reuse",
+        "_autoclick_first_youtube_result",
+        "_play_local_file",
+        "_play_spotify",
+        "_play_apple_music",
+        "_play_browser_fallback"
+      ],
+      "important_imports": [
+        "subprocess",
+        "os",
+        "pathlib",
+        "typing",
+        "utils"
+      ]
+    }
+  },
+  "structure": []
+}

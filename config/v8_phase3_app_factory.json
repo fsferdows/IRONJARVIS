@@ -1,0 +1,174 @@
+{
+    "system_upgrade_name": "JARVIS_V8_PHASE3_PATCH_EDITOR_PLUS_APP_FACTORY",
+    "version": "4.0",
+    "decision": "PROCEED_WITH_MOBILE_APP_FACTORY_INTEGRATION",
+    "objective": "Upgrade Patch Editor into a full SaaS + Mobile App Factory that generates App Store and Play Store upload-ready apps with validation, signing guidance, and store-compliance automation.",
+    "core_shift": {
+        "from": "Web-only SaaS generation",
+        "to": "Full-stack SaaS + Native Mobile App generation (App Store + Play Store compliant)"
+    },
+    "mobile_app_factory": {
+        "enabled": true,
+        "default_strategy": "Single codebase using React Native (Expo) OR Flutter with backend reuse",
+        "architecture": {
+            "frontend_mobile": "Expo React Native (TypeScript) OR Flutter (Dart)",
+            "backend": "Existing Next.js + Supabase APIs reused",
+            "auth": "Supabase Auth",
+            "api_layer": "REST or tRPC bridge",
+            "state_management": "Zustand / Redux Toolkit (RN) OR Riverpod (Flutter)"
+        },
+        "project_structure_generated": [
+            "mobile/",
+            "mobile/app.json",
+            "mobile/package.json",
+            "mobile/src/screens/",
+            "mobile/src/navigation/",
+            "mobile/src/api/",
+            "mobile/assets/",
+            "mobile/eas.json"
+        ]
+    },
+    "app_store_compliance_engine": {
+        "ios_requirements": [
+            "Bundle identifier format validation",
+            "App icons (1024x1024 + required sizes)",
+            "Launch screen configuration",
+            "Privacy policy URL placeholder",
+            "App Transport Security compliance",
+            "Version + build number auto increment"
+        ],
+        "android_requirements": [
+            "Package name validation",
+            "Adaptive icons",
+            "Permissions declaration validation",
+            "Target SDK >= latest requirement",
+            "Keystore generation guide",
+            "Signed AAB generation workflow"
+        ],
+        "compliance_checks": [
+            "No placeholder content",
+            "No debug mode enabled",
+            "Environment variables stripped",
+            "Production API base URL configured",
+            "No console logs in release mode"
+        ]
+    },
+    "build_pipeline": {
+        "ios": [
+            "eas build --platform ios",
+            "Generate IPA",
+            "Validate Info.plist",
+            "TestFlight upload instructions"
+        ],
+        "android": [
+            "eas build --platform android",
+            "Generate AAB",
+            "Keystore setup guide",
+            "Play Console upload steps"
+        ],
+        "pre_build_validation": [
+            "Run lint",
+            "Run typecheck",
+            "Run production build",
+            "Verify API connectivity"
+        ]
+    },
+    "telegram_commands_added": {
+        "/app enable": "Generate mobile app from existing SaaS backend",
+        "/app preview": "Show mobile architecture summary",
+        "/app build ios": "Prepare iOS build instructions",
+        "/app build android": "Prepare Android build instructions",
+        "/app compliance": "Run store compliance check",
+        "/app icons generate": "Generate required icon sizes",
+        "/app upload guide": "Provide step-by-step App Store + Play Store guide"
+    },
+    "upload_guidelines_generator": {
+        "app_store_connect": [
+            "Create App ID",
+            "Configure certificates and profiles",
+            "Create app listing",
+            "Add screenshots",
+            "Submit for review"
+        ],
+        "play_console": [
+            "Create app",
+            "Upload signed AAB",
+            "Set content rating",
+            "Add privacy policy",
+            "Rollout production release"
+        ],
+        "auto_generated_assets": [
+            "App description draft",
+            "Short description",
+            "Feature bullets",
+            "Keywords suggestion",
+            "Privacy policy template"
+        ]
+    },
+    "patch_editor_extension": {
+        "mobile_patch_support": true,
+        "rules": [
+            "Never regenerate entire mobile folder without confirmation",
+            "Patch only changed screens/components",
+            "Validate navigation graph consistency",
+            "Auto-sync API changes from backend spec"
+        ]
+    },
+    "monetization_upgrade": {
+        "mobile_saas_bundle_offer": {
+            "name": "Full SaaS + Mobile App Launch Package",
+            "price_range": "$3000 - $12000",
+            "deliverables": [
+                "Web SaaS",
+                "iOS App (App Store ready)",
+                "Android App (Play Store ready)",
+                "Deployment verification",
+                "Store listing assets",
+                "Compliance checklist"
+            ]
+        },
+        "subscription_strategy": [
+            "In-app subscription via Stripe or RevenueCat",
+            "Free tier with feature gating",
+            "Pro tier with premium unlock",
+            "Enterprise custom pricing"
+        ]
+    },
+    "advanced_validation": [
+        "Cross-check mobile API endpoints exist in api_contract.json",
+        "Ensure auth flow mirrors SaaS RBAC",
+        "Verify deep linking configuration",
+        "Ensure app version matches backend version"
+    ],
+    "user_experience_simplification": {
+        "flow": [
+            "User types: /agent Build CRM",
+            "User types: /app enable",
+            "System generates mobile app skeleton",
+            "User types: /app preview",
+            "User types: /app build ios",
+            "System returns full upload-ready instructions"
+        ],
+        "no_manual_mobile_config_required": true
+    },
+    "risk_controls": [
+        "Never auto-publish to stores",
+        "Require manual store credentials setup",
+        "Never request Apple ID or Google credentials",
+        "Never store signing keys"
+    ],
+    "performance_constraints": [
+        "Mobile scaffold generation uses light model",
+        "Build instructions are static templates",
+        "Do not attempt heavy local mobile builds on M1 without user confirmation"
+    ],
+    "success_criteria": [
+        "User can generate SaaS + mobile app from single command",
+        "App passes compliance checklist",
+        "Build artifacts generated with clear instructions",
+        "No broken navigation or API mismatch",
+        "Upload guide auto-generated"
+    ],
+    "next_phase_after_completion": "PHASE_4_QUALITY_FIREWALL_MOBILE_INTEGRATION",
+    "confidence_score": "10"
+}

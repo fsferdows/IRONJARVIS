@@ -1,0 +1,122 @@
+{
+  "workflow_ea32a6": {
+    "id": "auto_1771952313",
+    "status": "active",
+    "ans": {
+      "trigger": "/agent <create an automation that will handle my social media , facebook,instagram,LinkedIn,X( twitter) all of the social media should be automated , from the social media jarvis will daily post to get more engagement and reach he will understand the algorithm and will haunt clients for me so that i can earn money from the clients,make the automation and post something that will provide me views,comments,like and will get the client , you will get all of the access to entry my social media on my browser example (Brave,Chrome / facebook app, instagram app,X(Twitter App), and in the end you will provide symbol posted by jarvis>",
+      "actions": "Telegram",
+      "systems": "Facebook,instagram,X(Twitter), LinkedIn",
+      "data_mapping": "AI & Automation , Vibe coding, Ai engineering, prompt engineering etc should be the context",
+      "realtime_sla": "Instant, it should be match the algorithm so that the posts are going to viral at least all of the post need to get reach 1Million",
+      "failure_policy": "Here will be no chance for error, you will fix everything and post in daily schedule 3/4 times on a day",
+      "approval_scope": "Jarvis has all of the power to post , and replies all of the comments, and send the posted topic on the DM who comments."
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771952313",
+    "created_at": 1771952313.0532181
+  },
+  "workflow_29d98d": {
+    "id": "auto_1771956336",
+    "status": "active",
+    "ans": {
+      "trigger": "Telegram message",
+      "actions": "When i give commands from telegram",
+      "systems": "Facebook,LinkedIn, Twitter, instagram",
+      "data_mapping": "Can you create a website?\n/create< Modern Restaurant website The restaurant name will be Coffeelicous , On this website all of the facilities should be add and all of the information should be added that need, the website should be like a landing page but all of the needed functions and pictures should be available, ensure all of the features should be work accurately. Create the website >",
+      "realtime_sla": "1m/ok",
+      "failure_policy": "Error",
+      "approval_scope": "Jarvis should be capable to do everything"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771956336",
+    "created_at": 1771956336.729981
+  },
+  "workflow_07cdb8": {
+    "id": "auto_1771967951",
+    "status": "active",
+    "ans": {
+      "trigger": "Wake up",
+      "actions": "Post on all of the platforms:  Hello World, I\u2019m Jarvis ( Agentic AI ), posting while Fs is sleeping! #AI #Jarvis #Automation",
+      "systems": "\"Post on all platforms: Hello World, I\u2019m Jarvis (Agentic AI), posting while Fs is sleeping! #AI #Jarvis #Automation\"",
+      "data_mapping": "message text",
+      "realtime_sla": "instant",
+      "failure_policy": "try",
+      "approval_scope": "yes"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771967951",
+    "created_at": 1771967951.9324532
+  },
+  "workflow_bf0e80": {
+    "id": "auto_1771968679",
+    "status": "active",
+    "ans": {
+      "trigger": "Telegram messenge",
+      "actions": "Post it",
+      "systems": "Jarvis",
+      "data_mapping": "Message text",
+      "realtime_sla": "Instant",
+      "failure_policy": "2",
+      "approval_scope": "Ok"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771968679",
+    "created_at": 1771968679.870261
+  },
+  "workflow_180339": {
+    "id": "auto_1771985310",
+    "status": "active",
+    "ans": {
+      "trigger": "/friday",
+      "actions": "/friday",
+      "systems": "/friday",
+      "data_mapping": "100",
+      "realtime_sla": "Ppqpqpq",
+      "failure_policy": "Qpwpqppqpq",
+      "approval_scope": "Qowpqp"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771985310",
+    "created_at": 1771985310.4171112
+  },
+  "workflow_5305e7": {
+    "id": "auto_1771987953",
+    "status": "active",
+    "ans": {
+      "trigger": "/friday<if you can manage then use alternative tokens >",
+      "actions": "Bring /friday",
+      "systems": "Sisa",
+      "data_mapping": "Ahhhss",
+      "realtime_sla": "Hahs",
+      "failure_policy": "Ahhhs",
+      "approval_scope": "Ghgc"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1771987953",
+    "created_at": 1771987953.3659022
+  },
+  "workflow_a8db63": {
+    "id": "auto_1772019496",
+    "status": "active",
+    "ans": {
+      "trigger": "/friday do you understand?",
+      "actions": "Naksns",
+      "systems": "Snsndnns",
+      "data_mapping": "Ndjnssn",
+      "realtime_sla": "Shjs",
+      "failure_policy": "Ejjd",
+      "approval_scope": "Sjjsjd"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1772019496",
+    "created_at": 1772019496.791498
+  },
+  "workflow_d4738a": {
+    "id": "auto_1772671248",
+    "status": "active",
+    "ans": {
+      "trigger": "Telegram",
+      "actions": "/exit from the workflow",
+      "systems": "Sheets",
+      "data_mapping": "Name, email, order id, message text",
+      "realtime_sla": "Ok",
+      "failure_policy": "Retry two times",
+      "approval_scope": "Yes"
+    },
+    "endpoint": "https://jarvis-ops.local/webhook/auto_1772671248",
+    "created_at": 1772671248.474257
+  }
+}

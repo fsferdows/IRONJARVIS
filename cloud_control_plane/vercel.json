@@ -1,0 +1,20 @@
+{
+    "rewrites": [
+        {
+            "source": "/webhook",
+            "destination": "/api/webhook"
+        },
+        {
+            "source": "/worker",
+            "destination": "/api/worker"
+        },
+        {
+            "source": "/queue",
+            "destination": "/api/queue"
+        },
+        {
+            "source": "/health",
+            "destination": "/api/health"
+        }
+    ]
+}

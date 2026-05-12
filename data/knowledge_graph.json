@@ -1,0 +1,497 @@
+{
+  "entities": [
+    {
+      "id": "tool:python",
+      "name": "Python",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "High-level programming language for general-purpose coding"
+      },
+      "created_at": "2026-02-26T23:50:32.091622",
+      "updated_at": "2026-02-26T23:50:32.091622",
+      "confidence": 1.0,
+      "access_count": 4
+    },
+    {
+      "id": "tool:javascript",
+      "name": "JavaScript",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "Web programming language for frontend and backend"
+      },
+      "created_at": "2026-02-26T23:50:32.091968",
+      "updated_at": "2026-02-26T23:50:32.091968",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "tool:react",
+      "name": "React",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "JavaScript library for building user interfaces"
+      },
+      "created_at": "2026-02-26T23:50:32.092099",
+      "updated_at": "2026-02-26T23:50:32.092099",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "tool:docker",
+      "name": "Docker",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "Container platform for application deployment"
+      },
+      "created_at": "2026-02-26T23:50:32.092214",
+      "updated_at": "2026-02-26T23:50:32.092214",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:machine_learning",
+      "name": "Machine Learning",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {
+        "description": "AI technique that enables computers to learn from data"
+      },
+      "created_at": "2026-02-26T23:50:32.092330",
+      "updated_at": "2026-02-26T23:51:03.923807",
+      "confidence": 1.0,
+      "access_count": 8
+    },
+    {
+      "id": "concept:neural_network",
+      "name": "Neural Network",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {
+        "description": "Computing system inspired by biological neural networks"
+      },
+      "created_at": "2026-02-26T23:50:32.092455",
+      "updated_at": "2026-02-26T23:50:32.099110",
+      "confidence": 1.0,
+      "access_count": 1
+    },
+    {
+      "id": "concept:api",
+      "name": "API",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {
+        "description": "Application Programming Interface for software communication"
+      },
+      "created_at": "2026-02-26T23:50:32.092579",
+      "updated_at": "2026-02-26T23:50:32.099801",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:quantum_computing",
+      "name": "Quantum Computing",
+      "entity_type": "concept",
+      "domain": "science",
+      "properties": {
+        "description": "Computing using quantum mechanical phenomena"
+      },
+      "created_at": "2026-02-26T23:50:32.092711",
+      "updated_at": "2026-02-26T23:50:32.092711",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:dna",
+      "name": "DNA",
+      "entity_type": "concept",
+      "domain": "science",
+      "properties": {
+        "description": "Deoxyribonucleic acid \u2014 the molecule carrying genetic instructions"
+      },
+      "created_at": "2026-02-26T23:50:32.092905",
+      "updated_at": "2026-02-26T23:50:32.092905",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:encryption",
+      "name": "Encryption",
+      "entity_type": "concept",
+      "domain": "cybersecurity",
+      "properties": {
+        "description": "Process of encoding information for security"
+      },
+      "created_at": "2026-02-26T23:50:32.093111",
+      "updated_at": "2026-02-26T23:50:32.093111",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:oauth",
+      "name": "OAuth",
+      "entity_type": "concept",
+      "domain": "cybersecurity",
+      "properties": {
+        "description": "Open standard for access delegation"
+      },
+      "created_at": "2026-02-26T23:50:32.093289",
+      "updated_at": "2026-02-26T23:50:32.093289",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "tool:jarvis",
+      "name": "JARVIS",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "Just A Rather Very Intelligent System \u2014 AGI assistant"
+      },
+      "created_at": "2026-02-26T23:50:32.093475",
+      "updated_at": "2026-02-26T23:50:32.093475",
+      "confidence": 1.0,
+      "access_count": 4
+    },
+    {
+      "id": "person:fs_ferdows",
+      "name": "Fs Ferdows",
+      "entity_type": "person",
+      "domain": "personal",
+      "properties": {
+        "description": "The Boss \u2014 primary user and authority"
+      },
+      "created_at": "2026-02-26T23:50:32.093664",
+      "updated_at": "2026-02-26T23:50:32.093664",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "tool:ollama",
+      "name": "Ollama",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "Local LLM inference engine"
+      },
+      "created_at": "2026-02-26T23:50:32.093859",
+      "updated_at": "2026-02-26T23:50:32.093859",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "tool:telegram",
+      "name": "Telegram",
+      "entity_type": "tool",
+      "domain": "technology",
+      "properties": {
+        "description": "Messaging platform for JARVIS control"
+      },
+      "created_at": "2026-02-26T23:50:32.094053",
+      "updated_at": "2026-02-26T23:50:32.094053",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:jarvis",
+      "name": "JARVIS",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.094270",
+      "updated_at": "2026-02-26T23:50:32.096361",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:python",
+      "name": "Python",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.094490",
+      "updated_at": "2026-02-27T00:14:31.476133",
+      "confidence": 1.0,
+      "access_count": 4
+    },
+    {
+      "id": "concept:ollama",
+      "name": "Ollama",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.095064",
+      "updated_at": "2026-02-26T23:50:32.095064",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:telegram",
+      "name": "Telegram",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.095582",
+      "updated_at": "2026-02-26T23:50:32.095582",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:fs_ferdows",
+      "name": "Fs Ferdows",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.096371",
+      "updated_at": "2026-02-26T23:50:32.096371",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:react",
+      "name": "React",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.097812",
+      "updated_at": "2026-02-26T23:50:32.097812",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:javascript",
+      "name": "JavaScript",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.098129",
+      "updated_at": "2026-02-26T23:50:32.098129",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:docker",
+      "name": "Docker",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.099451",
+      "updated_at": "2026-02-26T23:51:03.925044",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:subset_of_artificial_intelligence",
+      "name": "subset of Artificial Intelligence",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:51:03.923832",
+      "updated_at": "2026-02-26T23:51:03.923832",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:containers_for_application_deployment",
+      "name": "containers for application deployment",
+      "entity_type": "concept",
+      "domain": "technology",
+      "properties": {},
+      "created_at": "2026-02-26T23:51:03.925062",
+      "updated_at": "2026-02-26T23:51:03.925062",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:deploy_website",
+      "name": "deploy website",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.944100",
+      "updated_at": "2026-02-27T00:14:31.457378",
+      "confidence": 1.0,
+      "access_count": 3
+    },
+    {
+      "id": "concept:code_generate_deploy",
+      "name": "code_generate_deploy",
+      "entity_type": "concept",
+      "domain": "science",
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.944693",
+      "updated_at": "2026-02-27T00:14:31.457394",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:it",
+      "name": "it",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.958261",
+      "updated_at": "2026-02-27T00:14:31.476145",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:redis",
+      "name": "Redis",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.961801",
+      "updated_at": "2026-02-27T00:14:31.480204",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:in",
+      "name": "in",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.962283",
+      "updated_at": "2026-02-27T00:14:31.480248",
+      "confidence": 1.0,
+      "access_count": 0
+    },
+    {
+      "id": "concept:error_message",
+      "name": "error message",
+      "entity_type": "concept",
+      "domain": "general",
+      "properties": {
+        "source": "boss_training",
+        "context": "Wed May 13 02:08:54 2026: Detected 'error message' on screen."
+      },
+      "created_at": "2026-03-09T03:56:56.995426",
+      "updated_at": "2026-05-13T02:08:54.944882",
+      "confidence": 1.0,
+      "access_count": 0
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "concept:jarvis",
+      "target_id": "concept:python",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.094725"
+    },
+    {
+      "source_id": "concept:jarvis",
+      "target_id": "concept:ollama",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.095306"
+    },
+    {
+      "source_id": "concept:jarvis",
+      "target_id": "concept:telegram",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.095827"
+    },
+    {
+      "source_id": "concept:jarvis",
+      "target_id": "concept:machine_learning",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.096102"
+    },
+    {
+      "source_id": "concept:jarvis",
+      "target_id": "concept:fs_ferdows",
+      "rel_type": "serves",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.097482"
+    },
+    {
+      "source_id": "concept:react",
+      "target_id": "concept:javascript",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.098435"
+    },
+    {
+      "source_id": "concept:machine_learning",
+      "target_id": "concept:neural_network",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.098786"
+    },
+    {
+      "source_id": "concept:neural_network",
+      "target_id": "concept:python",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.099125"
+    },
+    {
+      "source_id": "concept:docker",
+      "target_id": "concept:api",
+      "rel_type": "enables",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:50:32.099805"
+    },
+    {
+      "source_id": "concept:machine_learning",
+      "target_id": "concept:subset_of_artificial_intelligence",
+      "rel_type": "is_a",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:51:03.924316"
+    },
+    {
+      "source_id": "concept:docker",
+      "target_id": "concept:containers_for_application_deployment",
+      "rel_type": "uses",
+      "weight": 1.0,
+      "properties": {},
+      "created_at": "2026-02-26T23:51:03.925501"
+    },
+    {
+      "source_id": "concept:deploy_website",
+      "target_id": "concept:code_generate_deploy",
+      "rel_type": "triggers",
+      "weight": 0.7999999999999999,
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.945243"
+    },
+    {
+      "source_id": "concept:python",
+      "target_id": "concept:it",
+      "rel_type": "uses",
+      "weight": 1.3000000000000003,
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.958726"
+    },
+    {
+      "source_id": "concept:redis",
+      "target_id": "concept:in",
+      "rel_type": "is_a",
+      "weight": 1.3000000000000003,
+      "properties": {},
+      "created_at": "2026-02-26T23:59:44.962746"
+    }
+  ],
+  "metadata": {
+    "saved_at": "2026-05-13T02:08:54.946295",
+    "entity_count": 31,
+    "relationship_count": 14
+  }
+}

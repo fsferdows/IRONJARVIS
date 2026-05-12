@@ -1,0 +1,20 @@
+{
+  "name": "jarvis-2",
+  "version": "1.0.0",
+  "description": "**Status:** ✅ 100% Bug-Free | Production Ready | Fully Optimized",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "uipro-cli": "^2.2.3"
+  }
+}

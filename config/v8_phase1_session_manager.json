@@ -1,0 +1,163 @@
+{
+    "system_upgrade_name": "JARVIS_V8_PHASE1_SESSION_MANAGER_1000X_HARDENED",
+    "version": "1.1",
+    "decision": "YES_PROCEED_IMMEDIATELY_WITH_HARDENED_SPEC",
+    "problem_identified": "A basic SessionManager is not enough for a SaaS-level Telegram OS. We need a production-grade session system with isolation, persistence, access control, quotas, audit logs, and safe workspace governance.",
+    "upgrade_objectives": [
+        "Per-chat isolation + per-user identity mapping (multi-user in group chats)",
+        "Workspace sandboxing with strict path policy and project ownership",
+        "Persistence (SQLite by default) + in-memory cache for speed",
+        "Token-gated dangerous actions (deploy, patch apply, override)",
+        "Quotas + rate limits by tier (free/pro) for monetization readiness",
+        "Audit logs for every command and state mutation",
+        "Crash-safe recovery (rebuild state from DB if process restarts)",
+        "Deterministic state machine per chat (no ambiguous modes)"
+    ],
+    "architecture_spec": {
+        "file": "core/session_manager.py",
+        "primary_classes": [
+            "SessionManager",
+            "SessionStoreSQLite",
+            "SessionCache",
+            "AccessController",
+            "QuotaManager",
+            "AuditLogger"
+        ],
+        "storage_model": {
+            "cache": "in-memory LRU (fast reads)",
+            "persistent": "SQLite (default) at runs/sessions.db",
+            "write_policy": "write-through (cache + db) for consistency",
+            "recovery": "load session on demand if missing from cache"
+        },
+        "workspace_policy": {
+            "workspace_root": "JARVIS_WORKSPACE/projects",
+            "snapshots_root": "JARVIS_WORKSPACE/snapshots",
+            "path_rules": [
+                "All file ops must resolve under workspace_root",
+                "Deny any path containing '..' after normalization",
+                "Allowlist extensions for /open (e.g., .ts,.tsx,.js,.json,.md,.css,.prisma,.env.example)",
+                "Block reading secrets: .env, *.pem, id_rsa, key files"
+            ],
+            "ownership": {
+                "project_owner": "telegram_user_id",
+                "project_access": "owner-only by default; allow explicit collaborators list"
+            }
+        },
+        "session_state_schema": {
+            "chat_id": "string",
+            "tenant_id": "string (derived: chat_id or group_id)",
+            "user_id": "string (telegram_user_id)",
+            "active_project": "string",
+            "active_branch": "string (snapshot branch name)",
+            "active_edit_file": "string_or_null",
+            "mode": "IDLE|SPEC|SCAFFOLD|IMPLEMENT|VALIDATE|PREVIEW|PATCH_PENDING|DEPLOY_PENDING",
+            "pending_patch": {
+                "diff": "string_or_null",
+                "files": "array",
+                "created_at": "timestamp",
+                "expires_at": "timestamp"
+            },
+            "approvals": [
+                {
+                    "token": "string",
+                    "action": "deploy|apply_patch|override",
+                    "issued_at": "timestamp",
+                    "expires_at": "timestamp",
+                    "bound_to": "chat_id+user_id+project_id"
+                }
+            ],
+            "last_preview_payload": "object_or_null",
+            "last_run_metrics": "object_or_null",
+            "tier": "free|pro|enterprise",
+            "quotas": {
+                "runs_remaining": "integer",
+                "max_commands_per_10min": "integer",
+                "max_parallel_workers": "integer"
+            },
+            "created_at": "timestamp",
+            "updated_at": "timestamp"
+        }
+    },
+    "mandatory_methods": [
+        "ensure_session(chat_id, user_id) -> session",
+        "set_mode(chat_id, user_id, mode)",
+        "set_active_project(chat_id, user_id, project_slug)",
+        "get_active_project(chat_id, user_id)",
+        "set_edit_target(chat_id, user_id, file_path)",
+        "get_edit_target(chat_id, user_id)",
+        "store_preview(chat_id, user_id, preview_payload)",
+        "get_preview(chat_id, user_id)",
+        "set_pending_patch(chat_id, user_id, diff, files, ttl_seconds=600)",
+        "consume_pending_patch(chat_id, user_id) (one-time use)",
+        "create_approval(chat_id, user_id, project_id, action, ttl_seconds=600) -> token",
+        "validate_approval(chat_id, user_id, project_id, token, action) -> boolean",
+        "clear_expired(chat_id, user_id)",
+        "check_quota(chat_id, user_id, action) -> ok/deny",
+        "record_command(chat_id, user_id, command, payload_meta)",
+        "load_or_create_project(chat_id, user_id, project_slug) -> paths"
+    ],
+    "deterministic_state_machine_rules": [
+        "IDLE -> SPEC only via /spec or /agent",
+        "PATCH_PENDING requires /apply_patch <token>",
+        "DEPLOY_PENDING requires /deploy_confirm <token>",
+        "If session mode mismatch, return MODE_CONFLICT error JSON with suggested next command",
+        "Auto-reset to IDLE after successful PREVIEW or after rollback completion"
+    ],
+    "security_rules": [
+        "All approvals are single-use tokens",
+        "Tokens bound to chat_id + user_id + project_id",
+        "Tokens expire after TTL and are invalid if session state changes (project switch/rollback)",
+        "Deny any attempt to use token created in another chat/user",
+        "Never store secrets; block secret file reads; enforce .env.example only",
+        "Audit every file read/write intent with path + hash (no content in logs)"
+    ],
+    "quota_and_monetization_rules": {
+        "tiers": {
+            "free": {
+                "max_commands_per_10min": 10,
+                "max_agent_runs_per_day": 20,
+                "max_parallel_workers": 2,
+                "max_patch_lines_per_file": 250,
+                "deploys_per_day": 2
+            },
+            "pro": {
+                "max_commands_per_10min": 30,
+                "max_agent_runs_per_day": 200,
+                "max_parallel_workers": 2,
+                "max_patch_lines_per_file": 800,
+                "deploys_per_day": 20
+            },
+            "enterprise": {
+                "max_commands_per_10min": 120,
+                "max_agent_runs_per_day": 2000,
+                "max_parallel_workers": 2,
+                "max_patch_lines_per_file": 2000,
+                "deploys_per_day": 200
+            }
+        },
+        "deny_behavior": "Return QUOTA_EXCEEDED JSON with upgrade suggestion and a cheaper workaround."
+    },
+    "observability_additions": [
+        "runs/audit.jsonl: append-only audit logs (command, chat_id, user_id, project_id, action, timestamp, ok)",
+        "runs/sessions.db: persistent sessions for crash recovery",
+        "Add session health fields: last_error_code, last_timeout_count, last_deploy_status"
+    ],
+    "integration_steps": [
+        "TelegramCommandCenter must call ensure_session(chat_id,user_id) at start of every message",
+        "All command handlers must check_quota() before running orchestrator",
+        "Orchestrator must read max_parallel_workers/token budgets from session tier quotas",
+        "ProjectStateManager must enforce workspace_policy ownership + sandbox rules",
+        "DeploymentValidator must require validate_approval(..., action=deploy) before any deploy",
+        "PatchEditor must require validate_approval(..., action=apply_patch) before applying patch"
+    ],
+    "success_criteria": [
+        "Group chat safe: only allowed users can mutate a project",
+        "Crash-safe: bot restart retains active project and mode from SQLite",
+        "Tokens cannot be reused, cannot cross chat/user/project",
+        "Quotas enforceable with clear upgrade path",
+        "No directory traversal possible in any file operation",
+        "All state transitions deterministic; MODE_CONFLICT errors guide user"
+    ],
+    "next_phase_after_completion": "PHASE_2_SPEC_PIPELINE_WITH_ARTIFACTS",
+    "confidence_score": "10"
+}

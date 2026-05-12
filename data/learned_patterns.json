@@ -1,0 +1,1143 @@
+[
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:23.399968",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:51:26.535989",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:26.536179",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:26.536829",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:51:31.685389",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:31.685514",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:31.685778",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:51:37.976197",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:37.976319",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:37.976680",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:51:47.947817",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:47.948104",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:51:47.949954",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:52:00.631291",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:00.631587",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:00.634286",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:52:19.704616",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:19.704868",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:19.705639",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:52:38.586574",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:38.586839",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:52:38.587735",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:03.679845",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:03.680098",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:03.681142",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:13.723756",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:13.723795",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:13.723957",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:22.437282",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:22.437343",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:22.437522",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:31.837153",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:31.837203",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:31.837396",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:42.055283",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:42.055326",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:42.055487",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T13:53:53.759747",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:53.759800",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T13:53:53.759992",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:17:33.965497",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:17:33.965780",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:17:38.907142",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:17:38.907337",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:17:42.005935",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:17:42.006114",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:17:47.364888",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:17:47.365062",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:17:53.739985",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:17:53.740268",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:18:02.335166",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:18:02.335366",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:18:15.847857",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:18:15.848039",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:18:22.832311",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:18:22.832658",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:18:32.381246",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:18:32.381567",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:18:46.985968",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:18:46.986467",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:19:10.038584",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:19:10.039450",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:19:38.444657",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:19:38.445124",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:19:56.687951",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:19:56.689713",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:20:10.034363",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:20:10.034460",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:20:31.138808",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:20:31.139056",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:20:51.988626",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:20:51.988874",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:21:52.566620",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:21:52.570945",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:22:50.913419",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:22:50.913730",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:23:23.782925",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:23:23.783275",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-04-21T14:24:12.526093",
+    "applied": false
+  },
+  {
+    "pattern_type": "active_learning",
+    "description": "Clarification for 'what is the condition of a european union service' led to success. Active inquiry strategy prioritized.",
+    "evidence": [
+      "what is the condition of a european union service",
+      "heal_UnboundLocalError"
+    ],
+    "confidence": 0.8,
+    "action": "",
+    "priority": 5,
+    "discovered_at": "2026-04-21T14:24:12.532099",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:02.748830",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:03.825584",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:05.142354",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:06.526438",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:08.799415",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:11.010591",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:14.034224",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:17.469499",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:21.614741",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:26.119724",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:31.328111",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:38.124616",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:45.700696",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:52:53.315621",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:53:02.189035",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:53:17.335406",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:54:18.211856",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:54:55.656312",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:55:33.353255",
+    "applied": false
+  },
+  {
+    "pattern_type": "transfer",
+    "description": "Strong success pattern in system_health \u2014 can be utilized as a baseline for new tasks",
+    "evidence": [],
+    "confidence": 0.4,
+    "action": "",
+    "priority": 1,
+    "discovered_at": "2026-05-13T01:55:58.246328",
+    "applied": false
+  }
+]

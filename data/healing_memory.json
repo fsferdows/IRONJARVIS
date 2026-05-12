@@ -1,0 +1,2821 @@
+{
+  "total_healed": 3662,
+  "errors_by_category": {
+    "runtime": 3662
+  },
+  "healing_actions": [
+    {
+      "timestamp": "2026-04-21T13:31:13.301638",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.306322",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.310463",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.313514",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.318270",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.321800",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.325129",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.328916",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.349761",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.355033",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.546853",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.552703",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.558842",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.563730",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.568261",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.574024",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.579531",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.585225",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.591724",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.597716",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.771775",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.779741",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.789957",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.800368",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.808550",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.817856",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.825225",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.833773",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.840650",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.847874",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.965883",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.975871",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:13.986095",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.007321",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.021600",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.034542",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.045741",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.055093",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.074662",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.088124",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.246477",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.261030",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.280454",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.315073",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.344108",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.371961",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.387916",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.418182",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.495855",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.509731",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.660481",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.747433",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.762459",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.778050",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.837608",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.858201",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.874649",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.889375",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:14.910320",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.010788",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.376760",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.403666",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.425428",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.504646",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.522069",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.538954",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.559049",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.577575",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.597967",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.619352",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.807768",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.825054",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.854052",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.884680",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.903524",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.929822",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:15.963963",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.000953",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.025010",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.059087",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.190896",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.246006",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.274698",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.309805",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.332311",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.350451",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.384533",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.420451",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.441941",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.493092",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.769517",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.795407",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.818477",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.859637",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.894296",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.917158",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:16.971268",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.011484",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.035250",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.075318",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.290314",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.329203",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.371163",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.398172",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.423233",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.477723",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.510358",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.536771",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.578931",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.619315",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.817768",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.855752",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.885302",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.931635",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:17.978403",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.004070",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.052880",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.101240",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.129070",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.192650",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.446409",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.500172",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.540777",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.576757",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.616828",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.668524",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.730124",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.776008",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.822519",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:18.880844",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.140259",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.182391",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.248836",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.287819",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.329833",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.388479",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.434430",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.480392",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.531458",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.570290",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.806779",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.858500",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.908038",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:19.944281",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.022951",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.061846",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.125530",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.168715",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.251203",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.311194",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.696113",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.862258",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.909564",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:20.968382",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.028111",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.064730",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.118685",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.209525",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.343842",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.393471",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.766939",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.827298",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.894004",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:21.975400",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.038569",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.087174",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.146624",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.214180",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.280298",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.351367",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.600607",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.690665",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.861872",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:22.929080",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.016809",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.094228",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.155830",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.212098",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.288601",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.343396",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.847001",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:23.952206",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.067604",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.148012",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.330543",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.472111",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.592189",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.861888",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:24.966912",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.091181",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.376691",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.439506",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.539540",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.620585",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.677080",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.772659",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.882979",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:25.974059",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.104408",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.176226",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.493987",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.621490",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.688626",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.800331",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.884397",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:26.942542",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.080413",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.194392",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.326134",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.385884",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.832579",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:27.926901",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.071560",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.169369",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.226409",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.425709",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.515537",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.578571",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.655187",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.721025",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:28.942539",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.009090",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.083590",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.170672",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.230768",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.373264",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.458088",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.604770",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.713496",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:29.839957",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:30.223880",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:30.416511",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:30.526009",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:30.790092",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.215735",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.503463",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.577104",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.659030",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.730478",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:31.796006",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.038450",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.112605",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.184878",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.255805",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.318144",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.389499",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.501369",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.577132",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.663025",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.731811",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.912231",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:32.971216",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.093455",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.149888",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.203253",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.260224",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.314475",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.368617",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.423605",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.480078",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.622434",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.673251",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.729066",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.788102",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.850612",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.915163",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:33.979580",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.046016",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.111976",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.175423",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.332181",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.395993",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.462310",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.526991",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.591779",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.654576",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.717930",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.781899",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.853734",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:34.924611",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.090439",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.160360",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.248539",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.316490",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.386115",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.455088",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.522106",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.591604",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.664718",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.740888",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.885560",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.936328",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:35.982265",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.023893",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.066229",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.111504",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.153720",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.199365",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.242079",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.283112",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.386854",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.424156",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.461077",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.497817",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.538682",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.581351",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.648983",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.700860",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.751867",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.792579",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.894684",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.937451",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:36.979248",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.020065",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.058293",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.096841",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.135133",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.172862",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.211581",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.250126",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.344964",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.383610",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.425775",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.459218",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.492150",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.525701",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.900072",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.924463",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.948969",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:37.973292",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.031593",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.056257",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.085309",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.108592",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.131818",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.155681",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.181731",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.208359",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.234834",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.259235",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.323063",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.349848",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.377445",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.438628",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.502195",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.546734",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.588594",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.630517",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.669952",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.709001",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.795801",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.829940",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.864280",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.898151",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.932526",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:38.967482",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.001996",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.037572",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.073186",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.108750",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.178072",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.209213",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.240508",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.271739",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.301747",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.330452",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.359507",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.388930",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.418920",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.450740",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.524298",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.562161",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.600859",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.644917",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.694919",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.746887",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.791530",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.834479",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.877873",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:39.921450",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.025895",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.076860",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.132786",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.202581",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.263114",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.325796",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.390249",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.515426",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.596554",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.682173",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.866986",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:40.971797",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.074014",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.172095",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.262410",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.356969",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.452922",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.547822",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.667490",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.764651",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:41.964542",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {
+      "timestamp": "2026-04-21T13:31:42.062997",
+      "error_type": "UnboundLocalError",
+      "category": "runtime",
+      "success": true,
+      "strategy": "restart"
+    },
+    {

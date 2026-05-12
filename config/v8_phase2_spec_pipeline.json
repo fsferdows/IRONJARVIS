@@ -1,0 +1,197 @@
+{
+    "system_upgrade_name": "JARVIS_V8_PHASE2_SPEC_PIPELINE_PRO_AUTO",
+    "version": "2.0",
+    "decision": "UPGRADE_TO_GUIDED_AUTO_MODE",
+    "goal": "Make the Spec Pipeline more advanced internally while dramatically easier for the user externally.",
+    "core_shift": {
+        "from": "User manually builds PRD -> DB -> API -> UI",
+        "to": "User types one natural sentence and JARVIS auto-generates full validated SaaS spec with smart defaults and guided refinement."
+    },
+    "user_experience_model": {
+        "mode": "GUIDED_AUTO",
+        "rules": [
+            "User can type: /agent Build a CRM for real estate",
+            "System automatically runs PRD -> Schema -> API -> UI internally",
+            "Return simplified visual preview instead of raw JSON",
+            "Only ask clarifying questions if absolutely required",
+            "Provide smart SaaS defaults automatically"
+        ],
+        "auto_defaults": {
+            "multi_tenant": true,
+            "rbac": true,
+            "audit_logs": true,
+            "soft_delete": true,
+            "analytics_hooks": true,
+            "admin_dashboard": true
+        }
+    },
+    "advanced_internal_architecture": {
+        "file": "core/spec_pipeline.py",
+        "modes": [
+            "AUTO_MODE (default)",
+            "ADVANCED_MODE (power users)",
+            "TEMPLATE_MODE (vertical SaaS presets)"
+        ],
+        "auto_pipeline_steps": [
+            "1. Intent extraction",
+            "2. Vertical detection (CRM, SaaS tool, marketplace, dashboard, AI app)",
+            "3. Smart template selection",
+            "4. Feature clustering",
+            "5. Auto PRD generation",
+            "6. Auto DB schema generation",
+            "7. Auto API contract generation",
+            "8. Auto UI map generation",
+            "9. Security + KPI auto-plan"
+        ]
+    },
+    "vertical_template_engine": {
+        "enabled": true,
+        "templates": {
+            "crm": {
+                "entities": [
+                    "Organization",
+                    "User",
+                    "Lead",
+                    "Contact",
+                    "Deal",
+                    "Activity"
+                ],
+                "roles": [
+                    "Owner",
+                    "Admin",
+                    "Sales",
+                    "Viewer"
+                ],
+                "core_features": [
+                    "Pipeline",
+                    "Notes",
+                    "Tasks",
+                    "Reporting"
+                ]
+            },
+            "saas_dashboard": {
+                "entities": [
+                    "Organization",
+                    "User",
+                    "Subscription",
+                    "EventLog"
+                ],
+                "roles": [
+                    "Owner",
+                    "Admin",
+                    "Member"
+                ],
+                "core_features": [
+                    "Analytics",
+                    "Usage Tracking",
+                    "Settings"
+                ]
+            },
+            "marketplace": {
+                "entities": [
+                    "Organization",
+                    "User",
+                    "Product",
+                    "Order",
+                    "Review"
+                ],
+                "roles": [
+                    "Buyer",
+                    "Seller",
+                    "Admin"
+                ],
+                "core_features": [
+                    "Listings",
+                    "Checkout",
+                    "Ratings"
+                ]
+            }
+        }
+    },
+    "simplified_user_outputs": {
+        "instead_of_full_json_dump": [
+            "Stack summary",
+            "Core features list",
+            "Database entities summary",
+            "API endpoints overview",
+            "UI screens overview",
+            "Security summary",
+            "Monetization suggestion"
+        ],
+        "toggle": "/spec_full to view raw spec artifacts"
+    },
+    "smart_question_engine": {
+        "only_ask_when": [
+            "Missing critical monetization info",
+            "Ambiguous user type",
+            "Requires payment integration decision",
+            "Requires multi-region compliance"
+        ],
+        "max_questions": 3
+    },
+    "monetization_auto_mode": {
+        "auto_generate": [
+            "Pricing tier suggestion",
+            "Feature gating table",
+            "Upgrade paths",
+            "Free vs Pro comparison",
+            "Revenue projection model"
+        ],
+        "based_on": [
+            "Vertical type",
+            "Feature complexity",
+            "Target user type"
+        ]
+    },
+    "preview_upgrade": {
+        "preview_output_structure": {
+            "project_summary": "human-readable summary",
+            "stack": "Next.js + Supabase + Prisma",
+            "entities": "list",
+            "main_routes": "list",
+            "dashboard_sections": "list",
+            "security_highlights": "list",
+            "estimated_build_time": "range",
+            "monetization_model": "summary"
+        },
+        "visual_simplification": true
+    },
+    "ease_of_use_commands": {
+        "/agent <idea>": "Full automatic SaaS spec + scaffold plan",
+        "/spec_edit <change>": "Modify only part of spec",
+        "/features add/remove <feature>": "Modify features quickly",
+        "/vertical switch <type>": "Change SaaS template",
+        "/pricing auto": "Regenerate pricing plan",
+        "/quickstart": "Scaffold with best defaults instantly"
+    },
+    "validation_enforcement": [
+        "Spec must pass structural validation",
+        "DB entities must include tenant_id",
+        "API must include auth middleware",
+        "UI must include error/loading states",
+        "Security plan must include RBAC"
+    ],
+    "internal_complexity_hidden_from_user": true,
+    "performance_constraints": [
+        "Use light model for spec generation",
+        "Avoid regenerating entire spec unless needed",
+        "Cache templates in memory",
+        "Limit artifact size"
+    ],
+    "user_benefits": [
+        "No need to understand DB schema design",
+        "No need to manually define API contracts",
+        "Instant SaaS architecture",
+        "Enterprise-grade defaults automatically applied",
+        "Preview-first workflow reduces confusion"
+    ],
+    "success_criteria": [
+        "User types one sentence",
+        "System auto-generates complete SaaS plan",
+        "User sees clean structured preview",
+        "User can modify features with simple commands",
+        "No raw overwhelming JSON unless requested"
+    ],
+    "next_phase_after_completion": "PHASE_3_PATCH_EDITOR_WITH_INTELLIGENT_DIFF",
+    "confidence_score": "10"
+}

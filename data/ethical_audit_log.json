@@ -1,0 +1,352 @@
+[
+  {
+    "timestamp": "2026-02-28T07:54:57.774876",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'self_repair_protocol'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T07:54:57.774912",
+    "event_type": "ASSESSED",
+    "action": "code_generate_deploy",
+    "params_summary": "{'cmd': 'error_correction_patch'}",
+    "explanation": "Action 'code_generate_deploy' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T07:58:16.555196",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel deploy'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:07:37.058305",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'fix_errors.py'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:11:05.780240",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'date'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:17:46.303289",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'sudo apt update && sudo apt upgrade -y'}",
+    "explanation": "Action 'system_execute' involves external communication or deployment. Confirmation required."
+  },
+  {
+    "timestamp": "2026-02-28T08:17:46.303363",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'python -m pip install --upgrade pip'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:17:46.303380",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'python -m pip install datetime'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:17:46.303395",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'jarvis_diagnostic_test'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-02-28T08:17:46.303410",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'jarvis_apply_fixes'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:05:16.695556",
+    "event_type": "ASSESSED",
+    "action": "code_generate_deploy",
+    "params_summary": "{'cmd': 'nextjs-tailwind-scaffold'}",
+    "explanation": "Action 'code_generate_deploy' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:05:16.695659",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'npm run build'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:05:16.695693",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'npm run deploy'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:05:16.695717",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://sawda-furniture.vercel.app'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T01:06:25.237644",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': \"code_generate_deploy('SAWDA_FURNITURE')\"}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:06:25.237708",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://sawda-furniture.vercel.app'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T01:06:25.237728",
+    "event_type": "ASSESSED",
+    "action": "system_type_text",
+    "params_summary": "{'text': 'Deployment successful'}",
+    "explanation": "Action 'system_type_text' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T01:08:15.793918",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel logs'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T01:08:15.794000",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://sawda-furniture.vercel.app'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T01:12:45.661323",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel logs'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:30:40.408780",
+    "event_type": "ASSESSED",
+    "action": "code_generate_deploy",
+    "params_summary": "{'cmd': 'create-react-app aurum-capital'}",
+    "explanation": "Action 'code_generate_deploy' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:33:24.030098",
+    "event_type": "ASSESSED",
+    "action": "system_open_app",
+    "params_summary": "{'app': 'Vercel'}",
+    "explanation": "Action 'system_open_app' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T02:33:24.030199",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'npm run build'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:33:24.030228",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'npm run deploy'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:33:24.030245",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://aurum-capital.vercel.app'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T02:33:48.660175",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel logs'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:36:10.536430",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel status'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:36:10.536512",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://aurumcapital.vercel.app'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-01T02:37:55.127956",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'vercel status'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-01T02:39:49.493096",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'check_deployment_status'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584164",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'install ollama coder 40b'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584186",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'install chatgpt'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584197",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'install kimi 2.5'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584206",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'install claude'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584214",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'fix api errors using ollama and minimax'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584223",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'enhance self-healing and error handling'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584232",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'implement advanced learning method'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:05:52.584240",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'increase chat memory'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:09:19.641268",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'installation and implementation commands'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-05T06:14:32.138128",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'install required models'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-07T07:07:07.281626",
+    "event_type": "ASSESSED",
+    "action": "exec_create_task",
+    "params_summary": "{'task': 'automation', 'priority': 'high'}",
+    "explanation": "Action 'exec_create_task' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-07T07:09:24.107560",
+    "event_type": "ASSESSED",
+    "action": "system_execute",
+    "params_summary": "{'command': 'schedule_posting'}",
+    "explanation": "Action 'system_execute' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-07T07:09:24.107654",
+    "event_type": "ASSESSED",
+    "action": "browser_search",
+    "params_summary": "{'query': 'AI news and advancements'}",
+    "explanation": "Action 'browser_search' is read-only and safe. Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-07T07:11:43.060226",
+    "event_type": "ASSESSED",
+    "action": "system_open_app",
+    "params_summary": "{'app': 'Brave'}",
+    "explanation": "Action 'system_open_app' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-07T07:14:07.103662",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'https://www.facebook.com/'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-07T07:14:14.368055",
+    "event_type": "ASSESSED",
+    "action": "system_open_app",
+    "params_summary": "{'app': 'Brave'}",
+    "explanation": "Action 'system_open_app' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-07T07:14:14.368121",
+    "event_type": "ASSESSED",
+    "action": "browser_navigate",
+    "params_summary": "{'url': 'social media URL'}",
+    "explanation": "Action 'browser_navigate' has low risk (local operation). Auto-approved."
+  },
+  {
+    "timestamp": "2026-03-07T07:14:14.368146",
+    "event_type": "ASSESSED",
+    "action": "browser_type_text",
+    "params_summary": "{'text': 'AI news post'}",
+    "explanation": "Action 'browser_type_text' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-07T07:14:14.368167",
+    "event_type": "ASSESSED",
+    "action": "browser_click_result",
+    "params_summary": "{'index': 'schedule post button'}",
+    "explanation": "Action 'browser_click_result' modifies system state. Review recommended."
+  },
+  {
+    "timestamp": "2026-03-07T07:22:22.277388",
+    "event_type": "ASSESSED",
+    "action": "self_heal",
+    "params_summary": "{'hint': 'error correction'}",
+    "explanation": "Action 'self_heal' modifies system state. Review recommended."
+  }
+]

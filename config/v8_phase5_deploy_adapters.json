@@ -1,0 +1,152 @@
+{
+    "system_upgrade_name": "JARVIS_V8_PHASE5_DEPLOY_ADAPTERS_ULTRA",
+    "version": "5.0",
+    "decision": "YES_PROCEED_WITH_DEPLOY_ADAPTERS",
+    "objective": "Implement production-grade deployment adapters with artifact verification, environment validation, rollback safety, and Telegram-controlled release workflow.",
+    "core_principles": [
+        "No deploy without QualityFirewall PASS",
+        "No fake success messages",
+        "Verify deployment URL returns HTTP 200",
+        "Never auto-deploy without explicit approval token",
+        "Full observability + artifact tracking"
+    ],
+    "architecture_spec": {
+        "file": "core/deploy_adapters.py",
+        "primary_class": "DeployManager",
+        "adapters": [
+            "VercelAdapter",
+            "NetlifyAdapter",
+            "CloudflarePagesAdapter",
+            "DockerAdapter",
+            "RailwayAdapter"
+        ],
+        "artifact_registry": "runs/deployments.jsonl"
+    },
+    "deployment_flow": [
+        "1. Ensure QualityFirewall FULL PASS",
+        "2. Ensure no pending patches",
+        "3. Generate deploy approval token (TTL 600s)",
+        "4. User confirms with /deploy_confirm <token>",
+        "5. Execute adapter build + deploy command",
+        "6. Parse CLI output for deployment URL",
+        "7. Verify URL via HTTP 200 check",
+        "8. Log deployment metadata",
+        "9. Return verified URL"
+    ],
+    "vercel_adapter": {
+        "precheck": [
+            "vercel CLI installed",
+            "project has vercel.json or Next.js config"
+        ],
+        "command": "vercel deploy --prod --yes",
+        "url_extraction_regex": "https://[a-zA-Z0-9.-]+\\.vercel\\.app",
+        "verification": "urllib request must return status 200"
+    },
+    "netlify_adapter": {
+        "command": "netlify deploy --prod --dir=dist",
+        "url_extraction_regex": "https://[a-zA-Z0-9.-]+\\.netlify\\.app",
+        "verification": "HTTP 200 required"
+    },
+    "cloudflare_adapter": {
+        "command": "wrangler pages deploy",
+        "verification": "HTTP 200 required"
+    },
+    "mobile_build_adapter": {
+        "ios": {
+            "command": "eas build --platform ios --profile production",
+            "artifact": "IPA",
+            "require_firewall": true
+        },
+        "android": {
+            "command": "eas build --platform android --profile production",
+            "artifact": "AAB",
+            "require_firewall": true
+        }
+    },
+    "artifact_tracking": {
+        "fields_logged": [
+            "request_id",
+            "project_name",
+            "adapter",
+            "deployment_url",
+            "timestamp",
+            "build_duration_ms",
+            "firewall_status",
+            "chat_id",
+            "user_id"
+        ],
+        "auto_store": true
+    },
+    "rollback_policy": {
+        "enabled": true,
+        "conditions": [
+            "verification_failed",
+            "non_200_status",
+            "build_error"
+        ],
+        "action": "restore_last_snapshot_and_block_release"
+    },
+    "telegram_commands_added": {
+        "/deploy": "Initiate deploy (requires approval)",
+        "/deploy_confirm <token>": "Execute deploy",
+        "/deploy_status": "Show last deployment metadata",
+        "/deploy_history": "List past deployments",
+        "/deploy_rollback": "Revert to previous snapshot"
+    },
+    "multi_environment_support": {
+        "environments": [
+            "development",
+            "staging",
+            "production"
+        ],
+        "rules": [
+            "Default staging for free tier",
+            "Production requires FULL firewall",
+            "Environment variables must be validated"
+        ]
+    },
+    "m1_optimization": {
+        "max_parallel_deploys": 1,
+        "timeout_seconds": 180,
+        "lightweight_build_detection": true
+    },
+    "monetization_alignment": {
+        "deploy_service_packages": [
+            {
+                "name": "SaaS Launch Package",
+                "includes": [
+                    "Production deployment",
+                    "Custom domain setup",
+                    "SSL verification",
+                    "CDN optimization"
+                ],
+                "price_range": "$500 - $2000"
+            },
+            {
+                "name": "Mobile App Store Launch",
+                "includes": [
+                    "EAS build configuration",
+                    "App Store Connect guide",
+                    "Play Console guide",
+                    "Compliance checklist"
+                ],
+                "price_range": "$800 - $3000"
+            }
+        ]
+    },
+    "security_controls": [
+        "Never store API tokens in logs",
+        "Never expose deploy secrets",
+        "Never auto-publish to stores",
+        "Require explicit confirmation before production deploy"
+    ],
+    "success_criteria": [
+        "Deployment URL verified before output",
+        "Build artifacts tracked",
+        "Rollback functional",
+        "Telegram fully controls release cycle",
+        "No hallucinated deploy success"
+    ],
+    "next_phase_after_completion": "PHASE_6_MONITORING_AND_HEALTH_OBSERVABILITY",
+    "confidence_score": "10"
+}

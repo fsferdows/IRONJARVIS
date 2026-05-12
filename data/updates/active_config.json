@@ -1,0 +1,74 @@
+{
+  "tone": {
+    "default": "concise, polite, professional",
+    "per_contact": {}
+  },
+  "email_style": {
+    "greeting_default": "Hi {name},",
+    "signoff_default": "Best regards,",
+    "length_preference": "short"
+  },
+  "calendar_prefs": {
+    "working_hours": "10:00-19:00",
+    "timezone": "Asia/Dhaka",
+    "no_meeting_blocks": [
+      "13:30-14:30"
+    ],
+    "default_meeting_duration_minutes": 30,
+    "buffer_minutes_before_after": 10
+  },
+  "vip_contacts": [],
+  "trusted_domains": [],
+  "auto_send_threads": [],
+  "follow_up_defaults": {
+    "reminder_after_hours": 72,
+    "max_reminders": 2
+  },
+  "common_signoffs": [],
+  "draft_edit_history": [],
+  "workflows": {
+    "inbox_triage": {
+      "priority_order": [
+        "urgent",
+        "vip",
+        "deadlines",
+        "waiting",
+        "newsletters"
+      ],
+      "auto_draft_replies_for": [
+        "urgent",
+        "vip"
+      ],
+      "require_send_confirmation_for": [
+        "new_recipients",
+        "external",
+        "legal",
+        "payments"
+      ]
+    }
+  },
+  "wakeup_and_offline_behavior": {
+    "boss_wakeup_phrases": [
+      "jarvis, wake up",
+      "wake up daddy's house",
+      "jarvis wake up"
+    ],
+    "wake_response_policy": {
+      "always_respond": true,
+      "response_deadline_ms": 1200
+    }
+  },
+  "offline_queue_policy": {
+    "queue_on_offline": true,
+    "acknowledgement_required": true
+  },
+  "skills": {
+    "enable": [
+      "daily_briefing",
+      "meeting_agenda_generator"
+    ],
+    "disable": [
+      "auto_send_external_emails"
+    ]
+  }
+}

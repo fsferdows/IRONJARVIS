@@ -1,0 +1,29 @@
+{
+  "tone": {
+    "default": "concise, polite, professional",
+    "per_contact": {}
+  },
+  "email_style": {
+    "greeting_default": "Hi {name},",
+    "signoff_default": "Best regards,",
+    "length_preference": "short"
+  },
+  "calendar_prefs": {
+    "working_hours": "10:00-19:00",
+    "timezone": "Asia/Dhaka",
+    "no_meeting_blocks": [
+      "13:30-14:30"
+    ],
+    "default_meeting_duration_minutes": 30,
+    "buffer_minutes_before_after": 10
+  },
+  "vip_contacts": [],
+  "trusted_domains": [],
+  "auto_send_threads": [],
+  "follow_up_defaults": {
+    "reminder_after_hours": 72,
+    "max_reminders": 2
+  },
+  "common_signoffs": [],
+  "draft_edit_history": []
+}

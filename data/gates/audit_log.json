@@ -1,0 +1,1642 @@
+[
+  {
+    "timestamp": "2026-02-23T01:03:22.136285",
+    "gate": "SEND_GATE",
+    "action_summary": {
+      "to": "test@example.com",
+      "subject": "Hello"
+    },
+    "decision": {
+      "approved": false,
+      "reason": "Requires confirmation: new/untrusted domain: example.com",
+      "risk_flags": [
+        "new/untrusted domain: example.com"
+      ],
+      "confirmation_card": {
+        "type": "email_send_card",
+        "to": "test@example.com",
+        "subject": "Hello",
+        "risk_flags": [
+          "new/untrusted domain: example.com"
+        ],
+        "body_preview": "Just a test message",
+        "prompt": "Send this email? Reply YES to send, NO to cancel."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-23T01:03:22.136601",
+    "gate": "SEND_GATE",
+    "action_summary": {
+      "to": "external@unknown.com",
+      "subject": "Payment Invoice"
+    },
+    "decision": {
+      "approved": false,
+      "reason": "Requires confirmation: high-risk keyword: 'payment', high-risk keyword: 'pay', high-risk keyword: 'invoice'",
+      "risk_flags": [
+        "high-risk keyword: 'payment'",
+        "high-risk keyword: 'pay'",
+        "high-risk keyword: 'invoice'",
+        "high-risk keyword: 'bank'",
+        "high-risk keyword: 'wire'",
+        "new/untrusted domain: unknown.com"
+      ],
+      "confirmation_card": {
+        "type": "email_send_card",
+        "to": "external@unknown.com",
+        "subject": "Payment Invoice",
+        "risk_flags": [
+          "high-risk keyword: 'payment'",
+          "high-risk keyword: 'pay'",
+          "high-risk keyword: 'invoice'",
+          "high-risk keyword: 'bank'",
+          "high-risk keyword: 'wire'",
+          "new/untrusted domain: unknown.com"
+        ],
+        "body_preview": "Please wire the payment to my bank account",
+        "prompt": "Send this email? Reply YES to send, NO to cancel."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-23T01:25:18.421244",
+    "gate": "SEND_GATE",
+    "action_summary": {
+      "to": "friend@gmail.com",
+      "subject": "Hi"
+    },
+    "decision": {
+      "approved": false,
+      "reason": "Requires confirmation: new/untrusted domain: gmail.com",
+      "risk_flags": [
+        "new/untrusted domain: gmail.com"
+      ],
+      "confirmation_card": {
+        "type": "email_send_card",
+        "to": "friend@gmail.com",
+        "subject": "Hi",
+        "risk_flags": [
+          "new/untrusted domain: gmail.com"
+        ],
+        "body_preview": "How are you?",
+        "prompt": "Send this email? Reply YES to send, NO to cancel."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-23T01:25:18.421907",
+    "gate": "SEND_GATE",
+    "action_summary": {
+      "to": "ext@unknown.com",
+      "subject": "Invoice"
+    },
+    "decision": {
+      "approved": false,
+      "reason": "Requires confirmation: high-risk keyword: 'pay', high-risk keyword: 'invoice', new/untrusted domain: unknown.com",
+      "risk_flags": [
+        "high-risk keyword: 'pay'",
+        "high-risk keyword: 'invoice'",
+        "new/untrusted domain: unknown.com"
+      ],
+      "confirmation_card": {
+        "type": "email_send_card",
+        "to": "ext@unknown.com",
+        "subject": "Invoice",
+        "risk_flags": [
+          "high-risk keyword: 'pay'",
+          "high-risk keyword: 'invoice'",
+          "new/untrusted domain: unknown.com"
+        ],
+        "body_preview": "Please pay $500",
+        "prompt": "Send this email? Reply YES to send, NO to cancel."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:06:45.929765",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:06:49.226944",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:06:56.927213",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:09:57.753172",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:10:00.614019",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:10:11.213133",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:12:01.949312",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:12:06.548775",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:12:16.475560",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:13:26.345799",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:13:44.136026",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T01:13:47.251531",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T05:42:50.332173",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T05:53:03.936125",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T05:53:08.993633",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T05:53:11.250056",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:52:47.054238",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:52:47.602174",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:52:48.128465",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:53:33.995556",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:53:35.595536",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "console"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:53:36.091775",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "console"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:54:21.589858",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:54:22.078632",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:54:22.577604",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:55:18.405998",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:55:20.870236",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T18:55:31.077648",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:34:25.055518",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:34:25.685995",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:34:26.418303",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:35:16.159951",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:35:16.799468",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:35:17.297376",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:36:08.617824",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:36:09.569666",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:36:10.425947",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:40:33.901473",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:40:35.979952",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T19:40:37.199137",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T21:14:27.503146",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T21:14:28.110476",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-08T21:14:28.705127",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:44:07.053135",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:44:08.189173",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:44:09.478019",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:45:03.181795",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:47:19.347301",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T01:50:04.574839",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:18:33.217294",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:18:33.890417",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:18:34.490781",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:38:07.045482",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:38:09.723113",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:38:12.008284",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:39:43.801236",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T02:40:39.877498",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:15:05.376205",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:15:07.826885",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:16:51.480719",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:21:48.230073",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:21:51.219859",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:22:04.118879",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:24:42.533654",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:24:44.494202",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:24:46.896372",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:28:31.486788",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:28:33.320777",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:28:35.527257",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:32:23.966792",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:32:25.743715",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:32:28.422248",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:35:41.701310",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:35:45.258458",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:36:54.826350",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:51:30.936279",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:51:45.142700",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-09T03:51:48.823121",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T03:47:20.005744",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T03:47:20.483370",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T03:47:21.081282",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T11:54:14.101222",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T11:54:16.467923",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-13T11:54:21.461737",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:32:50.597020",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:32:52.982358",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:32:55.385898",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:37:35.582137",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:37:40.453033",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-14T03:37:43.808116",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:12:13.791874",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:12:14.312078",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:12:14.943885",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:20:04.941199",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:20:05.538752",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:20:06.009449",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:23:38.510623",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:23:39.898183",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-16T09:23:41.052123",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T02:17:53.708750",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "A",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T02:25:47.399147",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T02:25:48.029001",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T02:25:48.538552",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T03:43:00.084638",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T03:43:00.658220",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-03-18T03:43:01.371369",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-04-21T02:52:06.129953",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-04-21T02:52:09.544320",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  },
+  {
+    "timestamp": "2026-04-21T02:52:12.149405",
+    "gate": "MESSAGE_GATE",
+    "action_summary": {
+      "to": "",
+      "platform": "whatsapp"
+    },
+    "decision": {
+      "approved": true,
+      "reason": "Low-risk message, auto-approved.",
+      "risk_flags": [],
+      "confirmation_card": {}
+    }
+  }
+]

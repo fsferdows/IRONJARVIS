@@ -1,0 +1,231 @@
+{
+    "system_upgrade_name": "JARVIS_V8_PHASE4_QUALITY_FIREWALL_ULTRA",
+    "version": "4.0",
+    "decision": "YES_PROCEED_IMMEDIATELY",
+    "reasoning": "Now that Web SaaS + Mobile App Factory exists, the single biggest failure point is broken builds and store rejections caused by small code errors. A strict Quality Firewall is the enterprise gate that makes every output production-ready by force.",
+    "phase": "PHASE_4_QUALITY_FIREWALL_STRICT_GATES",
+    "primary_objective": "Enforce automated validation gates that must PASS before preview, deployment, or mobile build instructions are considered 'ready'.",
+    "core_principles": [
+        "No deploy without PASS",
+        "No app store build without PASS",
+        "Return fix plan automatically on FAIL",
+        "Auto-rollback if a patch causes failures",
+        "Keep it M1-fast with tiered validation"
+    ],
+    "architecture_spec": {
+        "file": "core/quality_firewall.py",
+        "primary_class": "QualityFirewall",
+        "submodules": [
+            "WebGate",
+            "MobileGate",
+            "DBGate",
+            "SecurityGate",
+            "DeployGate"
+        ],
+        "output_contract": {
+            "status": "PASS|FAIL|WARN",
+            "gates": [
+                {
+                    "name": "string",
+                    "status": "PASS|FAIL|SKIP|WARN",
+                    "latency_ms": 0,
+                    "details": "string"
+                }
+            ],
+            "fix_plan": [
+                "string"
+            ],
+            "auto_rollback_recommended": true
+        }
+    },
+    "gates_web": [
+        {
+            "name": "FORMAT",
+            "commands": [
+                "pnpm lint (or npm run lint)",
+                "pnpm format:check (optional)"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "TYPECHECK",
+            "commands": [
+                "pnpm typecheck (or tsc --noEmit)"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "BUILD",
+            "commands": [
+                "pnpm build (or next build)"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "TESTS",
+            "commands": [
+                "pnpm test (if present)"
+            ],
+            "fail_fast": false
+        }
+    ],
+    "gates_mobile_expo": [
+        {
+            "name": "MOBILE_LINT",
+            "commands": [
+                "cd mobile && pnpm lint (or npm run lint)"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "MOBILE_TYPECHECK",
+            "commands": [
+                "cd mobile && pnpm typecheck (or tsc --noEmit)"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "MOBILE_PREBUILD",
+            "commands": [
+                "cd mobile && npx expo-doctor"
+            ],
+            "fail_fast": false
+        },
+        {
+            "name": "MOBILE_RELEASE_CONFIG",
+            "checks": [
+                "app.json bundleIdentifier/package format",
+                "eas.json present",
+                "no debug flags enabled",
+                "no secret files included"
+            ],
+            "fail_fast": true
+        }
+    ],
+    "gates_db": [
+        {
+            "name": "PRISMA_VALIDATE",
+            "commands": [
+                "pnpm prisma validate"
+            ],
+            "fail_fast": true
+        },
+        {
+            "name": "PRISMA_MIGRATE_CHECK",
+            "commands": [
+                "pnpm prisma migrate status"
+            ],
+            "fail_fast": false
+        }
+    ],
+    "gates_security": [
+        {
+            "name": "DEPENDENCY_AUDIT",
+            "commands": [
+                "pnpm audit --prod (or npm audit --omit=dev)"
+            ],
+            "fail_fast": false
+        },
+        {
+            "name": "SECRET_SCAN",
+            "checks": [
+                "block .env files from git",
+                "scan for 'AIza', 'sk-', 'PRIVATE KEY', 'BEGIN RSA' patterns",
+                "deny hardcoded tokens"
+            ],
+            "fail_fast": true
+        }
+    ],
+    "deployment_policy": {
+        "deploy_requires": [
+            "Web FORMAT PASS",
+            "Web TYPECHECK PASS",
+            "Web BUILD PASS",
+            "Security SECRET_SCAN PASS"
+        ],
+        "mobile_build_requires": [
+            "Mobile LINT PASS",
+            "Mobile TYPECHECK PASS",
+            "Mobile RELEASE_CONFIG PASS",
+            "Security SECRET_SCAN PASS"
+        ],
+        "warn_only_gates": [
+            "Dependency audit",
+            "Tests (if absent or flaky)"
+        ]
+    },
+    "telegram_commands_added": {
+        "/validate": "Runs fast validation (lint + typecheck only)",
+        "/validate_full": "Runs full firewall (lint + typecheck + build + optional tests + security scan)",
+        "/validate_mobile": "Runs mobile firewall only",
+        "/validate_db": "Runs prisma validation gates",
+        "/deploy": "Only allowed if required gates PASS, otherwise return FAIL report + fix plan",
+        "/app build ios|android": "Only allowed if mobile_build_requires PASS"
+    },
+    "m1_speed_modes": {
+        "FAST": {
+            "default_for": [
+                "/change",
+                "/preview"
+            ],
+            "runs": [
+                "FORMAT",
+                "TYPECHECK",
+                "SECRET_SCAN"
+            ],
+            "time_budget_seconds": 45
+        },
+        "FULL": {
+            "default_for": [
+                "/deploy",
+                "/app build ios",
+                "/app build android"
+            ],
+            "runs": [
+                "FORMAT",
+                "TYPECHECK",
+                "BUILD",
+                "TESTS (if present)",
+                "DEPENDENCY_AUDIT",
+                "SECRET_SCAN",
+                "MOBILE_RELEASE_CONFIG"
+            ],
+            "time_budget_seconds": 120
+        }
+    },
+    "auto_fix_mode": {
+        "enabled": true,
+        "rules": [
+            "If lint fails and fixable: run formatter/linter autofix once",
+            "If type errors are small: generate PatchEditor diff to fix",
+            "If build fails: extract error, route to Developer_Agent + BugHunter_Agent, apply patch, rerun FAST validation",
+            "Stop after 2 repair cycles, then request user input"
+        ],
+        "repair_cycle_limits": {
+            "max_cycles": 2,
+            "max_files_changed_per_cycle": 8,
+            "max_lines_changed_per_file": 200
+        }
+    },
+    "integration_points": [
+        "PatchEditor must call QualityFirewall FAST after patch apply",
+        "If FAST fails -> auto rollback + return fix report",
+        "UnifiedOrchestrator must require FULL firewall for deploy/build",
+        "DeploymentValidator runs only after QualityFirewall PASS"
+    ],
+    "success_criteria": [
+        "Every /deploy action is preceded by PASS validation",
+        "Every /app build is preceded by PASS mobile validation",
+        "Patch changes cannot break build without auto rollback",
+        "User receives clear FAIL reports with exact fix steps",
+        "System remains fast enough on M1 with FAST/FULL modes"
+    ],
+    "risk_controls": [
+        "Never claim deploy success without URL verification",
+        "Never skip SECRET_SCAN",
+        "Never auto-publish to App Store/Play Store",
+        "Never store signing keys or credentials"
+    ],
+    "next_phase_after_completion": "PHASE_5_DEPLOY_ADAPTERS_WITH_ARTIFACT_VERIFICATION",
+    "confidence_score": "10"
+}

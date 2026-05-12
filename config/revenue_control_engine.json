@@ -1,0 +1,64 @@
+{
+    "system_name": "JARVIS_REVENUE_CONTROL_ENGINE",
+    "version": "1.0",
+    "mission": "Generate, preview, modify, deploy and monetize automation systems with full Telegram command control.",
+    "telegram_command_center": {
+        "commands": {
+            "/agent [task]": "Start new structured task",
+            "/preview": "Show current generated project structure and summary",
+            "/files": "List generated files",
+            "/open [file]": "Show file content",
+            "/edit [file]": "Enter edit mode for file",
+            "/change [instruction]": "Modify project according to instruction",
+            "/rebuild": "Regenerate project with improvements",
+            "/deploy": "Deploy after validation",
+            "/status": "Show execution metrics",
+            "/rollback": "Revert to previous version",
+            "/optimize": "Optimize performance and cost"
+        }
+    },
+    "preview_mode": {
+        "enabled": true,
+        "before_deploy": true,
+        "show": [
+            "project_structure",
+            "file_tree",
+            "main_features",
+            "security_notes",
+            "deployment_strategy"
+        ]
+    },
+    "modification_rules": [
+        "User can modify any file via Telegram.",
+        "User can request redesign.",
+        "User can change framework.",
+        "User can change monetization strategy.",
+        "User can upgrade UI.",
+        "User can switch hosting provider.",
+        "User can revert to previous build."
+    ],
+    "project_control": {
+        "version_tracking": true,
+        "auto_snapshot_before_change": true,
+        "diff_view_available": true
+    },
+    "deployment_policy": {
+        "never_deploy_without_preview": true,
+        "require_user_confirmation": true,
+        "validate_url_after_deploy": true
+    },
+    "revenue_focus_mode": {
+        "when_business_context_detected": [
+            "include_offer_packaging",
+            "include_pricing_model",
+            "include_roi_projection",
+            "include_next_client_actions"
+        ]
+    },
+    "stability_rules": {
+        "max_parallel_workers": 2,
+        "strict_json_validation": true,
+        "no_free_text_outputs": true,
+        "stop_on_schema_failure": true
+    }
+}

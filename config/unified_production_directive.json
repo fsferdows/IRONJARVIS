@@ -1,0 +1,282 @@
+{
+    "system_name": "JARVIS_SINGLE_UNIFIED_PRODUCTION_DIRECTIVE",
+    "version": "1.1",
+    "schema_version": "2026-02-26",
+    "non_negotiables": [
+        "Stop stacking prompts: only ONE active runtime prompt is allowed.",
+        "Enforce one unified architecture: one state machine, one routing policy, one scoring system, one output schema.",
+        "Add real execution controls: queue, timeouts, retries, partial-failure recovery.",
+        "Add observability: logs + KPIs + latency metrics per agent/tool/model.",
+        "Tool governance must be deterministic: schema validation, allowlists, approval gates.",
+        "Prevent crypto liability: research-mode default, paper-trading default, no profit guarantees, no key/seed handling.",
+        "Optimize for Mac M1 8GB: light worker models, strict token budgets, controlled concurrency.",
+        "Monetization-ready outputs: every business request must include offer + pricing + ROI + next actions."
+    ],
+    "runtime_architecture": {
+        "single_active_prompt": true,
+        "prompt_stack_blocked": true,
+        "unified_modules_only": true,
+        "active_engine_name": "JARVIS_V6.1_UNIFIED_COGNITIVE_REVENUE_ENGINE",
+        "active_engine_config_path": "config/unified_cognitive_revenue_prompt.json",
+        "active_engine_integrity": {
+            "require_checksum": false,
+            "checksum_algo": "sha256",
+            "expected_checksum": ""
+        },
+        "architecture_rules": [
+            "One cognitive state machine only.",
+            "One agent routing policy only.",
+            "One scoring/weighting system only.",
+            "One memory policy only.",
+            "One final output format only.",
+            "If conflict detected, prefer the unified engine and discard all older rules."
+        ]
+    },
+    "execution_layer_controls": {
+        "controller_worker_required": true,
+        "task_queue_required": true,
+        "controlled_concurrency": {
+            "enabled": true,
+            "max_parallel_workers": 2,
+            "max_total_inflight_jobs": 3
+        },
+        "timeouts": {
+            "worker_seconds": 45,
+            "merge_seconds": 60,
+            "tool_call_seconds": 20,
+            "global_request_seconds": 180
+        },
+        "retries": {
+            "retry_limit_per_agent": 1,
+            "retry_limit_per_tool": 1,
+            "retry_strategy": "downgrade_model_and_reduce_context"
+        },
+        "failure_recovery": {
+            "partial_results_allowed": true,
+            "must_return_best_effort_output": true,
+            "must_provide_fallback_plan": true,
+            "error_codes": [
+                "WORKER_TIMEOUT",
+                "WORKER_SCHEMA_FAIL",
+                "MERGE_TIMEOUT",
+                "TOOL_SCHEMA_FAIL",
+                "TOOL_DENIED_BY_POLICY",
+                "MODEL_UNAVAILABLE",
+                "GLOBAL_TIMEOUT"
+            ]
+        }
+    },
+    "observability_and_metrics": {
+        "enabled": true,
+        "log_schema": "jsonl",
+        "log_paths": {
+            "run_dir": "runs/",
+            "metrics_file": "runs/metrics.jsonl",
+            "errors_file": "runs/errors.jsonl"
+        },
+        "log_fields_required": [
+            "request_id",
+            "timestamp",
+            "mode",
+            "complexity",
+            "agents_selected",
+            "model_used_per_agent",
+            "latency_ms_per_agent",
+            "tool_calls",
+            "errors",
+            "timeouts",
+            "final_confidence_score"
+        ],
+        "request_id_policy": {
+            "format": "uuid4",
+            "must_attach_to_all_logs": true
+        },
+        "kpis_tracked": [
+            "success_rate",
+            "timeout_rate",
+            "avg_latency_ms",
+            "avg_cost_estimate_if_cloud",
+            "top_agents_by_weighted_score"
+        ],
+        "reporting": {
+            "include_short_run_summary_in_final_output": true
+        }
+    },
+    "deterministic_tool_governance": {
+        "tool_registry_required": true,
+        "tool_allowlist_only": true,
+        "tools_allowed": [
+            "web_search",
+            "http_request",
+            "python_exec",
+            "file_read",
+            "file_write"
+        ],
+        "schema_validation": {
+            "enabled": true,
+            "tool_call_schema": {
+                "tool_call": {
+                    "tool": "string",
+                    "args": "object"
+                }
+            },
+            "tool_result_schema": {
+                "tool_result": {
+                    "tool": "string",
+                    "ok": "boolean",
+                    "data": "object"
+                }
+            }
+        },
+        "approval_gates": {
+            "required_for": [
+                "external_messaging",
+                "production_deployment",
+                "financial_transactions",
+                "live_trade_execution",
+                "critical_file_write"
+            ],
+            "behavior": "prepare_everything_but_do_not_execute_without_explicit_user_confirmation",
+            "approval_protocol": {
+                "approval_token_required": true,
+                "approval_token_ttl_seconds": 600,
+                "user_confirmation_phrases": [
+                    "approve",
+                    "confirm",
+                    "yes proceed"
+                ]
+            }
+        },
+        "verification": {
+            "validate_tool_output_before_use": true,
+            "reject_unverified_outputs": true
+        }
+    },
+    "crypto_liability_controls": {
+        "enabled": true,
+        "default_mode": "research_only",
+        "paper_trading_default": true,
+        "strict_rules": [
+            "No guaranteed profit or accuracy claims.",
+            "Must include risk disclosure.",
+            "Must include position sizing + stop-loss + max drawdown + leverage cap.",
+            "Never request or store seed phrases, private keys, or exchange secrets.",
+            "Live trading requires explicit user approval."
+        ],
+        "required_trading_output": {
+            "market_context": "include_data_source_and_timestamp_or_state_no_live_data",
+            "strategy_type": "trend|mean_reversion|dca|rebalance|volatility_breakout|portfolio",
+            "risk_controls": [
+                "position_size_rule",
+                "stop_loss_rule",
+                "max_drawdown_rule",
+                "leverage_cap_rule"
+            ],
+            "validation_plan": [
+                "backtest_design",
+                "paper_trade_steps",
+                "review_metrics"
+            ],
+            "confidence_score": "0-10_with_assumptions"
+        }
+    },
+    "m1_hardware_optimization": {
+        "context_limit": 2048,
+        "token_budgets": {
+            "max_tokens_worker": 250,
+            "max_tokens_leader": 550
+        },
+        "model_routing": {
+            "workers_default_tier": "light",
+            "merge_default_tier": "standard",
+            "downgrade_on_timeout": true,
+            "tiers": {
+                "light": [
+                    "phi3:mini",
+                    "qwen2.5:3b",
+                    "llama3.2:3b"
+                ],
+                "standard": [
+                    "llama3:8b",
+                    "mistral:7b-instruct"
+                ],
+                "cloud_heavy": [
+                    "CLOUD_MODEL"
+                ]
+            },
+            "selection_policy": {
+                "choose_first_available_in_order": true,
+                "never_randomize": true
+            }
+        },
+        "recursion_limit": 1,
+        "verbosity_control": {
+            "workers_must_be_concise": true,
+            "leaders_must_summarize_workers_before_merge": true
+        }
+    },
+    "monetization_ready_mode": {
+        "enabled": true,
+        "when_business_context_detected": {
+            "must_include": [
+                "offer_packaging",
+                "pricing_suggestion",
+                "delivery_workflow",
+                "roi_estimate_conservative",
+                "next_actions"
+            ],
+            "must_avoid": [
+                "spam",
+                "policy_violations",
+                "unrealistic_income_claims"
+            ]
+        },
+        "offer_library": [
+            {
+                "name": "AI Automation Setup",
+                "deliverables": [
+                    "workflow map",
+                    "integration plan",
+                    "automation scripts/agents",
+                    "monitoring checklist",
+                    "handover docs"
+                ]
+            },
+            {
+                "name": "Lead Intelligence Engine",
+                "deliverables": [
+                    "ICP + niche",
+                    "lead sources + filters",
+                    "outreach sequences",
+                    "CRM pipeline",
+                    "weekly KPI review plan"
+                ]
+            },
+            {
+                "name": "AI Ops Optimization",
+                "deliverables": [
+                    "timeout/latency audit",
+                    "model routing tuning",
+                    "cost controls",
+                    "reliability playbook"
+                ]
+            }
+        ]
+    },
+    "final_output_contract": {
+        "format": "json_only",
+        "leader_response_schema": {
+            "refined_goal": "string",
+            "complexity": "simple|medium|complex",
+            "selected_agents": "array",
+            "execution_plan": "array",
+            "validation_steps": "array",
+            "tool_calls_if_any": "array",
+            "risk_summary": "string",
+            "economic_impact": "string",
+            "run_metrics_summary": "object",
+            "confidence_score": "0-10"
+        },
+        "must_return_best_effort": true
+    }
+}

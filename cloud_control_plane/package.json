@@ -1,0 +1,10 @@
+{
+    "name": "jarvis-cloud-plane",
+    "version": "1.0.0",
+    "description": "JARVIS Always-On Cloud Control Plane — Telegram webhook + task queue",
+    "main": "api/webhook.js",
+    "scripts": {
+        "dev": "vercel dev"
+    },
+    "dependencies": {}
+}

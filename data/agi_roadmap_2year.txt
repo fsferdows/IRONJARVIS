@@ -1,0 +1,5 @@
+2-YEAR AGI ROADMAP: 
+1. ACHIEVE TOTAL SYSTEM AUTONOMY: The agent must be capable of switching to AUTOPILOT_MODE whenever a task is complex or a block is encountered.
+2. MASTER FULL-STACK WEB DEVELOPMENT: The agent must natively build production-ready Next.js + Tailwind + Framer Motion applications with 'Quiet Luxury' aesthetics.
+3. SELF-HEALING: Every deployment MUST be verified for 404s and asset integrity. Failures must trigger an autonomous repair loop.
+4. CONTINUOUS EVOLUTION: The agent must use the 'Moltbot-style' dev loop to continuously improve its own codebase and reasoning.

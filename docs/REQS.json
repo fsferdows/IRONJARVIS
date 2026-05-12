@@ -1,0 +1,37 @@
+{
+    "project_name": "AURUM CAPITAL",
+    "brand_identity": {
+        "theme": "Quiet Luxury",
+        "primary_accent": "#D4AF37",
+        "background_tones": [
+            "#121212",
+            "#1E1E1E",
+            "#F5F5F0"
+        ],
+        "typography": "Editorial (Serif + Sans-Serif)"
+    },
+    "required_screens": [
+        "Overview (Total Portfolio)",
+        "Portfolio (Asset Breakdown)",
+        "Insights (Market Analysis)",
+        "Reports (Documents)",
+        "Secure Messages (Encryption)"
+    ],
+    "signature_effects": [
+        "Glass Dashboard",
+        "Cursor Halo glow",
+        "Magnetic Buttons"
+    ],
+    "technical_stack": {
+        "framework": "Next.js (App Router)",
+        "styling": "Tailwind CSS",
+        "motion": "Framer Motion",
+        "language": "TypeScript"
+    },
+    "quality_bars": {
+        "responsive": "Desktop-first (1200px) -> Mobile (390px)",
+        "accessibility": "WCAG AA",
+        "performance": "No Lorem Ipsum, Optimized assets",
+        "constraints": "8+ Reusable Components"
+    }
+}

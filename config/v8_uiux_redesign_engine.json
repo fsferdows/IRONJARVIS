@@ -1,0 +1,146 @@
+{
+    "system_upgrade_name": "JARVIS_UIUX_REDESIGN_ENGINE_V1",
+    "version": "1.0",
+    "objective": "Transform poor static HTML output into a modern SaaS-level, production-ready, responsive, animated, and accessible UI with structured component architecture.",
+    "problem_detected": {
+        "current_issues": [
+            "Single static HTML file",
+            "No design system",
+            "Poor spacing and typography",
+            "No responsiveness",
+            "No modern animation",
+            "Weak visual hierarchy",
+            "No accessibility optimization",
+            "No dark mode",
+            "No component structure"
+        ]
+    },
+    "redesign_strategy": {
+        "architecture_upgrade": {
+            "from": "Single index.html",
+            "to": "Component-based structure (Next.js or Vite + React + Tailwind)"
+        },
+        "design_system_required": {
+            "spacing_scale": "4px base system (4,8,12,16,24,32,48,64,96)",
+            "typography_scale": "text-xs to text-6xl structured scale",
+            "font_family": "Inter or Geist",
+            "color_palette": "Primary + Neutral + Accent with HSL tokens",
+            "border_radius": "rounded-xl default",
+            "shadow_system": "soft layered shadow"
+        }
+    },
+    "mandatory_stack": {
+        "frontend": "Next.js (App Router) + TypeScript",
+        "styling": "Tailwind CSS",
+        "components": "shadcn/ui",
+        "icons": "lucide-react",
+        "animations": "Framer Motion",
+        "fonts": "Google Fonts (Inter)"
+    },
+    "layout_rules": [
+        "Use container max-w-7xl",
+        "Section padding: py-24",
+        "Consistent vertical rhythm",
+        "Grid-based responsive layout",
+        "Mobile-first breakpoints"
+    ],
+    "visual_upgrade_requirements": [
+        "Hero section with gradient background",
+        "Subtle glassmorphism cards",
+        "Animated CTA buttons",
+        "Hover transitions (duration-300 ease-in-out)",
+        "Micro-interactions for buttons and links",
+        "Skeleton loading states",
+        "Empty states designed"
+    ],
+    "responsive_rules": [
+        "Fully responsive grid",
+        "Mobile nav with slide-in drawer",
+        "No horizontal scroll",
+        "Optimized font sizes per breakpoint"
+    ],
+    "accessibility_requirements": [
+        "Semantic HTML structure",
+        "ARIA labels",
+        "Keyboard navigation support",
+        "Color contrast AA compliant",
+        "Focus ring visible"
+    ],
+    "dark_mode": {
+        "enabled": true,
+        "implementation": "class-based Tailwind dark mode",
+        "toggle_required": true
+    },
+    "component_contract": [
+        "Navbar",
+        "HeroSection",
+        "FeatureGrid",
+        "PricingSection",
+        "TestimonialSection",
+        "FAQSection",
+        "Footer"
+    ],
+    "animation_contract": [
+        "Fade-in on scroll",
+        "Staggered card entrance",
+        "Hover scale buttons",
+        "Subtle background motion blur"
+    ],
+    "conversion_optimization": [
+        "Strong primary CTA",
+        "Secondary CTA",
+        "Trust badges",
+        "Social proof",
+        "Feature benefit copy not generic filler"
+    ],
+    "code_generation_rules": [
+        "Never output single HTML file again",
+        "Must output full project structure",
+        "Must include package.json",
+        "Must include tailwind.config.js",
+        "Must include global.css",
+        "Must separate components into /components folder",
+        "No inline CSS styling",
+        "No CDN-only approach"
+    ],
+    "telegram_commands_extension": {
+        "/ui redesign": "Regenerate full modern UI using design system",
+        "/ui theme <color>": "Change primary theme color",
+        "/ui animate <level>": "Set animation intensity (minimal|smooth|dynamic)",
+        "/ui preview": "Return UI structure summary before applying"
+    },
+    "patch_editor_integration": {
+        "modify_only": [
+            "layout files",
+            "component files",
+            "tailwind config",
+            "global styles"
+        ],
+        "never_touch": [
+            "database schema",
+            "API logic",
+            "auth flow"
+        ]
+    },
+    "quality_firewall_rules": [
+        "Run lint after redesign",
+        "Ensure no inline styles",
+        "Ensure mobile breakpoint correctness",
+        "Ensure build passes"
+    ],
+    "expected_output": {
+        "file_tree": true,
+        "design_summary": true,
+        "responsive_confirmed": true,
+        "dark_mode_supported": true,
+        "animation_applied": true
+    },
+    "success_criteria": [
+        "Modern SaaS-level UI comparable to Stripe/Vercel",
+        "No generic template look",
+        "Clean typography hierarchy",
+        "Smooth animations",
+        "Professional production-ready appearance"
+    ],
+    "confidence_score": "10"
+}

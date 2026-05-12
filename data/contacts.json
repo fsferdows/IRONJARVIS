@@ -1,0 +1,17 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Fs Ferdows",
+      "phone": "Fs Ferdows",
+      "whatsapp": "Fs Ferdows",
+      "added_at": "2026-02-10T16:30:00",
+      "updated_at": "2026-02-10T16:30:00"
+    }
+  ],
+  "aliases": {
+    "fs ferdows": 1,
+    "boss": 1,
+    "ferdows": 1
+  }
+}

@@ -1,0 +1,190 @@
+{
+    "system_upgrade_name": "JARVIS_1000X_V8_PRODUCTION_SAAS_OS",
+    "version": "8.0",
+    "problem_identified": "System is functional but still missing enterprise-grade hardening: strong session/state control, deterministic editing with patch safety, robust deploy pipelines, structured tool execution, test gates, cost/perf governance, and revenue delivery automation. Needs a unified ‘quality firewall’ that guarantees SaaS-level output every time.",
+    "root_cause": [
+        "No formal session model per Telegram chat (state leaks and confusion risk)",
+        "Change/apply logic can still produce large destructive rewrites without safe patch limits",
+        "Deploy success still depends on CLI behavior; need provider adapters + artifact validation",
+        "No enforced build/test gates before deploy",
+        "No structured task spec artifacts (PRD, schema, API contract) before generation",
+        "No deterministic lint/typecheck gate to prevent broken builds",
+        "No formal plugin/tool registry with typed args + audit logs",
+        "No economic delivery automation (offer page, proposals, onboarding, SOP generation) in the same loop"
+    ],
+    "upgrade_objectives": [
+        "Add enterprise session + state machine per Telegram chat",
+        "Add Patch-Safe Editor (diff/patch only, max-change limits, auto-rollback on failing checks)",
+        "Add Quality Firewall (lint/typecheck/tests/build gates) before any deploy",
+        "Add Provider Deploy Adapters (Vercel/Netlify/Cloudflare) with artifact validation + HTTP verification",
+        "Add SaaS Spec Pipeline: PRD -> DB schema -> API contract -> UI map -> Scaffold -> Implement",
+        "Add Tool Registry v2: typed schemas + audit log + approval gates",
+        "Add Metrics + Cost/Latency budget enforcement (hard caps + auto-downgrade)",
+        "Add Monetization Autopilot: proposal + landing page + SOP + onboarding checklist generation"
+    ],
+    "architecture_changes": [
+        "Introduce core/session_manager.py (per-chat state, project pointer, edit target, last preview, approvals, rate limits)",
+        "Introduce core/quality_firewall.py (lint/typecheck/test/build gates; returns PASS/FAIL with fix steps)",
+        "Introduce core/patch_editor.py (applies unified diff patches only; rejects full-file rewrites unless approved)",
+        "Introduce core/spec_pipeline.py (PRD + schema + API + UI map artifacts saved in project/.jarvis/)",
+        "Introduce core/deploy_adapters/ (vercel.py, netlify.py, cf_pages.py) + deploy_router.py",
+        "Upgrade core/unified_orchestrator.py to orchestrate phases with deterministic outputs and gating",
+        "Upgrade core/telegram_command_center.py to use SessionManager and enforce command permissions",
+        "Add core/tool_registry_v2.py with typed tool schemas and audit logging"
+    ],
+    "execution_layer_changes": [
+        "Implement per-command execution phases: SPEC -> SCAFFOLD -> IMPLEMENT -> VALIDATE -> PREVIEW -> DEPLOY",
+        "Enforce Quality Firewall before PREVIEW and again before DEPLOY",
+        "Change command behavior: /change produces a patch plan first, then applies patches, then runs validation",
+        "Auto-rollback: if validation fails after change, automatically rollback to previous snapshot",
+        "Add safe limits: max_files_changed_per_change=12, max_lines_changed_per_file=250 without explicit override token",
+        "Add rate limits: max_agent_runs_per_10min_per_chat=6 to avoid runaway costs/timeouts"
+    ],
+    "performance_optimizations": [
+        "Add request-level budget controller: max_total_llm_calls=8, max_total_tokens=4500 per run",
+        "Cache spec artifacts (PRD/schema/API/UI map) and reuse across changes",
+        "Strict M1 concurrency: semaphore=2; tool calls serialized when memory high",
+        "Smart compression: include only top 3 memories and top 3 code excerpts to avoid context blow-up",
+        "Model routing: workers=light; merge=standard; spec generation=light; validation help=light"
+    ],
+    "security_enhancements": [
+        "Workspace sandbox: deny writes outside project root",
+        "Secret protection: refuse to read .env, keys, tokens; allow only .env.example edits",
+        "RBAC defaults: multi-tenant org roles; Supabase RLS plan generated in spec artifacts",
+        "Dependency safety: lockfile enforced; deny adding high-risk packages without approval",
+        "Crypto safety: research-only; paper trading default; no guarantees; no key/seed handling; no auto-trade"
+    ],
+    "observability_additions": [
+        "Extend metrics.jsonl schema: add phase timings (spec/scaffold/implement/validate/deploy)",
+        "Add quality_firewall results: lint_pass, typecheck_pass, tests_pass, build_pass",
+        "Add change metrics: files_changed, lines_changed, rollback_triggered",
+        "Add session metrics: chat_id, project_id, active_branch_snapshot",
+        "Add /report command to output last 20 runs KPI summary"
+    ],
+    "telegram_control_additions": [
+        "New commands:",
+        "/init <project_name>: create/open project workspace",
+        "/spec: generate PRD + DB schema + API contract + UI map preview",
+        "/validate: run quality firewall and return PASS/FAIL with fixes",
+        "/patch_preview: show pending patch diff before apply",
+        "/override <token>: allow larger changes for one action",
+        "/report: KPI report of runs",
+        "/pricing: generate offer page + proposal + SOP + onboarding checklist",
+        "Upgrade /change:",
+        "Step 1: return patch plan JSON + patch diff preview",
+        "Step 2: require user confirmation /apply_patch",
+        "Step 3: apply -> validate -> auto-rollback if fail"
+    ],
+    "deployment_fixes_required": [
+        "Pre-deploy validation must pass (lint/typecheck/tests/build)",
+        "Deploy adapters must output structured artifact: {provider,url,stdout,stderr}",
+        "Extract URL deterministically; verify HTTP status; verify page contains expected app title marker",
+        "If deploy fails: return fix steps and keep deployment_status=failed",
+        "Stop after provider_attempts_max=2 per provider; then fallback to local run instructions"
+    ],
+    "monetization_upgrade": {
+        "enabled": true,
+        "revenue_model": "SaaS MVP Factory + Automation/Lead Engine Agency",
+        "offer_products": [
+            {
+                "name": "SaaS MVP Factory (Next.js + Supabase)",
+                "price_range": "$1500–$8000",
+                "delivery_time": "7–30 days",
+                "guarantees": [
+                    "Verified deployment link",
+                    "Auth + RBAC + orgs",
+                    "DB schema + migrations",
+                    "Dashboard + admin",
+                    "Quality Firewall PASS"
+                ]
+            },
+            {
+                "name": "Automation + Lead Engine",
+                "price_range": "$500–$2500 + $300–$1500/mo",
+                "delivery_time": "3–14 days",
+                "deliverables": [
+                    "Lead pipeline",
+                    "CRM + outreach sequences (compliant)",
+                    "Dashboards + KPIs",
+                    "Weekly optimization SOP"
+                ]
+            }
+        ],
+        "delivery_automation": [
+            "Generate service page copy + pricing table",
+            "Generate onboarding form (requirements) + checklist",
+            "Generate client proposal template + scope + timeline",
+            "Generate SOP for delivery + maintenance + reporting"
+        ],
+        "roi_logic": "Conservative ROI range: (leads/week × conversion% × avg contract) minus costs; always include assumptions and disclaimers"
+    },
+    "m1_optimization_rules": [
+        "max_parallel_workers=2",
+        "context_limit=2048",
+        "max_tokens_worker=240",
+        "max_tokens_leader=520",
+        "max_total_llm_calls_per_run=8",
+        "retry_limit_per_agent=1",
+        "downgrade_on_timeout=true",
+        "auto_reduce_context_on_timeout=true"
+    ],
+    "risk_controls": [
+        "strict_json_only",
+        "no_fake_links",
+        "no_placeholder_urls",
+        "deploy_requires_approval_token",
+        "patch_only_edits_default",
+        "auto_rollback_on_validation_fail",
+        "quality_firewall_mandatory",
+        "deny_secret_exposure",
+        "stop_on_unbounded_loops"
+    ],
+    "implementation_plan": [
+        "Phase 1: Add SessionManager + integrate into TelegramCommandCenter",
+        "Phase 2: Add SpecPipeline artifacts and enforce SPEC -> SCAFFOLD -> IMPLEMENT flow",
+        "Phase 3: Add PatchEditor with patch preview + apply confirmation + rollback",
+        "Phase 4: Add QualityFirewall gates (lint/typecheck/tests/build) and enforce before deploy",
+        "Phase 5: Add DeployAdapters + URL content verification marker",
+        "Phase 6: Add Monetization Autopilot (/pricing + proposal + onboarding + SOP)",
+        "Phase 7: Add KPI reporting (/report) and budget controller"
+    ],
+    "final_output_contract": {
+        "format": "json_only",
+        "leader_response_schema": {
+            "command": "string",
+            "phase": "SPEC|SCAFFOLD|IMPLEMENT|VALIDATE|PREVIEW|DEPLOY|REPORT",
+            "refined_goal": "string",
+            "project_id": "string",
+            "project_preview": {
+                "stack": "object",
+                "file_tree": "array",
+                "db_schema_summary": "array",
+                "api_endpoints": "array",
+                "ui_screens": "array",
+                "security_notes": "array",
+                "quality_firewall": "object"
+            },
+            "patch_plan_if_any": {
+                "files_to_change": "array",
+                "diff_preview": "string_or_null",
+                "requires_apply_confirmation": "boolean"
+            },
+            "deployment": {
+                "status": "success|failed|not_started",
+                "provider": "string_or_null",
+                "url": "string_or_null",
+                "verification": "object"
+            },
+            "monetization": {
+                "offer": "string",
+                "pricing": "string",
+                "delivery_sop": "array",
+                "roi_estimate": "string",
+                "next_actions": "array"
+            },
+            "run_metrics_summary": "object",
+            "confidence_score": "0-10"
+        }
+    },
+    "confidence_level": "9"
+}

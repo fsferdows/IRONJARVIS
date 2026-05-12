@@ -1,0 +1,313 @@
+[
+  {
+    "version_id": "upd-20260223-001",
+    "packet_type": "PREFERENCES_UPDATE",
+    "packet_id": "upd-20260223-001",
+    "timestamp": "2026-02-23T01:23:31.606635",
+    "sender_id": "",
+    "config_snapshot": {
+      "tone": {
+        "default": "concise, polite, professional",
+        "per_contact": {}
+      },
+      "email_style": {
+        "greeting_default": "Hi {name},",
+        "signoff_default": "Best regards,",
+        "length_preference": "short"
+      },
+      "calendar_prefs": {
+        "working_hours": "10:00-19:00",
+        "timezone": "Asia/Dhaka",
+        "no_meeting_blocks": [
+          "13:30-14:30"
+        ],
+        "default_meeting_duration_minutes": 30,
+        "buffer_minutes_before_after": 10
+      },
+      "vip_contacts": [],
+      "trusted_domains": [],
+      "auto_send_threads": [],
+      "follow_up_defaults": {
+        "reminder_after_hours": 72,
+        "max_reminders": 2
+      },
+      "common_signoffs": [],
+      "draft_edit_history": []
+    },
+    "changes_summary": {
+      "calendar_prefs": {
+        "working_hours": "10:00-19:00",
+        "no_meeting_blocks": [
+          "13:30-14:30"
+        ],
+        "default_meeting_duration_minutes": 30,
+        "buffer_minutes_before_after": 10
+      },
+      "email_style": {
+        "length_preference": "short",
+        "signoff_default": "Best regards,"
+      }
+    }
+  },
+  {
+    "version_id": "upd-20260223-003",
+    "packet_type": "WORKFLOW_UPDATE",
+    "packet_id": "upd-20260223-003",
+    "timestamp": "2026-02-23T01:23:31.608703",
+    "sender_id": "",
+    "config_snapshot": {
+      "tone": {
+        "default": "concise, polite, professional",
+        "per_contact": {}
+      },
+      "email_style": {
+        "greeting_default": "Hi {name},",
+        "signoff_default": "Best regards,",
+        "length_preference": "short"
+      },
+      "calendar_prefs": {
+        "working_hours": "10:00-19:00",
+        "timezone": "Asia/Dhaka",
+        "no_meeting_blocks": [
+          "13:30-14:30"
+        ],
+        "default_meeting_duration_minutes": 30,
+        "buffer_minutes_before_after": 10
+      },
+      "vip_contacts": [],
+      "trusted_domains": [],
+      "auto_send_threads": [],
+      "follow_up_defaults": {
+        "reminder_after_hours": 72,
+        "max_reminders": 2
+      },
+      "common_signoffs": [],
+      "draft_edit_history": [],
+      "workflows": {
+        "inbox_triage": {
+          "priority_order": [
+            "urgent",
+            "vip",
+            "deadlines",
+            "waiting",
+            "newsletters"
+          ],
+          "auto_draft_replies_for": [
+            "urgent",
+            "vip"
+          ],
+          "require_send_confirmation_for": [
+            "new_recipients",
+            "external",
+            "legal",
+            "payments"
+          ]
+        }
+      }
+    },
+    "changes_summary": {
+      "workflows": {
+        "inbox_triage": {
+          "priority_order": [
+            "urgent",
+            "vip",
+            "deadlines",
+            "waiting",
+            "newsletters"
+          ],
+          "auto_draft_replies_for": [
+            "urgent",
+            "vip"
+          ],
+          "require_send_confirmation_for": [
+            "new_recipients",
+            "external",
+            "legal",
+            "payments"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "version_id": "upd-20260223-wake-offline-001",
+    "packet_type": "WORKFLOW_UPDATE",
+    "packet_id": "upd-20260223-wake-offline-001",
+    "timestamp": "2026-02-23T01:23:31.610433",
+    "sender_id": "",
+    "config_snapshot": {
+      "tone": {
+        "default": "concise, polite, professional",
+        "per_contact": {}
+      },
+      "email_style": {
+        "greeting_default": "Hi {name},",
+        "signoff_default": "Best regards,",
+        "length_preference": "short"
+      },
+      "calendar_prefs": {
+        "working_hours": "10:00-19:00",
+        "timezone": "Asia/Dhaka",
+        "no_meeting_blocks": [
+          "13:30-14:30"
+        ],
+        "default_meeting_duration_minutes": 30,
+        "buffer_minutes_before_after": 10
+      },
+      "vip_contacts": [],
+      "trusted_domains": [],
+      "auto_send_threads": [],
+      "follow_up_defaults": {
+        "reminder_after_hours": 72,
+        "max_reminders": 2
+      },
+      "common_signoffs": [],
+      "draft_edit_history": [],
+      "workflows": {
+        "inbox_triage": {
+          "priority_order": [
+            "urgent",
+            "vip",
+            "deadlines",
+            "waiting",
+            "newsletters"
+          ],
+          "auto_draft_replies_for": [
+            "urgent",
+            "vip"
+          ],
+          "require_send_confirmation_for": [
+            "new_recipients",
+            "external",
+            "legal",
+            "payments"
+          ]
+        }
+      },
+      "wakeup_and_offline_behavior": {
+        "boss_wakeup_phrases": [
+          "jarvis, wake up",
+          "wake up daddy's house",
+          "jarvis wake up"
+        ],
+        "wake_response_policy": {
+          "always_respond": true,
+          "response_deadline_ms": 1200
+        }
+      },
+      "offline_queue_policy": {
+        "queue_on_offline": true,
+        "acknowledgement_required": true
+      }
+    },
+    "changes_summary": {
+      "wakeup_and_offline_behavior": {
+        "boss_wakeup_phrases": [
+          "jarvis, wake up",
+          "wake up daddy's house",
+          "jarvis wake up"
+        ],
+        "wake_response_policy": {
+          "always_respond": true,
+          "response_deadline_ms": 1200
+        }
+      },
+      "offline_queue_policy": {
+        "queue_on_offline": true,
+        "acknowledgement_required": true
+      }
+    }
+  },
+  {
+    "version_id": "upd-20260223-002",
+    "packet_type": "SKILL_ENABLE_DISABLE",
+    "packet_id": "upd-20260223-002",
+    "timestamp": "2026-02-23T01:24:40.142571",
+    "sender_id": "",
+    "config_snapshot": {
+      "tone": {
+        "default": "concise, polite, professional",
+        "per_contact": {}
+      },
+      "email_style": {
+        "greeting_default": "Hi {name},",
+        "signoff_default": "Best regards,",
+        "length_preference": "short"
+      },
+      "calendar_prefs": {
+        "working_hours": "10:00-19:00",
+        "timezone": "Asia/Dhaka",
+        "no_meeting_blocks": [
+          "13:30-14:30"
+        ],
+        "default_meeting_duration_minutes": 30,
+        "buffer_minutes_before_after": 10
+      },
+      "vip_contacts": [],
+      "trusted_domains": [],
+      "auto_send_threads": [],
+      "follow_up_defaults": {
+        "reminder_after_hours": 72,
+        "max_reminders": 2
+      },
+      "common_signoffs": [],
+      "draft_edit_history": [],
+      "workflows": {
+        "inbox_triage": {
+          "priority_order": [
+            "urgent",
+            "vip",
+            "deadlines",
+            "waiting",
+            "newsletters"
+          ],
+          "auto_draft_replies_for": [
+            "urgent",
+            "vip"
+          ],
+          "require_send_confirmation_for": [
+            "new_recipients",
+            "external",
+            "legal",
+            "payments"
+          ]
+        }
+      },
+      "wakeup_and_offline_behavior": {
+        "boss_wakeup_phrases": [
+          "jarvis, wake up",
+          "wake up daddy's house",
+          "jarvis wake up"
+        ],
+        "wake_response_policy": {
+          "always_respond": true,
+          "response_deadline_ms": 1200
+        }
+      },
+      "offline_queue_policy": {
+        "queue_on_offline": true,
+        "acknowledgement_required": true
+      },
+      "skills": {
+        "enable": [
+          "daily_briefing",
+          "meeting_agenda_generator"
+        ],
+        "disable": [
+          "auto_send_external_emails"
+        ]
+      }
+    },
+    "changes_summary": {
+      "skills": {
+        "enable": [
+          "daily_briefing",
+          "meeting_agenda_generator"
+        ],
+        "disable": [
+          "auto_send_external_emails"
+        ]
+      }
+    }
+  }
+]

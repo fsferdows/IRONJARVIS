@@ -1,0 +1,1062 @@
+{
+  "known_fixes": {
+    "test_fingerprint_001": {
+      "error_type": "TestError",
+      "error_message": "test",
+      "root_cause": "Testing",
+      "fix_strategy": "test",
+      "patches_applied": [],
+      "fixed_at": "2026-03-05T02:18:57.088906",
+      "times_applied": 2,
+      "success_rate": 1.0
+    },
+    "e3a9453436dcaf41": {
+      "error_type": "AttributeError",
+      "error_message": "'str' object has no attribute 'get'",
+      "root_cause": "The error occurs because the 'v9_state' variable is a string, and the code attempts to call the 'get' method on it, which is not a valid operation for strings. This happens when the 'v9_core.process_request(command)' function returns a string instead of a dictionary.",
+      "fix_strategy": "Add type guards and defensive checks to ensure that 'v9_state' is a dictionary before attempting to access its elements.",
+      "patches_applied": [
+        "core/brain.py"
+      ],
+      "fixed_at": "2026-03-05T19:28:07.158588",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "c4a3187d11fcd456": {
+      "error_type": "SafetyBlock",
+      "error_message": "Repeated task blocked",
+      "root_cause": "Legacy fix: Task timing optimized",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-05T06:50:03.711715",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "f9fc0aedffde07c9": {
+      "error_type": "AttributeError",
+      "error_message": "'JarvisBrain' object has no attribute 'workspace'",
+      "root_cause": "The error occurs because the 'workspace' attribute of the 'JarvisBrain' object is not initialized or is None when the '_handle_code_generate_deploy' function is called. This attribute is crucial for creating the source document and delegating tasks to FRIDAY. The root cause lies in the fact that the 'workspace' attribute is not properly set before it is used.",
+      "fix_strategy": "To fix this issue, we need to ensure that the 'workspace' attribute is properly initialized before it is used. We can achieve this by adding a check to initialize the 'workspace' attribute if it is None. Additionally, we should add defensive checks to prevent similar errors in the future.",
+      "patches_applied": [
+        "core/brain.py"
+      ],
+      "fixed_at": "2026-03-05T06:37:20.918316",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "78ffa38980784fde": {
+      "error_type": "SafetyBlock",
+      "error_message": "Action automation_start blocked by V9 Core",
+      "root_cause": "Legacy fix: Task timing optimized",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-05T07:02:06.720961",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "5bdb572f81ca8e30": {
+      "error_type": "TypeError",
+      "error_message": "expected string or bytes-like object",
+      "root_cause": "The TypeError occurs because the `re.sub` function expects a string or bytes-like object as its third argument, but `code_response` might not always be a string. This could happen if `self.brain._query_llm` returns something other than a string, such as None or an object that doesn't have a suitable string representation.",
+      "fix_strategy": "To fix this issue, we need to ensure that `code_response` is indeed a string before passing it to `re.sub`. We can achieve this by adding a type check and converting it to a string if necessary. Additionally, we should add defensive checks to handle potential exceptions and prevent the error from recurring.",
+      "patches_applied": [
+        "skills/skill_developer.py"
+      ],
+      "fixed_at": "2026-03-05T14:23:21.186371",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "7cdb2c032f7e0578": {
+      "error_type": "UserReportedError",
+      "error_message": "Fix the error of soul activation",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to handle unrecognized commands and actions. This involves adding error handling and command validation to ensure that the system can gracefully handle unknown or invalid commands and actions. This approach is the most stable because it does not require significant changes to the existing codebase and can be implemented in a way that is backwards compatible.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-06T02:40:01.753701",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "bfa467aafa369eb3": {
+      "error_type": "UserReportedError",
+      "error_message": "Can you fix all of these?",
+      "root_cause": "Legacy fix: Fixed via strategy: I have chosen the Refactor strategy as it is the most stable solution. This involves modifying the existing code to include the API secret key in the 'Authorization' field of the request header. This approach ensures that the code is properly authenticated and can access the API without any issues.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-06T03:19:30.942081",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "d8f0e324764baa3c": {
+      "error_type": "UserReportedError",
+      "error_message": "The errors you are facing fix all of these errors, activate self healing",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to handle the 'BRAVE JS RESTRICTION' error by enabling JavaScript injection in the Brave browser or finding an alternative method to execute commands without relying on JavaScript injection. For the 'Minimax V2.5 API Error: 401', the strategy is to refactor the code to properly handle API authorization, potentially by including the necessary API keys or tokens in the request headers. Lastly, for the 'NVIDIA API timeout (30s)' warning, the strategy is to refactor the code to include more robust error handling and potentially implement a retry mechanism to handle temporary network connectivity issues.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-06T03:34:20.223894",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "8a1fd839fe053690": {
+      "error_type": "AttributeError",
+      "error_message": "'ModeController' object has no attribute 'reset_mode'",
+      "root_cause": "The error occurs because the 'ModeController' object does not have a 'reset_mode' attribute. This is likely due to the 'ModeController' class not having this method defined, or the object not being properly initialized before trying to access this attribute. The root cause is not just the missing attribute, but the fact that the code does not check if the 'ModeController' object exists and has the required attribute before trying to access it.",
+      "fix_strategy": "To fix this issue, we need to add a check to ensure that the 'ModeController' object exists and has the 'reset_mode' attribute before trying to access it. We can do this by using the 'hasattr' function to check if the object has the required attribute, and then call the method if it exists. Additionally, we should add a try/except block to catch any potential exceptions that may occur when trying to access the attribute or call the method.",
+      "patches_applied": [
+        "core/brain.py"
+      ],
+      "fixed_at": "2026-03-07T07:19:30.762417",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "e0cb6fd1061764ef": {
+      "error_type": "PythonRuntimeError",
+      "error_message": "AttributeError: 'NoneType' object has no attribute 'add_user_message'",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to ensure that the 'memory' attribute is properly initialized before it is used. This can be achieved by checking if the 'memory' attribute is None before calling the 'add_user_message' method, and if it is None, initializing it with a new instance of the PersistentMemory class.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-07T23:25:06.172654",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "e1db9e3d56e6472f": {
+      "error_type": "AttributeError",
+      "error_message": "'NoneType' object has no attribute 'add_user_message'",
+      "root_cause": "The error occurs because the `api.execute_tool_admin` call in line 410 returns `None`, and then the code tries to access the `get('message', 'Demon Mode Unleashed.')` attribute on the `None` object. This is likely due to a missing or incorrect API configuration.",
+      "fix_strategy": "Guard against the `None` return value by checking if the `status` variable is not `None` before trying to access its attributes.",
+      "patches_applied": [
+        "jarvis.py"
+      ],
+      "fixed_at": "2026-03-07T23:56:59.188315",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "c5828b7845145018": {
+      "error_type": "UserReportedError",
+      "error_message": "Fix the path error in file_manager.py",
+      "root_cause": "The error occurs due to an incorrect or non-existent path being used in the file_manager.py module, likely caused by a misconfigured file path or an incorrect assumption about the file system structure. This could be due to a variety of reasons such as a missing directory, a typo in the path, or an incorrect current working directory.",
+      "fix_strategy": "To fix this issue, we will use a combination of path validation and normalization to ensure that the paths used are correct and existent. We will also add defensive checks to handle potential exceptions and provide informative error messages.",
+      "patches_applied": [
+        "file_manager.py"
+      ],
+      "fixed_at": "2026-03-08T04:28:48.143199",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "269f4831f9c76d40": {
+      "error_type": "UserReportedError",
+      "error_message": "Action file_create failed with: Unknown file action: file_create",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to properly handle file creation. This involves checking if the 'file_create' function is defined and imported correctly, and if not, defining or importing it as needed. Additionally, the Telegram listener issues should be addressed by implementing retries and error handling for the HTTP connections.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-09T02:35:12.404503",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "ec422a6ec7cffe40": {
+      "error_type": "AttributeError",
+      "error_message": "'NoneType' object has no attribute 'get'",
+      "root_cause": "The error occurs because the 'result' variable is None when trying to access its 'get' method. This happens when the 'execute' method of a skill returns None, which is not handled properly in the code.",
+      "fix_strategy": "Add a type guard to check if 'result' is not None before trying to access its 'get' method. Additionally, add a try-except block to catch any potential exceptions that might occur during the execution of the skill.",
+      "patches_applied": [
+        "core/brain.py"
+      ],
+      "fixed_at": "2026-03-09T04:30:14.531488",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "275aeeed65f50cec": {
+      "error_type": "UserReportedError",
+      "error_message": "Telegram action system_perform_task failed: API Request failed after retries: 500 Server Error: Internal Server Error for url: http://localhost:8100/tools/run",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to implement a more robust connection retry mechanism with exponential backoff. This will help to prevent the system from failing due to temporary connection issues with the API Gateway.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-18T03:44:27.436315",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "9cc231f0f922ebbe": {
+      "error_type": "UserReportedError",
+      "error_message": "Action exec_send_message failed with: Recipient and message required",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to handle the 'exec_send_message' action more robustly and implement a retry mechanism for API requests to mitigate the effects of slow responses and timeouts. This approach is the most stable because it addresses the root cause of the issue and provides a more resilient solution.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-14T03:38:58.141804",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "16974442c5e1c578": {
+      "error_type": "UserReportedError",
+      "error_message": "Action file_read failed with: File not found: ",
+      "root_cause": "Legacy fix: Fixed via strategy: The chosen strategy is to refactor the code to implement a retry mechanism with exponential backoff. This will allow the JARVIS system to retry failed API requests after a short delay, which can help to mitigate the effects of slow or unresponsive API endpoints. This solution is the most stable because it does not require any significant changes to the existing codebase, and it can be easily implemented using existing libraries and frameworks.",
+      "fix_strategy": "legacy",
+      "patches_applied": [],
+      "fixed_at": "2026-03-16T09:22:43.139925",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "be2b01b730516c31": {
+      "error_type": "NameError",
+      "error_message": "name 'AGENT_TASK' is not defined",
+      "root_cause": "The code fails because 'AGENT_TASK' is not defined, which means it's a variable that has not been declared or initialized. This causes a NameError when the code tries to use it.",
+      "fix_strategy": "Guard against undefined variables",
+      "patches_applied": [
+        "/Users/user/Desktop/Jarvis 2/core/brain.py"
+      ],
+      "fixed_at": "2026-04-21T00:20:45.000310",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "89cb00b9d5ceb099": {
+      "error_type": "NameError",
+      "error_message": "name 'AUTOMATION_TASK' is not defined",
+      "root_cause": "The code fails because the variable 'AUTOMATION_TASK' is not defined, which is a critical part of the processing command.",
+      "fix_strategy": "Refactor",
+      "patches_applied": [
+        "/Users/user/Desktop/Jarvis 2/core/brain.py"
+      ],
+      "fixed_at": "2026-04-21T01:35:21.672975",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "897f5675fbe2c3be": {
+      "error_type": "NameError",
+      "error_message": "name 'effect_descriptions' is not defined",
+      "root_cause": "The error occurs because the variable 'effect_descriptions' is not defined in the scope of the function '_generate_page_content' in the file 'website_builder.py'. This variable is being used on line 914, but it has not been assigned a value or imported from another module.",
+      "fix_strategy": "To fix this issue, we need to define the 'effect_descriptions' variable before using it. Since the code is trying to generate a luxurious portfolio website, 'effect_descriptions' likely should contain a string or a list of strings describing the effects to be incorporated into the website.",
+      "patches_applied": [
+        "skills/website_builder.py"
+      ],
+      "fixed_at": "2026-04-21T01:47:17.920433",
+      "times_applied": 1,
+      "success_rate": 1.0
+    },
+    "863179c7cd64d4c7": {
+      "error_type": "UserReportedError",
+      "error_message": "Action 'code_generate_deploy' failed with NameError: name 'effect_descriptions' is not defined",
+      "root_cause": "The error occurs because the 'effect_descriptions' variable is not defined within the scope of the code_generate_deploy action. This likely stems from a misunderstanding or miscommunication between different components or modules.",
+      "fix_strategy": "Adaptation - Wrap the affected code in a try-except block to catch the NameError, and then raise the original error with a descriptive message.",
+      "patches_applied": [
+        "jarvis/utils/code_generator.py"
+      ],
+      "fixed_at": "2026-04-21T01:52:14.289178",
+      "times_applied": 1,
+      "success_rate": 1.0
+    }
+  },
+  "error_log": [
+    {
+      "fingerprint": "363415ad04962d56",
+      "error": "'str' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T04:40:12.474945"
+    },
+    {
+      "fingerprint": "363415ad04962d56",
+      "error": "'str' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T04:40:17.405358"
+    },
+    {
+      "fingerprint": "c4a3187d11fcd456",
+      "error": "Repeated task blocked",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:04:21.375261"
+    },
+    {
+      "fingerprint": "c4a3187d11fcd456",
+      "error": "Repeated task blocked",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:13:34.212162"
+    },
+    {
+      "fingerprint": "f9fc0aedffde07c9",
+      "error": "'JarvisBrain' object has no attribute 'workspace'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:37:42.442540"
+    },
+    {
+      "fingerprint": "c4a3187d11fcd456",
+      "error": "Repeated task blocked",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:37:57.557841"
+    },
+    {
+      "fingerprint": "78ffa38980784fde",
+      "error": "Action automation_start blocked by V9 Core",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:38:07.373062"
+    },
+    {
+      "fingerprint": "c4a3187d11fcd456",
+      "error": "Repeated task blocked",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T06:49:59.704376"
+    },
+    {
+      "fingerprint": "78ffa38980784fde",
+      "error": "Action automation_start blocked by V9 Core",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T07:02:02.715466"
+    },
+    {
+      "fingerprint": "2a14e9581b7e764c",
+      "error": "'str' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T18:59:41.602258"
+    },
+    {
+      "fingerprint": "8054d242a90012c8",
+      "error": "AttributeError: 'str' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T19:01:00.411746"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T20:34:38.693053"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T20:49:55.832944"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T21:16:31.739016"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T21:17:19.826615"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T22:42:21.245647"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T22:44:56.364039"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-05T22:44:58.940620"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T01:45:51.181821"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T01:58:53.949618"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:02:02.353402"
+    },
+    {
+      "fingerprint": "5c8906e98f26159e",
+      "error": "Fix all of the errors example applescript issues and all of those.",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:03:14.364949"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:05:29.652785"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:08:17.349361"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:09:31.506631"
+    },
+    {
+      "fingerprint": "926d16c757f49189",
+      "error": "From clicking issues isn\u2019t fix yet, fix it so that whenever i give you any command you can click the exact link",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:18:50.272386"
+    },
+    {
+      "fingerprint": "7cdb2c032f7e0578",
+      "error": "Fix the error of soul activation",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:39:43.906799"
+    },
+    {
+      "fingerprint": "4b4636bbbf01b2b1",
+      "error": "I saw errors on your system fix all of the errors",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T02:40:22.224840"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:13:30.679226"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:14:59.642917"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:18:25.859801"
+    },
+    {
+      "fingerprint": "bfa467aafa369eb3",
+      "error": "Can you fix all of these?",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:19:20.912382"
+    },
+    {
+      "fingerprint": "d8f0e324764baa3c",
+      "error": "The errors you are facing fix all of these errors, activate self healing",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:34:09.048726"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:38:07.472447"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:38:29.846045"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T03:53:29.064978"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T04:08:50.990131"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T04:10:12.359256"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T04:11:31.605562"
+    },
+    {
+      "fingerprint": "1e7436678bc4b613",
+      "error": "search_facts() got an unexpected keyword argument 'limit'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:08:29.255779"
+    },
+    {
+      "fingerprint": "fd0370363a05883f",
+      "error": "Action 'kb_query' failed with TypeError: search_facts() got an unexpected keyword argument 'limit'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:08:36.529135"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:15:49.574902"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:16:41.031240"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:17:54.271740"
+    },
+    {
+      "fingerprint": "8a1fd839fe053690",
+      "error": "'ModeController' object has no attribute 'reset_mode'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:21:12.129753"
+    },
+    {
+      "fingerprint": "9031011c57fb954f",
+      "error": "Action 'none' failed with AttributeError: 'ModeController' object has no attribute 'reset_mode'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:21:44.326876"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:22:56.629093"
+    },
+    {
+      "fingerprint": "8a1fd839fe053690",
+      "error": "'ModeController' object has no attribute 'reset_mode'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:23:56.215219"
+    },
+    {
+      "fingerprint": "eb38de4c6a733300",
+      "error": "Clarify the task 'turn to a boy' as it seems unrelated to system operations",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:23:59.168271"
+    },
+    {
+      "fingerprint": "9031011c57fb954f",
+      "error": "Action 'none' failed with AttributeError: 'ModeController' object has no attribute 'reset_mode'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:24:39.093573"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-06T15:25:11.509282"
+    },
+    {
+      "fingerprint": "aee914730fc5f42f",
+      "error": "I can\u2019t see your feedback on telegram, its just came with \u2705 symbol so please fix it so that i can get text format on telegram",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T05:31:13.105117"
+    },
+    {
+      "fingerprint": "e0cb6fd1061764ef",
+      "error": "AttributeError: 'NoneType' object has no attribute 'add_user_message'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T06:46:01.876320"
+    },
+    {
+      "fingerprint": "e0cb6fd1061764ef",
+      "error": "AttributeError: 'NoneType' object has no attribute 'add_user_message'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T06:48:19.089237"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T06:58:22.596017"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T07:01:37.540519"
+    },
+    {
+      "fingerprint": "8a1fd839fe053690",
+      "error": "'ModeController' object has no attribute 'reset_mode'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T07:19:59.943696"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T07:20:55.365034"
+    },
+    {
+      "fingerprint": "e0cb6fd1061764ef",
+      "error": "AttributeError: 'NoneType' object has no attribute 'add_user_message'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T07:29:53.847285"
+    },
+    {
+      "fingerprint": "e0cb6fd1061764ef",
+      "error": "AttributeError: 'NoneType' object has no attribute 'add_user_message'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T23:24:29.888902"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T23:42:29.664283"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-07T23:44:30.784022"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T02:07:44.597231"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T04:28:04.512588"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T04:42:24.441985"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T04:44:53.246710"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T04:45:58.306762"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T05:02:33.445546"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T05:05:21.957980"
+    },
+    {
+      "fingerprint": "8ad8bbf37be54b04",
+      "error": "Action exec_send_message failed with: Unknown action: send_whatsapp",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T05:54:08.360706"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T05:56:31.461036"
+    },
+    {
+      "fingerprint": "657c8d23fb7e5fc2",
+      "error": "Action exec_send_message failed with: Unknown platform: console",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T18:53:43.743567"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T18:54:31.117219"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T19:39:49.729698"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T19:40:07.951695"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T20:04:08.665034"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T21:16:53.178977"
+    },
+    {
+      "fingerprint": "979205c57b3ec0d3",
+      "error": "UnboundLocalError: local variable 'status' referenced before assignment",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-08T22:06:30.116825"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T01:44:18.473947"
+    },
+    {
+      "fingerprint": "269f4831f9c76d40",
+      "error": "Action file_create failed with: Unknown file action: file_create",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T02:33:31.269078"
+    },
+    {
+      "fingerprint": "ec422a6ec7cffe40",
+      "error": "'NoneType' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T03:59:52.835495"
+    },
+    {
+      "fingerprint": "ec422a6ec7cffe40",
+      "error": "'NoneType' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T04:07:03.700791"
+    },
+    {
+      "fingerprint": "998d459b5f9130ad",
+      "error": "Action 'start_bridge' failed with AttributeError: 'NoneType' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T04:10:13.628659"
+    },
+    {
+      "fingerprint": "ec422a6ec7cffe40",
+      "error": "'NoneType' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T04:33:43.701722"
+    },
+    {
+      "fingerprint": "998d459b5f9130ad",
+      "error": "Action 'start_bridge' failed with AttributeError: 'NoneType' object has no attribute 'get'",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T04:35:56.707926"
+    },
+    {
+      "fingerprint": "c9c23de344d36421",
+      "error": "Action social_post_facebook failed with: loop_detected",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T04:47:10.580153"
+    },
+    {
+      "fingerprint": "a65443315e0c5134",
+      "error": "fix the error on line 2744",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T05:10:32.525007"
+    },
+    {
+      "fingerprint": "a65443315e0c5134",
+      "error": "fix the error on line 2744",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-09T05:17:49.384721"
+    },
+    {
+      "fingerprint": "275aeeed65f50cec",
+      "error": "Telegram action system_perform_task failed: API Request failed after retries: 500 Server Error: Internal Server Error for url: http://localhost:8100/tools/run",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-11T21:26:03.878574"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T03:47:29.055188"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:17:04.257702"
+    },
+    {
+      "fingerprint": "275aeeed65f50cec",
+      "error": "Telegram action system_perform_task failed: API Request failed after retries: 500 Server Error: Internal Server Error for url: http://localhost:8100/tools/run",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:26:03.578902"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:28:06.207951"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:31:09.322203"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:32:41.199800"
+    },
+    {
+      "fingerprint": "dff574d0b80c11e1",
+      "error": "Fix the all of those things that will make you eligible to do the tasks",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T04:34:59.101389"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:20:47.480602"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:25:42.667735"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:26:44.462595"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:40:39.059486"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:44:14.072774"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:45:01.269868"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:47:53.118111"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:50:42.593078"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:53:00.708717"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T07:57:38.751334"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T11:53:51.579650"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T11:56:14.149520"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:18:00.154501"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:19:14.459517"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:19:27.335460"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:21:34.634727"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:25:15.416150"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-13T23:28:02.200207"
+    },
+    {
+      "fingerprint": "9cc231f0f922ebbe",
+      "error": "Action exec_send_message failed with: Recipient and message required",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-14T03:38:07.674777"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-14T03:38:54.289207"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-14T03:40:47.597675"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-14T06:19:24.724781"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-14T06:19:53.248455"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-16T00:06:42.625544"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-16T00:06:54.932083"
+    },
+    {
+      "fingerprint": "275aeeed65f50cec",
+      "error": "Telegram action system_perform_task failed: API Request failed after retries: 500 Server Error: Internal Server Error for url: http://localhost:8100/tools/run",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-16T09:13:31.427722"
+    },
+    {
+      "fingerprint": "16974442c5e1c578",
+      "error": "Action file_read failed with: File not found: ",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-16T09:22:38.600354"
+    },
+    {
+      "fingerprint": "275aeeed65f50cec",
+      "error": "Telegram action system_perform_task failed: API Request failed after retries: 500 Server Error: Internal Server Error for url: http://localhost:8100/tools/run",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-18T03:44:19.283317"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-03-19T09:20:11.458453"
+    },
+    {
+      "fingerprint": "0a2bf2f9c79a3807",
+      "error": "undefined variable 'lang' in code_update_deploy",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-20T23:37:19.369011"
+    },
+    {
+      "fingerprint": "be2b01b730516c31",
+      "error": "name 'AGENT_TASK' is not defined",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T00:57:04.586126"
+    },
+    {
+      "fingerprint": "89cb00b9d5ceb099",
+      "error": "name 'AUTOMATION_TASK' is not defined",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T01:31:31.991889"
+    },
+    {
+      "fingerprint": "897f5675fbe2c3be",
+      "error": "name 'effect_descriptions' is not defined",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T01:49:55.326373"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T02:54:40.053784"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T02:59:16.053196"
+    },
+    {
+      "fingerprint": "d00d9be38948fb14",
+      "error": "",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T03:03:33.901842"
+    },
+    {
+      "fingerprint": "dbe95ec57e7ee41f",
+      "error": "local variable 're' referenced before assignment",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T13:18:46.152444"
+    },
+    {
+      "fingerprint": "dbe95ec57e7ee41f",
+      "error": "local variable 're' referenced before assignment",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T13:25:23.030929"
+    },
+    {
+      "fingerprint": "dbe95ec57e7ee41f",
+      "error": "local variable 're' referenced before assignment",
+      "reason": "All repair attempts exhausted",
+      "timestamp": "2026-04-21T13:54:24.104986"
+    }
+  ],
+  "stats": {
+    "total_healed": 37,
+    "total_failed": 135
+  }
+}

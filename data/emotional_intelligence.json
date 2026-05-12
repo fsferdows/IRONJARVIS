@@ -1,0 +1,477 @@
+{
+  "mood_baseline": 0.5476473292797459,
+  "empathy_level": 0.8,
+  "boss_patterns": {
+    "frustration": 12,
+    "curiosity": 89,
+    "joy": 6,
+    "anxiety": 21,
+    "gratitude": 5,
+    "neutral": 817,
+    "trust": 6,
+    "anger": 5,
+    "sadness": 18,
+    "pride": 2
+  },
+  "current_state": {
+    "primary": "neutral",
+    "confidence": 0.3,
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.5,
+    "social_cues": [],
+    "timestamp": "2026-04-20T23:56:19.787668"
+  },
+  "history": [
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461444"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461445"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461446"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461447"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461448"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461449"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461484"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461485"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461486"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461487"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461488"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461489"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461490"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461491"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.5,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461492"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.5,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461493"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461493"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461494"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461495"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461496"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461497"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461498"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461499"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461500"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461501"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461502"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461503"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461504"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461505"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461506"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461507"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461508"
+    },
+    {
+      "primary": "gratitude",
+      "confidence": 0.4,
+      "valence": 0.9,
+      "arousal": 0.4,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461509"
+    },
+    {
+      "primary": "gratitude",
+      "confidence": 0.4,
+      "valence": 0.9,
+      "arousal": 0.4,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461509"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461510"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461511"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461512"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461513"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461514"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461515"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461516"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461517"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.5,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461518"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461519"
+    },
+    {
+      "primary": "curiosity",
+      "confidence": 0.25,
+      "valence": 0.6,
+      "arousal": 0.6,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:27:34.461520"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:30:49.976106"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:32:32.813814"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:35:25.152593"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:53:00.786619"
+    },
+    {
+      "primary": "neutral",
+      "confidence": 0.3,
+      "valence": 0.5,
+      "arousal": 0.3,
+      "dominance": 0.5,
+      "social_cues": [],
+      "timestamp": "2026-04-20T23:56:19.787668"
+    }
+  ]
+}
